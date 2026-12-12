@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 35,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 26,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 24,
       "direct_deps": 0,
-      "transitive_deps": 22,
+      "transitive_deps": 51,
       "references": 45,
       "intrinsic_total": 58,
-      "total": 65
+      "total": 74
     },
     "reasons": [
       "13/200 recent commits (6.5%) Claude-authored/co-authored",
       "129/75718 merged PRs (0.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 1)",
+      "Depends on lower-scoring indexed repo jaegertracing/jaeger (score 16/100 via github.com/jaegertracing/jaeger, depth 1)",
       ".claude/ directory present (50 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, pkg/clusterversion/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/blathers-backport.yml, .github/workflows/investigate.yml)",
@@ -3170,6 +3170,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "jaegertracing/jaeger",
+          "ecosystem": "go",
+          "package": "github.com/jaegertracing/jaeger",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 16,
+          "upstream_intrinsic_penalty": 84,
+          "penalty_added": 42.0
+        },
+        {
           "repo": "yetone/magpie",
           "ecosystem": "go",
           "package": "gopkg.in/yaml.v3",
@@ -3198,6 +3208,16 @@
           "upstream_score": 82,
           "upstream_intrinsic_penalty": 18,
           "penalty_added": 9.0
+        },
+        {
+          "repo": "grpc/grpc-go",
+          "ecosystem": "go",
+          "package": "google.golang.org/grpc",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 6.0
         },
         {
           "repo": "uber-go/zap",

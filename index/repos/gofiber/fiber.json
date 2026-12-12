@@ -20,19 +20,20 @@
     }
   ],
   "scores": {
-    "score": 84,
+    "score": 69,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 12,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 24,
       "references": 5,
       "intrinsic_total": 16,
-      "total": 16
+      "total": 31
     },
     "reasons": [
       "107/2736 merged PRs (3.9%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo valyala/fasthttp (score 52/100 via github.com/valyala/fasthttp, depth 1)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
   },
@@ -173,7 +174,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "valyala/fasthttp",
+          "ecosystem": "go",
+          "package": "github.com/valyala/fasthttp",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 52,
+          "upstream_intrinsic_penalty": 48,
+          "penalty_added": 24.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 93,
+    "score": 90,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 3,
+      "transitive_deps": 7,
       "references": 5,
       "intrinsic_total": 5,
-      "total": 7
+      "total": 10
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo uber-go/zap (score 90/100 via go.uber.org/zap, depth 2)",
+      "Depends on lower-scoring indexed repo grpc/grpc-go (score 88/100 via google.golang.org/grpc, depth 1)",
       "Claude/Anthropic references in docs/README (readme.md)"
     ]
   },
@@ -842,6 +842,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "grpc/grpc-go",
+          "ecosystem": "go",
+          "package": "google.golang.org/grpc",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 6.0
+        },
         {
           "repo": "uber-go/zap",
           "ecosystem": "go",

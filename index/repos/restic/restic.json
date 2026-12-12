@@ -18,20 +18,20 @@
     }
   ],
   "scores": {
-    "score": 96,
+    "score": 94,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 2,
+      "transitive_deps": 4,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 4
+      "total": 6
     },
     "reasons": [
       "2/2528 merged PRs (0.1%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo spf13/cobra (score 96/100 via github.com/spf13/cobra, depth 1)"
+      "Depends on lower-scoring indexed repo grpc/grpc-go (score 88/100 via google.golang.org/grpc, depth 2)"
     ]
   },
   "evidence": {
@@ -652,6 +652,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "grpc/grpc-go",
+          "ecosystem": "go",
+          "package": "google.golang.org/grpc",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 3.0
+        },
         {
           "repo": "spf13/cobra",
           "ecosystem": "go",
