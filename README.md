@@ -135,9 +135,9 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/scutan90/deeplearning-500-questions.json) |
 | **100/100** | `A` (Clean) | [serde-rs/serde](https://github.com/serde-rs/serde) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/serde-rs/serde.json) |
 | **100/100** | `A` (Clean) | [stretchr/testify](https://github.com/stretchr/testify) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/stretchr/testify.json) |
-| **100/100** | `A` (Clean) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | pypi | `-0` / `-0` / `-0` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 1) | [JSON](index/repos/yt-dlp/yt-dlp.json) |
+| **100/100** | `A` (Clean) | [syncthing/syncthing](https://github.com/syncthing/syncthing) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/syncthing/syncthing.json) |
 
-See all **389** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **404** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
