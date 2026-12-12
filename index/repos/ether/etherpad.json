@@ -26,21 +26,21 @@
     }
   ],
   "scores": {
-    "score": 22,
+    "score": 19,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 68,
       "direct_deps": 0,
-      "transitive_deps": 40,
+      "transitive_deps": 56,
       "references": 0,
       "intrinsic_total": 68,
-      "total": 78
+      "total": 81
     },
     "reasons": [
       "51/200 recent commits (25.5%) Claude-authored/co-authored",
       "341/3960 merged PRs (8.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo jsdom/jsdom (score 46/100 via jsdom, depth 1)"
+      "Depends on lower-scoring indexed repo nodemailer/nodemailer (score 20/100 via nodemailer, depth 1)"
     ]
   },
   "evidence": {
@@ -1822,6 +1822,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "nodemailer/nodemailer",
+          "ecosystem": "npm",
+          "package": "nodemailer",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 20,
+          "upstream_intrinsic_penalty": 80,
+          "penalty_added": 40.0
+        },
+        {
           "repo": "jsdom/jsdom",
           "ecosystem": "npm",
           "package": "jsdom",
@@ -1850,6 +1860,26 @@
           "upstream_score": 28,
           "upstream_intrinsic_penalty": 72,
           "penalty_added": 18.0
+        },
+        {
+          "repo": "redis/node-redis",
+          "ecosystem": "npm",
+          "package": "redis",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 65,
+          "upstream_intrinsic_penalty": 35,
+          "penalty_added": 17.5
+        },
+        {
+          "repo": "vitest-dev/vitest",
+          "ecosystem": "npm",
+          "package": "@vitest/mocker",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 37,
+          "upstream_intrinsic_penalty": 63,
+          "penalty_added": 15.75
         },
         {
           "repo": "colinhacks/zod",

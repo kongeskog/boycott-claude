@@ -110,23 +110,23 @@
     }
   ],
   "scores": {
-    "score": 27,
+    "score": 23,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 15,
       "direct_deps": 10,
-      "transitive_deps": 66,
+      "transitive_deps": 75,
       "references": 31,
       "intrinsic_total": 65,
-      "total": 73
+      "total": 77
     },
     "reasons": [
       "7/200 recent commits (3.5%) Claude-authored/co-authored",
       "18/8613 merged PRs (0.2%) cite Claude Code or claude[bot]",
       "Dev/test Anthropic dependency: @ai-sdk/anthropic",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 2, runtime): com.github.payloadcms/payload -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo colinhacks/zod (score 46/100 via zod, depth 1)",
+      "Depends on lower-scoring indexed repo nodemailer/nodemailer (score 20/100 via nodemailer, depth 1)",
       ".claude/ directory present (9 path(s))",
       "CI workflow references Anthropic/Claude secret (.github/workflows/ai-reviewer.yml)",
       "Claude/Anthropic references in docs/README (CONTRIBUTING.md)"
@@ -3128,6 +3128,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "nodemailer/nodemailer",
+          "ecosystem": "npm",
+          "package": "nodemailer",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 20,
+          "upstream_intrinsic_penalty": 80,
+          "penalty_added": 40.0
+        },
         {
           "repo": "colinhacks/zod",
           "ecosystem": "npm",

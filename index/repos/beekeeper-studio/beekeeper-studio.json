@@ -19,21 +19,21 @@
     }
   ],
   "scores": {
-    "score": 25,
+    "score": 24,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 56,
       "direct_deps": 0,
-      "transitive_deps": 24,
+      "transitive_deps": 28,
       "references": 30,
       "intrinsic_total": 69,
-      "total": 75
+      "total": 76
     },
     "reasons": [
       "44/200 recent commits (22.0%) Claude-authored/co-authored",
       "42/1867 merged PRs (2.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo react/react (score 34/100 via eslint-plugin-react-hooks, depth 2)",
+      "Depends on lower-scoring indexed repo redis/node-redis (score 65/100 via @redis/client, depth 1)",
       ".claude/ directory present (4 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
@@ -2709,6 +2709,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "redis/node-redis",
+          "ecosystem": "npm",
+          "package": "@redis/client",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 65,
+          "upstream_intrinsic_penalty": 35,
+          "penalty_added": 17.5
+        },
+        {
           "repo": "react/react",
           "ecosystem": "npm",
           "package": "eslint-plugin-react-hooks",
@@ -2717,6 +2727,16 @@
           "upstream_score": 34,
           "upstream_intrinsic_penalty": 66,
           "penalty_added": 16.5
+        },
+        {
+          "repo": "vitest-dev/vitest",
+          "ecosystem": "npm",
+          "package": "@vitest/expect",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 37,
+          "upstream_intrinsic_penalty": 63,
+          "penalty_added": 15.75
         },
         {
           "repo": "markedjs/marked",
