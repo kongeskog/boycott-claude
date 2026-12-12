@@ -92,13 +92,13 @@
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 2,
+      "transitive_deps": 3,
       "references": 0,
       "intrinsic_total": 0,
       "total": 2
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo tokio-rs/tokio (score 97/100 via tokio, depth 1)"
+      "Depends on lower-scoring indexed repo stalwartlabs/stalwart (score 95/100 via http, depth 1)"
     ]
   },
   "evidence": {
@@ -2503,6 +2503,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "stalwartlabs/stalwart",
+          "ecosystem": "cargo",
+          "package": "http",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 2.5
+        },
+        {
           "repo": "tokio-rs/tokio",
           "ecosystem": "cargo",
           "package": "tokio",
@@ -2521,6 +2531,16 @@
           "upstream_score": 98,
           "upstream_intrinsic_penalty": 2,
           "penalty_added": 1.0
+        },
+        {
+          "repo": "hyperium/hyper",
+          "ecosystem": "cargo",
+          "package": "hyper",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
         }
       ]
     },

@@ -137,7 +137,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 | **100/100** | `A` (Clean) | [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gar-b-age/cooklikehoc.json) |
 
-See all **839** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **854** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).

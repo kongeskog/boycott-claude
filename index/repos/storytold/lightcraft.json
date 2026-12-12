@@ -1,0 +1,852 @@
+{
+  "repo": "storytold/lightcraft",
+  "url": "https://github.com/storytold/lightcraft",
+  "scored_at": "2026-12-12T16:47:58Z",
+  "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+  "primary_language": "Rust",
+  "stars": 16933,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-catalog"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-codecs"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-color"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-denoise-core"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-denoise"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-develop"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-engine"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-faces"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-fetch"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-film"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-geocode"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-geom"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-gpu"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-inpaint"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-lensdb"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-mcp"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-merge"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-meta"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-pipeline"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "lightcraft-preview"
+    }
+  ],
+  "scores": {
+    "score": 11,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 80,
+      "direct_deps": 0,
+      "transitive_deps": 44,
+      "references": 19,
+      "intrinsic_total": 84,
+      "total": 89
+    },
+    "reasons": [
+      "41/200 recent commits (20.5%) Claude-authored/co-authored",
+      "657/1939 merged PRs (33.9%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo emilk/egui (score 23/100 via eframe, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md, docs/user/CLAUDE.md)",
+      "Claude/Anthropic references in docs/README (AGENTS.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "storytold",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 41,
+      "recent_claude_commit_ratio": 0.205,
+      "recent_claude_commit_shas": [
+        "de43922d006e",
+        "6458c8982e2f",
+        "526a46fbfbfd",
+        "5be10827d535",
+        "ee1b406e091b",
+        "b063a4c82f16",
+        "271dba113981",
+        "08e2d7b5b8a9",
+        "160ecf890f92",
+        "8037addd37cc"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 8171,
+      "all_time_claude_commits": 2644,
+      "total_merged_prs": 1939,
+      "merged_claude_prs": 657,
+      "merged_claude_pr_ratio": 0.3388,
+      "top_contributors_total_commits": 6607,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "Cargo.toml",
+        "xtask/Cargo.toml",
+        "apps/lightcraft-cli/Cargo.toml",
+        "apps/lightcraft-web/Cargo.toml",
+        "apps/lightcraft/Cargo.toml",
+        "crates/catalog/Cargo.toml",
+        "crates/codecs/Cargo.toml",
+        "crates/color/Cargo.toml",
+        "crates/denoise-core/Cargo.toml",
+        "crates/denoise/Cargo.toml",
+        "crates/develop/Cargo.toml",
+        "crates/engine/Cargo.toml",
+        "crates/faces/Cargo.toml",
+        "crates/fetch/Cargo.toml",
+        "crates/film/Cargo.toml",
+        "crates/geocode/Cargo.toml",
+        "crates/geom/Cargo.toml",
+        "crates/gpu/Cargo.toml",
+        "crates/inpaint/Cargo.toml",
+        "crates/lensdb/Cargo.toml",
+        "crates/mcp/Cargo.toml",
+        "crates/merge/Cargo.toml",
+        "crates/meta/Cargo.toml",
+        "crates/pipeline/Cargo.toml",
+        "crates/preview/Cargo.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "none",
+      "total_dependencies_seen": 122,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "ab-glyph",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "brotli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bytemuck",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "candle-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "candle-nn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "chrono",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-automation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-cms",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-cms-profile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-color",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-color-transform",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-control",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-crw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-develop",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-develop-model",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-docpath",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-gainmap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-geom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-gif",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-heif",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-http-url",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-image-codecs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-jpeg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-jxl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-media",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-metadata",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-mime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-naming",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-nightly",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-pdf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-pdf-print",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-plist",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-psd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-raw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-sniff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-sqlite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-tiff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-update",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-video",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-window",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-xml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-zip",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crc32fast",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dhat",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "eframe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "egui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "egui-extras",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "egui-kittest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "faer-core",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "flate2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fs4",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "harfrust",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jiff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jixel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jpeg-encoder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "js-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-catalog",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-codecs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-color",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-denoise",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-denoise-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-develop",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-engine",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-faces",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-fetch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-film",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-geocode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-geom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-gpu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-inpaint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-lensdb",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-mcp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-merge",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-meta",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-pipeline",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-preview",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-raster",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-raw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-scenes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-segment",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-slideshow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-sysmem",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-testkit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-ui-egui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lightcraft-wincolor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "matrixmultiply",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "miniz-oxide",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "moxcms",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "muda",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ndarray",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-app-kit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-foundation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pollster",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proptest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "raw-window-handle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rayon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rfd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls-rustcrypto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "siphasher",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-normalization",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-segmentation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen-futures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "web-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "web-time",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "webpki-roots",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wgpu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winapi-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winresource",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winsafe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "zbus",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "emilk/egui",
+          "ecosystem": "cargo",
+          "package": "eframe",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 23,
+          "upstream_intrinsic_penalty": 77,
+          "penalty_added": 38.5
+        },
+        {
+          "repo": "gfx-rs/wgpu",
+          "ecosystem": "cargo",
+          "package": "wgpu",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 64,
+          "upstream_intrinsic_penalty": 36,
+          "penalty_added": 18.0
+        },
+        {
+          "repo": "huggingface/candle",
+          "ecosystem": "cargo",
+          "package": "candle-core",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md",
+        "docs/user/CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            ".claude/"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

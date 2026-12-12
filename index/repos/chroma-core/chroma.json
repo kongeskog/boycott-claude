@@ -89,22 +89,22 @@
     }
   ],
   "scores": {
-    "score": 20,
+    "score": 19,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 52,
       "direct_deps": 0,
-      "transitive_deps": 49,
+      "transitive_deps": 55,
       "references": 34,
       "intrinsic_total": 79,
-      "total": 80
+      "total": 81
     },
     "reasons": [
       "40/200 recent commits (20.0%) Claude-authored/co-authored",
       "39/4461 merged PRs (0.9%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (anthropic, depth 2, runtime): com.github.chroma-core/chroma -> anthropic",
-      "Depends on lower-scoring indexed repo tokio-rs/axum (score 88/100 via axum, depth 1)",
+      "Depends on lower-scoring indexed repo quickwit-oss/tantivy (score 71/100 via tantivy, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, docs/mintlify/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
@@ -3454,6 +3454,26 @@
       ],
       "upstream_index_hits": [
         {
+          "repo": "quickwit-oss/tantivy",
+          "ecosystem": "cargo",
+          "package": "tantivy",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 71,
+          "upstream_intrinsic_penalty": 29,
+          "penalty_added": 14.5
+        },
+        {
+          "repo": "PyO3/pyo3",
+          "ecosystem": "cargo",
+          "package": "pyo3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
           "repo": "tokio-rs/axum",
           "ecosystem": "cargo",
           "package": "axum",
@@ -3484,6 +3504,16 @@
           "penalty_added": 3.0
         },
         {
+          "repo": "stalwartlabs/stalwart",
+          "ecosystem": "cargo",
+          "package": "http",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 2.5
+        },
+        {
           "repo": "spf13/cobra",
           "ecosystem": "go",
           "package": "github.com/spf13/cobra",
@@ -3492,6 +3522,16 @@
           "upstream_score": 96,
           "upstream_intrinsic_penalty": 4,
           "penalty_added": 2.0
+        },
+        {
+          "repo": "hyperium/hyper",
+          "ecosystem": "cargo",
+          "package": "hyper",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
         },
         {
           "repo": "tokio-rs/tokio",

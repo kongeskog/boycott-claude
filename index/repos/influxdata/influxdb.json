@@ -110,20 +110,20 @@
     }
   ],
   "scores": {
-    "score": 73,
+    "score": 72,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 4,
       "direct_deps": 0,
-      "transitive_deps": 9,
+      "transitive_deps": 12,
       "references": 18,
       "intrinsic_total": 21,
-      "total": 27
+      "total": 28
     },
     "reasons": [
       "2/200 recent commits (1.0%) Claude-authored/co-authored",
-      "Depends on lower-scoring indexed repo bytecodealliance/wasmtime (score 68/100 via cranelift-bforest, depth 2)",
+      "Depends on lower-scoring indexed repo PyO3/pyo3 (score 83/100 via pyo3, depth 1)",
       ".claude/ directory present (3 path(s))"
     ]
   },
@@ -3073,6 +3073,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "PyO3/pyo3",
+          "ecosystem": "cargo",
+          "package": "pyo3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
           "repo": "bytecodealliance/wasmtime",
           "ecosystem": "cargo",
           "package": "cranelift-bforest",
@@ -3091,6 +3101,26 @@
           "upstream_score": 88,
           "upstream_intrinsic_penalty": 12,
           "penalty_added": 3.0
+        },
+        {
+          "repo": "stalwartlabs/stalwart",
+          "ecosystem": "cargo",
+          "package": "http",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 2.5
+        },
+        {
+          "repo": "hyperium/hyper",
+          "ecosystem": "cargo",
+          "package": "hyper",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
         },
         {
           "repo": "tokio-rs/tokio",
