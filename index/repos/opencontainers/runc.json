@@ -1,0 +1,231 @@
+{
+  "repo": "opencontainers/runc",
+  "url": "https://github.com/opencontainers/runc",
+  "scored_at": "2026-12-12T22:37:24Z",
+  "description": "CLI tool for spawning and running containers according to the OCI specification",
+  "primary_language": "Go",
+  "stars": 13619,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "go"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "go",
+      "name": "github.com/opencontainers/runc"
+    }
+  ],
+  "scores": {
+    "score": 72,
+    "grade": "C",
+    "label": "Moderate",
+    "penalties": {
+      "attribution": 14,
+      "direct_deps": 0,
+      "transitive_deps": 21,
+      "references": 0,
+      "intrinsic_total": 14,
+      "total": 28
+    },
+    "reasons": [
+      "6/200 recent commits (3.0%) Claude-authored/co-authored",
+      "1/3089 merged PRs (0.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo urfave/cli (score 59/100 via github.com/urfave/cli/v3, depth 1)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "opencontainers",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 6,
+      "recent_claude_commit_ratio": 0.03,
+      "recent_claude_commit_shas": [
+        "c172dc9bb4fb",
+        "d0de2dfacb31",
+        "acae7db6821d",
+        "70173413a7f7",
+        "f49aaec681c7",
+        "ca018531570a"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 8459,
+      "all_time_claude_commits": 22,
+      "total_merged_prs": 3089,
+      "merged_claude_prs": 1,
+      "merged_claude_pr_ratio": 0.0003,
+      "top_contributors_total_commits": 6533,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "go.mod"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 23,
+      "direct_dependencies": [
+        {
+          "ecosystem": "go",
+          "name": "cyphar.com/go-pathrs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/checkpoint-restore/go-criu/v8",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/console",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/coreos/go-systemd/v22",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cyphar/filepath-securejoin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/docker/go-units",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/godbus/dbus/v5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/capability",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/mountinfo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/user",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/userns",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mrunalp/fileutils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/opencontainers/cgroups",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/opencontainers/runtime-spec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/opencontainers/selinux",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/seccomp/libseccomp-golang",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/sirupsen/logrus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/urfave/cli/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vishvananda/netlink",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vishvananda/netns",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/net",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/sys",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "go",
+          "name": "github.com/aperturerobotics/protobuf-go-lite",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "urfave/cli",
+          "ecosystem": "go",
+          "package": "github.com/urfave/cli/v3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 59,
+          "upstream_intrinsic_penalty": 41,
+          "penalty_added": 20.5
+        },
+        {
+          "repo": "sirupsen/logrus",
+          "ecosystem": "go",
+          "package": "github.com/sirupsen/logrus",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": []
+    }
+  },
+  "schema_version": 1
+}
