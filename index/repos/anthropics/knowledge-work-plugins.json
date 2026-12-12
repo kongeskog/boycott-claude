@@ -1,0 +1,164 @@
+{
+  "repo": "anthropics/knowledge-work-plugins",
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "scored_at": "2026-12-12T17:37:45Z",
+  "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+  "primary_language": "Python",
+  "stars": 37940,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [],
+  "categories": [],
+  "published_packages": [],
+  "scores": {
+    "score": 0,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 100,
+      "direct_deps": 0,
+      "transitive_deps": 41,
+      "references": 45,
+      "intrinsic_total": 100,
+      "total": 100
+    },
+    "reasons": [
+      "Owned by Anthropic GitHub org (anthropics)",
+      "Depends on lower-scoring indexed repo pandas-dev/pandas (score 18/100 via pandas, depth 1)",
+      "CLAUDE.md instruction file present (partner-built/slack/CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (anthropics/claude-plugins-community/.github/actions/bump-plugin-shas, anthropics/claude-plugins-community/.github/actions/scan-plugins)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/scan-plugins.yml)",
+      "MCP config references Claude/Anthropic (customer-support/.mcp.json)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": true,
+      "owner_login": "anthropics",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 13,
+      "recent_claude_commit_ratio": 0.065,
+      "recent_claude_commit_shas": [
+        "7c79abd1e3d6",
+        "17a257bd6896",
+        "ab9dd48dccd7",
+        "9eb60ca57669",
+        "b5317d13469d",
+        "a8aa0ba5ae86",
+        "be1e0b7f45e6",
+        "ab4cb1cd383b",
+        "9eaf11170ca6",
+        "ce96130079dd"
+      ],
+      "recent_staff_commits": 68,
+      "recent_staff_commit_ratio": 0.34,
+      "total_commits_default_branch": 1161,
+      "all_time_claude_commits": 13,
+      "total_merged_prs": 999,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 0,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 4,
+      "direct_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "allotropy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openpyxl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pandas",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pdfplumber",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "pandas-dev/pandas",
+          "ecosystem": "pypi",
+          "package": "pandas",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 41.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "partner-built/slack/CLAUDE.md"
+      ],
+      "mcp_config_hits": [
+        {
+          "path": "customer-support/.mcp.json",
+          "category": "mcp",
+          "matches": [
+            "anthropic"
+          ]
+        },
+        {
+          "path": "marketing/.mcp.json",
+          "category": "mcp",
+          "matches": [
+            "anthropic"
+          ]
+        }
+      ],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/scan-plugins.yml",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": false,
+          "uses_anthropic_secret": true
+        }
+      ],
+      "sbom_claude_actions": [
+        "anthropics/claude-plugins-community/.github/actions/bump-plugin-shas",
+        "anthropics/claude-plugins-community/.github/actions/scan-plugins"
+      ],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code",
+            "claude-code",
+            "claude.ai"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
