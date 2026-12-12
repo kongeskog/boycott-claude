@@ -32,21 +32,21 @@
     }
   ],
   "scores": {
-    "score": 7,
+    "score": 5,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 90,
       "direct_deps": 0,
-      "transitive_deps": 22,
+      "transitive_deps": 43,
       "references": 19,
       "intrinsic_total": 92,
-      "total": 93
+      "total": 95
     },
     "reasons": [
       "68/200 recent commits (34.0%) Claude-authored/co-authored",
       "176/315 merged PRs (55.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 1)",
+      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via napi, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
     ]
@@ -529,6 +529,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "napi-rs/napi-rs",
+          "ecosystem": "cargo",
+          "package": "napi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 26,
+          "upstream_intrinsic_penalty": 74,
+          "penalty_added": 37.0
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",

@@ -79,22 +79,22 @@
     }
   ],
   "scores": {
-    "score": 32,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 28,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 10,
       "direct_deps": 0,
-      "transitive_deps": 61,
+      "transitive_deps": 71,
       "references": 34,
       "intrinsic_total": 61,
-      "total": 68
+      "total": 72
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
       "67/30292 merged PRs (0.2%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@ai-sdk/anthropic, depth 2, runtime): com.github.vercel/next.js -> @vercel/agent-eval -> @ai-sdk/anthropic",
-      "Depends on lower-scoring indexed repo swc-project/swc (score 13/100 via ast-node, depth 2)",
+      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via napi, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (evals/next-upgrade/apps/member-dashboard/next-13/CLAUDE.md, evals/next-upgrade/apps/member-dashboard/next-15/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
@@ -3430,6 +3430,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "napi-rs/napi-rs",
+          "ecosystem": "cargo",
+          "package": "napi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 26,
+          "upstream_intrinsic_penalty": 74,
+          "penalty_added": 37.0
+        },
         {
           "repo": "swc-project/swc",
           "ecosystem": "cargo",

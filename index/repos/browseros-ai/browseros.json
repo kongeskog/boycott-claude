@@ -20,22 +20,22 @@
     }
   ],
   "scores": {
-    "score": 12,
+    "score": 11,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 65,
       "direct_deps": 0,
-      "transitive_deps": 53,
+      "transitive_deps": 59,
       "references": 45,
       "intrinsic_total": 87,
-      "total": 88
+      "total": 89
     },
     "reasons": [
       "24/200 recent commits (12.0%) Claude-authored/co-authored",
       "639/2951 merged PRs (21.6%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@ai-sdk/anthropic, depth 2, runtime): com.github.browseros-ai/BrowserOS -> @ai-sdk/anthropic",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
+      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via napi, depth 2)",
       ".claude/ directory present (19 path(s))",
       "CLAUDE.md instruction file present (packages/browseros-agent/CLAUDE.md, packages/browseros-agent/apps/app/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude.yml)",
@@ -2637,6 +2637,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "napi-rs/napi-rs",
+          "ecosystem": "cargo",
+          "package": "napi",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 26,
+          "upstream_intrinsic_penalty": 74,
+          "penalty_added": 18.5
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",

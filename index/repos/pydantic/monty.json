@@ -76,22 +76,22 @@
     }
   ],
   "scores": {
-    "score": 14,
+    "score": 12,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 70,
       "direct_deps": 0,
-      "transitive_deps": 59,
+      "transitive_deps": 71,
       "references": 18,
       "intrinsic_total": 84,
-      "total": 86
+      "total": 88
     },
     "reasons": [
       "43/200 recent commits (21.5%) Claude-authored/co-authored",
       "148/992 merged PRs (14.9%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (anthropic, depth 2, runtime): com.github.pydantic/monty -> pydantic-ai-slim -> anthropic",
-      "Depends on lower-scoring indexed repo astral-sh/ruff (score 64/100 via ruff-db, depth 1)",
+      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via napi, depth 1)",
       ".claude/ directory present (4 path(s))"
     ]
   },
@@ -3026,6 +3026,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "napi-rs/napi-rs",
+          "ecosystem": "cargo",
+          "package": "napi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 26,
+          "upstream_intrinsic_penalty": 74,
+          "penalty_added": 37.0
+        },
         {
           "repo": "astral-sh/ruff",
           "ecosystem": "cargo",

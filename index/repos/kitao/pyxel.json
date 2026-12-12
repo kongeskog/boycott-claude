@@ -20,20 +20,20 @@
     }
   ],
   "scores": {
-    "score": 78,
+    "score": 72,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 11,
       "direct_deps": 0,
-      "transitive_deps": 16,
+      "transitive_deps": 25,
       "references": 0,
       "intrinsic_total": 11,
-      "total": 22
+      "total": 28
     },
     "reasons": [
       "12 historical commit(s) with Claude attribution",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
+      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via @napi-rs/wasm-runtime, depth 2)"
     ]
   },
   "evidence": {
@@ -1984,6 +1984,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "napi-rs/napi-rs",
+          "ecosystem": "npm",
+          "package": "@napi-rs/wasm-runtime",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 26,
+          "upstream_intrinsic_penalty": 74,
+          "penalty_added": 18.5
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",

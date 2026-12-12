@@ -80,22 +80,22 @@
     }
   ],
   "scores": {
-    "score": 11,
+    "score": 9,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 70,
       "direct_deps": 0,
-      "transitive_deps": 65,
+      "transitive_deps": 75,
       "references": 30,
       "intrinsic_total": 87,
-      "total": 89
+      "total": 91
     },
     "reasons": [
       "60/200 recent commits (30.0%) Claude-authored/co-authored",
       "253/3742 merged PRs (6.8%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (anthropic, depth 2, dev): com.github.BoundaryML/baml -> anthropic",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 1)",
+      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via napi, depth 1)",
       ".claude/ directory present (8 path(s))",
       "CLAUDE.md instruction file present (engine/baml-compiler/CLAUDE.md, typescript2/app-website/CLAUDE.md)"
     ]
@@ -3446,6 +3446,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "napi-rs/napi-rs",
+          "ecosystem": "cargo",
+          "package": "napi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 26,
+          "upstream_intrinsic_penalty": 74,
+          "penalty_added": 37.0
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
