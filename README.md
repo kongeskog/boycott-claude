@@ -118,6 +118,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
 | **100/100** | `A` (Clean) | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/airbnb/lottie-web.json) |
 | **100/100** | `A` (Clean) | [alacritty/alacritty](https://github.com/alacritty/alacritty) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alacritty/alacritty.json) |
+| **100/100** | `A` (Clean) | [aria2/aria2](https://github.com/aria2/aria2) | C++ | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aria2/aria2.json) |
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-javascript.json) |
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-python.json) |
 | **100/100** | `A` (Clean) | [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/astaxie/build-web-application-with-golang.json) |
@@ -135,9 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [elsewhencode/project-guidelines](https://github.com/elsewhencode/project-guidelines) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/elsewhencode/project-guidelines.json) |
 | **100/100** | `A` (Clean) | [fanmingming/live](https://github.com/fanmingming/live) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fanmingming/live.json) |
 | **100/100** | `A` (Clean) | [fathyb/carbonyl](https://github.com/fathyb/carbonyl) | cargo, npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fathyb/carbonyl.json) |
-| **100/100** | `A` (Clean) | [ffuf/ffuf](https://github.com/ffuf/ffuf) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ffuf/ffuf.json) |
 
-See all **1529** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1548** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
