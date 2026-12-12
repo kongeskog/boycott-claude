@@ -28,22 +28,22 @@
     }
   ],
   "scores": {
-    "score": 25,
+    "score": 22,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 17,
       "direct_deps": 0,
-      "transitive_deps": 68,
+      "transitive_deps": 75,
       "references": 39,
       "intrinsic_total": 66,
-      "total": 75
+      "total": 78
     },
     "reasons": [
       "8/200 recent commits (4.0%) Claude-authored/co-authored",
       "24/5031 merged PRs (0.5%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (anthropic, depth 2, runtime): com.github.Stirling-Tools/Stirling-PDF -> pydantic-ai-slim -> anthropic",
-      "Depends on lower-scoring indexed repo react/react (score 34/100 via react-dom, depth 1)",
+      "Depends on lower-scoring indexed repo recharts/recharts (score 28/100 via recharts, depth 1)",
       ".claude/ directory present (26 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/PR-Demo-Comment-with-react.yml, .github/workflows/Saas-Dev-Deploy.yml)"
@@ -3124,6 +3124,16 @@
       ],
       "upstream_index_hits": [
         {
+          "repo": "recharts/recharts",
+          "ecosystem": "npm",
+          "package": "recharts",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 28,
+          "upstream_intrinsic_penalty": 72,
+          "penalty_added": 36.0
+        },
+        {
           "repo": "react/react",
           "ecosystem": "npm",
           "package": "react-dom",
@@ -3132,6 +3142,16 @@
           "upstream_score": 34,
           "upstream_intrinsic_penalty": 66,
           "penalty_added": 33.0
+        },
+        {
+          "repo": "readest/readest",
+          "ecosystem": "cargo",
+          "package": "swift-rs",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 4,
+          "upstream_intrinsic_penalty": 96,
+          "penalty_added": 24.0
         },
         {
           "repo": "TanStack/table",
