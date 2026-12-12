@@ -1,0 +1,705 @@
+{
+  "repo": "garrytan/gbrain",
+  "url": "https://github.com/garrytan/gbrain",
+  "scored_at": "2026-12-12T15:40:00Z",
+  "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+  "primary_language": "TypeScript",
+  "stars": 34250,
+  "archived": false,
+  "default_branch": "master",
+  "ecosystems": [
+    "cargo",
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "gbrain"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "agent-voice"
+    }
+  ],
+  "scores": {
+    "score": 2,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 50,
+      "direct_deps": 80,
+      "transitive_deps": 75,
+      "references": 45,
+      "intrinsic_total": 94,
+      "total": 98
+    },
+    "reasons": [
+      "699/2824 merged PRs (24.8%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: @anthropic-ai/sdk",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-typescript (score 0/100 via @anthropic-ai/sdk, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md, templates/bootstrap/template-repo/CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/heavy-tests.yml)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/e2e.yml, .github/workflows/heavy-tests.yml)",
+      "MCP config references Claude/Anthropic (.codex-plugin/mcp.json)",
+      "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "garrytan",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 0,
+      "recent_claude_commit_ratio": 0.0,
+      "recent_claude_commit_shas": [],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 16988,
+      "all_time_claude_commits": 700,
+      "total_merged_prs": 2824,
+      "merged_claude_prs": 699,
+      "merged_claude_pr_ratio": 0.2475,
+      "top_contributors_total_commits": 16854,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "package.json",
+        "admin/package.json",
+        "rust/Cargo.toml",
+        "native/locks/package.json",
+        "plugins/gbrain-context-engine/package.json",
+        "recipes/agent-voice/package.json",
+        "rust/bench/Cargo.toml",
+        "rust/concurrency-bench/Cargo.toml"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "tier": "integration_wrapper",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^3.0.125"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.30.0"
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "registry",
+      "total_dependencies_seen": 88,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "fjall",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gbrain-bakeoff",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gbrain-sim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gbrain-store",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "heed",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rayon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "redb",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/google",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/openai-compatible",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/provider-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@aws-sdk/client-s3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@aws-sdk/s3-request-presigner",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dqbd/tiktoken",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@electric-sql/pglite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@gskills/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/prompts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@jsquash/avif",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@jsquash/png",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@playwright/test",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/bun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/cookie-parser",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/cors",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/express",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/js-yaml",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitejs/plugin-react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "agent-voice-audio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "bun-types",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chokidar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "commander",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cookie-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "detect-libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "draggabilly",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eventsource-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "exifr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "express",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "express-rate-limit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fast-check",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fast-xml-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "heic-decode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "js-yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsonc-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "marked",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "pgvector",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "puppeteer",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "scejs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tree-sitter-wasms",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "web-tree-sitter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/checkbox",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/confirm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/editor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/expand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/input",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/number",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/password",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/rawlist",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/search",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@inquirer/select",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node-fetch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "abort-controller",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "agentkeepalive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "form-data-encoder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "formdata-node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "get-size",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "nclgl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "node-fetch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "unidragger",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "webclgl",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 50.0
+        },
+        {
+          "repo": "vercel/ai",
+          "ecosystem": "npm",
+          "package": "@ai-sdk/anthropic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 45.0
+        },
+        {
+          "repo": "react/react",
+          "ecosystem": "npm",
+          "package": "react-dom",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 34,
+          "upstream_intrinsic_penalty": 66,
+          "penalty_added": 33.0
+        },
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        },
+        {
+          "repo": "markedjs/marked",
+          "ecosystem": "npm",
+          "package": "marked",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 10.5
+        },
+        {
+          "repo": "expressjs/express",
+          "ecosystem": "npm",
+          "package": "express",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "openai/openai-node",
+          "ecosystem": "npm",
+          "package": "openai",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md",
+        "templates/bootstrap/template-repo/CLAUDE.md",
+        "test/fixtures/guards/check-retired-phrases.sh/bad/CLAUDE.md",
+        "test/fixtures/guards/check-retired-phrases.sh/good/CLAUDE.md"
+      ],
+      "mcp_config_hits": [
+        {
+          "path": ".codex-plugin/mcp.json",
+          "category": "mcp",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ]
+        },
+        {
+          "path": "plugin-variants/gbrain-coding/.codex-plugin/mcp.json",
+          "category": "mcp",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ]
+        },
+        {
+          "path": "plugin-variants/gbrain-daily/.codex-plugin/mcp.json",
+          "category": "mcp",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ]
+        }
+      ],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/e2e.yml",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": false,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/heavy-tests.yml",
+          "matches": [
+            "@anthropic-ai/claude-code",
+            "Claude Code",
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        }
+      ],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            "CLAUDE.md",
+            "Claude Code",
+            "claude-code"
+          ]
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "category": "docs",
+          "matches": [
+            "CLAUDE.md"
+          ]
+        },
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "ANTHROPIC_API_KEY",
+            "Claude Code",
+            "claude-code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
