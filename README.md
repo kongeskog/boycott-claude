@@ -111,6 +111,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 <!-- LEADERBOARD:START -->
 | Score | Grade | Library | Ecosystems | Deductions (`attr` / `direct` / `trans` / `refs`) | Primary Finding | Evidence |
 |---:|:---:|---|---|---|---|:---:|
+| **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-python.json) |
 | **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
 | **100/100** | `A` (Clean) | [clap-rs/clap](https://github.com/clap-rs/clap) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/clap-rs/clap.json) |
@@ -119,6 +120,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [stretchr/testify](https://github.com/stretchr/testify) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/stretchr/testify.json) |
 | **100/100** | `A` (Clean) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | pypi | `-0` / `-0` / `-0` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 1) | [JSON](index/repos/yt-dlp/yt-dlp.json) |
 | **100/100** | `A` (Clean) | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ytdl-org/youtube-dl.json) |
+| **100/100** | `A` (Clean) | [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/z4nzu/hackingtool.json) |
 | **99/100** | `B` (Minimal) | [pallets/flask](https://github.com/pallets/flask) | pypi | `-0` / `-0` / `-1` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 2) | [JSON](index/repos/pallets/flask.json) |
 | **97/100** | `B` (Minimal) | [psf/requests](https://github.com/psf/requests) | pypi | `-3` / `-0` / `-0` / `-0` | 1/200 recent commits (0.5%) Claude-authored/co-authored | [JSON](index/repos/psf/requests.json) |
 | **97/100** | `B` (Minimal) | [seanmonstar/reqwest](https://github.com/seanmonstar/reqwest) | cargo | `-2` / `-0` / `-2` / `-0` | Anthropic staff contributor(s) (alex; 0.7% commit share) | [JSON](index/repos/seanmonstar/reqwest.json) |
@@ -127,17 +129,15 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **97/100** | `B` (Minimal) | [vuejs/core](https://github.com/vuejs/core) | npm | `-3` / `-0` / `-0` / `-0` | 1/4782 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/vuejs/core.json) |
 | **96/100** | `B` (Minimal) | [encode/httpx](https://github.com/encode/httpx) | pypi | `-0` / `-0` / `-5` / `-0` | Depends on lower-scoring indexed repo pytest-dev/pytest (score 33/100 via pytest, depth 2) | [JSON](index/repos/encode/httpx.json) |
 | **96/100** | `B` (Minimal) | [spf13/cobra](https://github.com/spf13/cobra) | go | `-4` / `-0` / `-0` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/spf13/cobra.json) |
+| **95/100** | `B` (Minimal) | [fighting41love/funNLP](https://github.com/fighting41love/funNLP) | Python | `-0` / `-0` / `-0` / `-5` | Claude/Anthropic references in docs/README (README.md) | [JSON](index/repos/fighting41love/funnlp.json) |
 | **93/100** | `B` (Minimal) | [openai/codex](https://github.com/openai/codex) | cargo, npm | `-3` / `-0` / `-6` / `-0` | 2/15260 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/openai/codex.json) |
 | **92/100** | `B` (Minimal) | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | pypi | `-7` / `-0` / `-2` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/sherlock-project/sherlock.json) |
 | **91/100** | `B` (Minimal) | [django/django](https://github.com/django/django) | npm, pypi | `-9` / `-0` / `-0` / `-0` | 2/10953 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/django/django.json) |
 | **91/100** | `B` (Minimal) | [expressjs/express](https://github.com/expressjs/express) | npm | `-9` / `-0` / `-0` / `-0` | 3/200 recent commits (1.5%) Claude-authored/co-authored | [JSON](index/repos/expressjs/express.json) |
 | **90/100** | `B` (Minimal) | [sharkdp/fd](https://github.com/sharkdp/fd) | cargo | `-10` / `-0` / `-0` / `-0` | 4/200 recent commits (2.0%) Claude-authored/co-authored | [JSON](index/repos/sharkdp/fd.json) |
 | **89/100** | `B` (Minimal) | [vitejs/vite](https://github.com/vitejs/vite) | npm | `-7` / `-0` / `-6` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/vitejs/vite.json) |
-| **88/100** | `B` (Minimal) | [fastify/fastify](https://github.com/fastify/fastify) | npm | `-12` / `-0` / `-0` / `-0` | 5/200 recent commits (2.5%) Claude-authored/co-authored | [JSON](index/repos/fastify/fastify.json) |
-| **87/100** | `B` (Minimal) | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | pypi | `-8` / `-0` / `-0` / `-5` | 4/158 merged PRs (2.5%) cite Claude Code or claude[bot] | [JSON](index/repos/d4vinci/scrapling.json) |
-| **87/100** | `B` (Minimal) | [tokio-rs/axum](https://github.com/tokio-rs/axum) | cargo | `-12` / `-0` / `-2` / `-0` | 5/200 recent commits (2.5%) Claude-authored/co-authored | [JSON](index/repos/tokio-rs/axum.json) |
 
-See all **89** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **104** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
