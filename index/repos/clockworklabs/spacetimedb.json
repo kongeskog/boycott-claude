@@ -99,21 +99,21 @@
     }
   ],
   "scores": {
-    "score": 39,
+    "score": 37,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 28,
       "direct_deps": 0,
-      "transitive_deps": 8,
+      "transitive_deps": 15,
       "references": 42,
       "intrinsic_total": 58,
-      "total": 61
+      "total": 63
     },
     "reasons": [
       "16/200 recent commits (8.0%) Claude-authored/co-authored",
       "10/3316 merged PRs (0.3%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo tokio-rs/axum (score 88/100 via axum, depth 1)",
+      "Depends on lower-scoring indexed repo oxc-project/oxc (score 50/100 via oxc, depth 2)",
       ".claude/ directory present (6 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, tools/llm-sequential-upgrade/CLAUDE.md)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/llm-benchmark-periodic.yml)",
@@ -3443,6 +3443,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "oxc-project/oxc",
+          "ecosystem": "cargo",
+          "package": "oxc",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 50,
+          "upstream_intrinsic_penalty": 50,
+          "penalty_added": 12.5
+        },
         {
           "repo": "tokio-rs/axum",
           "ecosystem": "cargo",

@@ -1,0 +1,592 @@
+{
+  "repo": "NVIDIA/NemoClaw",
+  "url": "https://github.com/NVIDIA/NemoClaw",
+  "scored_at": "2026-12-12T16:06:31Z",
+  "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
+  "primary_language": "Rust",
+  "stars": 23196,
+  "archived": false,
+  "default_branch": "v1",
+  "ecosystems": [
+    "cargo"
+  ],
+  "categories": [],
+  "published_packages": [],
+  "scores": {
+    "score": 23,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 65,
+      "direct_deps": 0,
+      "transitive_deps": 25,
+      "references": 18,
+      "intrinsic_total": 71,
+      "total": 77
+    },
+    "reasons": [
+      "53/200 recent commits (26.5%) Claude-authored/co-authored",
+      "362/7373 merged PRs (4.9%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo ai-openshell/openshell (score 53/100 via openshell-core, depth 1)",
+      ".claude/ directory present (2 path(s))"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "NVIDIA",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 53,
+      "recent_claude_commit_ratio": 0.265,
+      "recent_claude_commit_shas": [
+        "314b5e22a334",
+        "d7a3016c5c9d",
+        "39723a2bc685",
+        "53871b9ab09e",
+        "dbf6acab21ab",
+        "fdfd86832aba",
+        "47c847848673",
+        "2c3a331164f9",
+        "dbf28862aad9",
+        "475184b7c552"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 1556,
+      "all_time_claude_commits": 101,
+      "total_merged_prs": 7373,
+      "merged_claude_prs": 362,
+      "merged_claude_pr_ratio": 0.0491,
+      "top_contributors_total_commits": 1556,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "Cargo.toml",
+        "crates/fabric-provider/Cargo.toml",
+        "crates/nemoclaw-authoring/Cargo.toml",
+        "crates/nemoclaw-backend/Cargo.toml",
+        "crates/nemoclaw-build/Cargo.toml",
+        "crates/nemoclaw-cli/Cargo.toml",
+        "crates/nemoclaw-discovery/Cargo.toml",
+        "crates/nemoclaw-docker/Cargo.toml",
+        "crates/nemoclaw-e2e/Cargo.toml",
+        "crates/nemoclaw-fabric/Cargo.toml",
+        "crates/nemoclaw-fixture-provider/Cargo.toml",
+        "crates/nemoclaw-ollama-proxy/Cargo.toml",
+        "crates/nemoclaw-onboarding/Cargo.toml",
+        "crates/nemoclaw-openshell/Cargo.toml",
+        "crates/nemoclaw-provider/Cargo.toml",
+        "crates/nemoclaw-runtime/Cargo.toml",
+        "crates/nemoclaw-sdk/Cargo.toml",
+        "crates/nemoclaw-test-fixtures/Cargo.toml",
+        "crates/nemoclaw-tofu/Cargo.toml",
+        "crates/openshell-provider/Cargo.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "none",
+      "total_dependencies_seen": 87,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "argon2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "async-trait",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "base64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bollard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bollard-stubs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bytes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossterm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossterm-winapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "determinator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fabric-provider",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "flate2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "getrandom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "guppy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http-body-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "httpdate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper-named-pipe",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "interprocess",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ipnet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jsonschema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "k8s-openapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "kube",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemo-fabric-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-authoring",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-backend",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-build",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-discovery",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-docker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-fabric",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-onboarding",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-openshell",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-provider",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-runtime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-test-fixtures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemoclaw-tofu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nix",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "object",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "openshell-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "openshell-policy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "openshell-provider",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "openshell-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "process-wrap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prost",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prost-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pulldown-cmark",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pulldown-cmark-to-cmark",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quick-junit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ratatui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rcgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "reqwest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ring",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustix",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "schemars",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "semver",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-path-to-error",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-saphyr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha1",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "similar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "strsim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tempfile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "terminal-size",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tf-provider",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "time",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-stream",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-tungstenite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tonic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tonic-prost",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "url",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "vt100",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "widestring",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "zip",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "ai-openshell/openshell",
+          "ecosystem": "cargo",
+          "package": "openshell-core",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 53,
+          "upstream_intrinsic_penalty": 47,
+          "penalty_added": 23.5
+        },
+        {
+          "repo": "ratatui/ratatui",
+          "ecosystem": "cargo",
+          "package": "ratatui",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "tokio-rs/tokio",
+          "ecosystem": "cargo",
+          "package": "tokio",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "seanmonstar/reqwest",
+          "ecosystem": "cargo",
+          "package": "reqwest",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 1.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        ".claude",
+        ".claude/skills"
+      ],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": []
+    }
+  },
+  "schema_version": 1
+}

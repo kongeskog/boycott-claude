@@ -1,0 +1,850 @@
+{
+  "repo": "storytold/pdfcraft",
+  "url": "https://github.com/storytold/pdfcraft",
+  "scored_at": "2026-12-12T16:07:25Z",
+  "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+  "primary_language": "Rust",
+  "stars": 22989,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-cli"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-a11y"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-annot"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-audit"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-automation"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-compare"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-content"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-cos"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-create"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-crypt"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-edit"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-engine"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-export"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-filters"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-fonts"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-forms"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-geom"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-js"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-measure"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "pdfcraft-model"
+    }
+  ],
+  "scores": {
+    "score": 9,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 85,
+      "direct_deps": 0,
+      "transitive_deps": 38,
+      "references": 19,
+      "intrinsic_total": 88,
+      "total": 91
+    },
+    "reasons": [
+      "63/200 recent commits (31.5%) Claude-authored/co-authored",
+      "857/2571 merged PRs (33.3%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo emilk/egui (score 23/100 via eframe, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "Claude/Anthropic references in docs/README (AGENTS.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "storytold",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 63,
+      "recent_claude_commit_ratio": 0.315,
+      "recent_claude_commit_shas": [
+        "deb20c391c10",
+        "50a673edf269",
+        "0c41390e95d4",
+        "e027afae9e33",
+        "6747deccb826",
+        "1e69cd964883",
+        "c9589611b62a",
+        "97ef8d039018",
+        "265315131889",
+        "3b244b32ec99"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 8498,
+      "all_time_claude_commits": 2841,
+      "total_merged_prs": 2571,
+      "merged_claude_prs": 857,
+      "merged_claude_pr_ratio": 0.3333,
+      "top_contributors_total_commits": 6311,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "Cargo.toml",
+        "xtask/Cargo.toml",
+        "apps/pdfcraft-cli/Cargo.toml",
+        "apps/pdfcraft-ocr-worker/Cargo.toml",
+        "apps/pdfcraft-web/Cargo.toml",
+        "apps/pdfcraft/Cargo.toml",
+        "crates/a11y/Cargo.toml",
+        "crates/annot/Cargo.toml",
+        "crates/audit/Cargo.toml",
+        "crates/automation/Cargo.toml",
+        "crates/compare/Cargo.toml",
+        "crates/content/Cargo.toml",
+        "crates/cos/Cargo.toml",
+        "crates/create/Cargo.toml",
+        "crates/crypt/Cargo.toml",
+        "crates/edit/Cargo.toml",
+        "crates/engine/Cargo.toml",
+        "crates/export/Cargo.toml",
+        "crates/filters/Cargo.toml",
+        "crates/fonts/Cargo.toml",
+        "crates/forms/Cargo.toml",
+        "crates/geom/Cargo.toml",
+        "crates/js/Cargo.toml",
+        "crates/measure/Cargo.toml",
+        "crates/model/Cargo.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "registry",
+      "total_dependencies_seen": 125,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "anyhow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "base64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "boa-engine",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "chrono",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "corecraft",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-cms",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-csv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-docpath",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-docx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-drawingml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-font-catalog",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-fonts-build",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-html",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-i18n",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-image-codecs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-jpeg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-jsonrpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-keymap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-markdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-mcp-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-menu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-mime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-nightly",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-opc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-pdf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-pptx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-prc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-print",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-quit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-rtf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-tiff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-ui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-update",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-web-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-web-host",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-wordmodel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-xml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "craft-zip",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "edit-session",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "eframe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "egui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "egui-extras",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "egui-kittest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "encoding-rs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fax",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "flate2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fmv-macos-events",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "getrandom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "harfrust",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hayro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hayro-ccitt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hayro-jbig2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hayro-syntax",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-properties",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-segmenter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "idna",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "image",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "js-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "kurbo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lopdf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-a11y",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-annot",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-audit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-automation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-compare",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-content",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-cos",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-create",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-crypt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-edit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-engine",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-export",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-filters",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-fonts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-forms",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-geom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-measure",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-model",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-ocr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-optimize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-oracle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-organize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-platform",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-prc-render",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-preflight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-print",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-redact",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-render",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-sign",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-testkit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-ui-egui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-xfa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pdfcraft-xfdf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pollster",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proptest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "raw-window-handle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rfd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustix",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "skrifa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tempfile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "uds-windows",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-bidi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-segmentation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "url",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "vectorcraft",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen-futures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wayland-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wayland-protocols",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "web-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "web-time",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "weezl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winresource",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winsafe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "zeroize",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "emilk/egui",
+          "ecosystem": "cargo",
+          "package": "eframe",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 23,
+          "upstream_intrinsic_penalty": 77,
+          "penalty_added": 38.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            ".claude/"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
