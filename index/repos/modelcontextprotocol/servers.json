@@ -43,22 +43,22 @@
     }
   ],
   "scores": {
-    "score": 9,
+    "score": 8,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 76,
       "direct_deps": 0,
-      "transitive_deps": 38,
+      "transitive_deps": 55,
       "references": 45,
       "intrinsic_total": 87,
-      "total": 91
+      "total": 92
     },
     "reasons": [
       "35/200 recent commits (17.5%) Claude-authored/co-authored",
       "454/1699 merged PRs (26.7%) cite Claude Code or claude[bot]",
       "Anthropic staff contributor(s) (domdomegg, dend; 1.2% commit share)",
-      "Depends on lower-scoring indexed repo pydantic/pydantic (score 41/100 via pydantic, depth 1)",
+      "Depends on lower-scoring indexed repo voideditor/void (score 20/100 via diff, depth 1)",
       ".claude/ directory present (45 path(s))",
       "CI workflow uses Claude action/CLI (.github/workflows/sdk-watch.yml, .github/workflows/typescript.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/sdk-watch.yml)",
@@ -1241,6 +1241,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "voideditor/void",
+          "ecosystem": "npm",
+          "package": "diff",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 20,
+          "upstream_intrinsic_penalty": 80,
+          "penalty_added": 40.0
+        },
         {
           "repo": "pydantic/pydantic",
           "ecosystem": "pypi",

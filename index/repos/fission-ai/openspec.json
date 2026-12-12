@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 6,
+    "score": 5,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 92,
       "direct_deps": 0,
-      "transitive_deps": 41,
+      "transitive_deps": 57,
       "references": 0,
       "intrinsic_total": 92,
-      "total": 94
+      "total": 95
     },
     "reasons": [
       "113/200 recent commits (56.5%) Claude-authored/co-authored",
       "371/878 merged PRs (42.3%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo colinhacks/zod (score 46/100 via zod, depth 1)"
+      "Depends on lower-scoring indexed repo voideditor/void (score 20/100 via diff, depth 1)"
     ]
   },
   "evidence": {
@@ -1165,6 +1165,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "voideditor/void",
+          "ecosystem": "npm",
+          "package": "diff",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 20,
+          "upstream_intrinsic_penalty": 80,
+          "penalty_added": 40.0
+        },
+        {
           "repo": "colinhacks/zod",
           "ecosystem": "npm",
           "package": "zod",
@@ -1213,6 +1223,16 @@
           "upstream_score": 81,
           "upstream_intrinsic_penalty": 19,
           "penalty_added": 4.75
+        },
+        {
+          "repo": "postcss/postcss",
+          "ecosystem": "npm",
+          "package": "postcss",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 1.75
         }
       ]
     },
