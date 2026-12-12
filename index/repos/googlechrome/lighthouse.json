@@ -18,20 +18,20 @@
     }
   ],
   "scores": {
-    "score": 93,
+    "score": 90,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 5,
+      "transitive_deps": 9,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 7
+      "total": 10
     },
     "reasons": [
       "2/5996 merged PRs (0.0%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo babel/babel (score 85/100 via @babel/cli, depth 2)"
+      "Depends on lower-scoring indexed repo rollup/rollup (score 73/100 via @rollup/rollup-android-arm-eabi, depth 2)"
     ]
   },
   "evidence": {
@@ -2243,6 +2243,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "rollup/rollup",
+          "ecosystem": "npm",
+          "package": "@rollup/rollup-android-arm-eabi",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 73,
+          "upstream_intrinsic_penalty": 27,
+          "penalty_added": 6.75
+        },
+        {
           "repo": "babel/babel",
           "ecosystem": "npm",
           "package": "@babel/cli",
@@ -2261,6 +2271,16 @@
           "upstream_score": 91,
           "upstream_intrinsic_penalty": 9,
           "penalty_added": 2.25
+        },
+        {
+          "repo": "zloirock/core-js",
+          "ecosystem": "npm",
+          "package": "core-js",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 92,
+          "upstream_intrinsic_penalty": 8,
+          "penalty_added": 2.0
         },
         {
           "repo": "puppeteer/puppeteer",
