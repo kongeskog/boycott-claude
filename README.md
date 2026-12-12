@@ -117,7 +117,6 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-python.json) |
 | **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
-| **100/100** | `A` (Clean) | [clap-rs/clap](https://github.com/clap-rs/clap) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/clap-rs/clap.json) |
 | **100/100** | `A` (Clean) | [Dogfalo/materialize](https://github.com/Dogfalo/materialize) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/dogfalo/materialize.json) |
 | **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 | **100/100** | `A` (Clean) | [go-gorm/gorm](https://github.com/go-gorm/gorm) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/go-gorm/gorm.json) |
@@ -135,9 +134,10 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/scutan90/deeplearning-500-questions.json) |
 | **100/100** | `A` (Clean) | [serde-rs/serde](https://github.com/serde-rs/serde) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/serde-rs/serde.json) |
 | **100/100** | `A` (Clean) | [stretchr/testify](https://github.com/stretchr/testify) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/stretchr/testify.json) |
-| **100/100** | `A` (Clean) | [typst/typst](https://github.com/typst/typst) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/typst/typst.json) |
+| **100/100** | `A` (Clean) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | pypi | `-0` / `-0` / `-0` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 1) | [JSON](index/repos/yt-dlp/yt-dlp.json) |
+| **100/100** | `A` (Clean) | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ytdl-org/youtube-dl.json) |
 
-See all **329** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **344** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
