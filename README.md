@@ -115,10 +115,13 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
 | **100/100** | `A` (Clean) | [clap-rs/clap](https://github.com/clap-rs/clap) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/clap-rs/clap.json) |
+| **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 | **100/100** | `A` (Clean) | [go-gorm/gorm](https://github.com/go-gorm/gorm) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/go-gorm/gorm.json) |
+| **100/100** | `A` (Clean) | [gorhill/uBlock](https://github.com/gorhill/uBlock) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gorhill/ublock.json) |
 | **100/100** | `A` (Clean) | [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ryanmcdermott/clean-code-javascript.json) |
 | **100/100** | `A` (Clean) | [serde-rs/serde](https://github.com/serde-rs/serde) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/serde-rs/serde.json) |
 | **100/100** | `A` (Clean) | [stretchr/testify](https://github.com/stretchr/testify) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/stretchr/testify.json) |
+| **100/100** | `A` (Clean) | [typicode/json-server](https://github.com/typicode/json-server) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/typicode/json-server.json) |
 | **100/100** | `A` (Clean) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | pypi | `-0` / `-0` / `-0` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 1) | [JSON](index/repos/yt-dlp/yt-dlp.json) |
 | **100/100** | `A` (Clean) | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ytdl-org/youtube-dl.json) |
 | **100/100** | `A` (Clean) | [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/z4nzu/hackingtool.json) |
@@ -133,11 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **96/100** | `B` (Minimal) | [commaai/openpilot](https://github.com/commaai/openpilot) | pypi | `-3` / `-0` / `-2` / `-0` | 6/13865 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/commaai/openpilot.json) |
 | **96/100** | `B` (Minimal) | [encode/httpx](https://github.com/encode/httpx) | pypi | `-0` / `-0` / `-5` / `-0` | Depends on lower-scoring indexed repo pytest-dev/pytest (score 33/100 via pytest, depth 2) | [JSON](index/repos/encode/httpx.json) |
 | **96/100** | `B` (Minimal) | [spf13/cobra](https://github.com/spf13/cobra) | go | `-4` / `-0` / `-0` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/spf13/cobra.json) |
-| **95/100** | `B` (Minimal) | [fighting41love/funNLP](https://github.com/fighting41love/funNLP) | Python | `-0` / `-0` / `-0` / `-5` | Claude/Anthropic references in docs/README (README.md) | [JSON](index/repos/fighting41love/funnlp.json) |
-| **94/100** | `B` (Minimal) | [scrapy/scrapy](https://github.com/scrapy/scrapy) | pypi | `-6` / `-0` / `-0` / `-0` | 1/200 recent commits (0.5%) Claude-authored/co-authored | [JSON](index/repos/scrapy/scrapy.json) |
-| **93/100** | `B` (Minimal) | [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | npm | `-6` / `-0` / `-2` / `-0` | 3/200 recent commits (1.5%) Claude-authored/co-authored | [JSON](index/repos/lyswhut/lx-music-desktop.json) |
 
-See all **239** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **254** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
