@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 88,
+    "score": 86,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 12,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 3,
       "references": 0,
       "intrinsic_total": 12,
-      "total": 12
+      "total": 14
     },
     "reasons": [
       "5/200 recent commits (2.5%) Claude-authored/co-authored",
-      "2/593 merged PRs (0.3%) cite Claude Code or claude[bot]"
+      "2/593 merged PRs (0.3%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo eslint/eslint (score 88/100 via eslint, depth 2)"
     ]
   },
   "evidence": {
@@ -422,7 +423,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "eslint/eslint",
+          "ecosystem": "npm",
+          "package": "eslint",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 3.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
