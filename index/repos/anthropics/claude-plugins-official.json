@@ -1,0 +1,196 @@
+{
+  "repo": "anthropics/claude-plugins-official",
+  "url": "https://github.com/anthropics/claude-plugins-official",
+  "scored_at": "2026-12-12T14:42:35Z",
+  "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+  "primary_language": "Python",
+  "stars": 49692,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "claude-channel-discord"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "claude-channel-fakechat"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "claude-channel-imessage"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "claude-channel-telegram"
+    }
+  ],
+  "scores": {
+    "score": 0,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 100,
+      "direct_deps": 0,
+      "transitive_deps": 27,
+      "references": 45,
+      "intrinsic_total": 100,
+      "total": 100
+    },
+    "reasons": [
+      "Owned by Anthropic GitHub org (anthropics)",
+      "Depends on lower-scoring indexed repo colinhacks/zod (score 46/100 via zod, depth 1)",
+      ".claude/ directory present (2 path(s))",
+      "CI workflow uses Claude action/CLI (.github/workflows/validate-plugins.yml)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/scan-plugins.yml)",
+      "MCP config references Claude/Anthropic (external_plugins/context7/.mcp.json)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": true,
+      "owner_login": "anthropics",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 119,
+      "recent_claude_commit_ratio": 0.595,
+      "recent_claude_commit_shas": [
+        "c976f697a0dd",
+        "d510031e8c06",
+        "e78d1bbb5cf2",
+        "ea51aa02c525",
+        "2312c5d8a39e",
+        "a0e20ee7fc49",
+        "2e5ce8a2bc36",
+        "0046427c5990",
+        "52e745dfa79d",
+        "ec807f1ab0ac"
+      ],
+      "recent_staff_commits": 16,
+      "recent_staff_commit_ratio": 0.08,
+      "total_commits_default_branch": 5069,
+      "all_time_claude_commits": 119,
+      "total_merged_prs": 4178,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 0,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "external_plugins/discord/package.json",
+        "external_plugins/fakechat/package.json",
+        "external_plugins/imessage/package.json",
+        "external_plugins/telegram/package.json"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 5,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/bun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "discord.js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "grammy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        "plugins/security-guidance/.claude",
+        "plugins/security-guidance/.claude/approvals.yml"
+      ],
+      "claude_md_paths": [],
+      "mcp_config_hits": [
+        {
+          "path": "external_plugins/context7/.mcp.json",
+          "category": "mcp",
+          "matches": [
+            "claude-code"
+          ]
+        }
+      ],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/scan-plugins.yml",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": false,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/validate-plugins.yml",
+          "matches": [
+            "Claude Code",
+            "@anthropic-ai/claude-code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        }
+      ],
+      "sbom_claude_actions": [
+        "anthropics/claude-plugins-community/.github/actions/bump-plugin-shas",
+        "anthropics/claude-plugins-community/.github/actions/scan-plugins",
+        "anthropics/claude-plugins-community/.github/actions/validate-plugins"
+      ],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code",
+            "claude.ai"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

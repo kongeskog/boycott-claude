@@ -18,23 +18,23 @@
     }
   ],
   "scores": {
-    "score": 12,
+    "score": 11,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 25,
       "direct_deps": 65,
-      "transitive_deps": 67,
+      "transitive_deps": 75,
       "references": 5,
       "intrinsic_total": 83,
-      "total": 88
+      "total": 89
     },
     "reasons": [
       "6/200 recent commits (3.0%) Claude-authored/co-authored",
       "3/55 merged PRs (5.5%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic wrapper dependency: langchain-anthropic",
       "Transitive Anthropic SDK (anthropic, depth 2, runtime): com.github.virattt/ai-hedge-fund -> langchain-anthropic -> anthropic",
-      "Depends on lower-scoring indexed repo pydantic/pydantic (score 41/100 via pydantic, depth 1)",
+      "Depends on lower-scoring indexed repo pandas-dev/pandas (score 18/100 via pandas, depth 1)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
   },
@@ -455,6 +455,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "pandas-dev/pandas",
+          "ecosystem": "pypi",
+          "package": "pandas",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 41.0
+        },
         {
           "repo": "pydantic/pydantic",
           "ecosystem": "pypi",

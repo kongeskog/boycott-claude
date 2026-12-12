@@ -111,6 +111,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 <!-- LEADERBOARD:START -->
 | Score | Grade | Library | Ecosystems | Deductions (`attr` / `direct` / `trans` / `refs`) | Primary Finding | Evidence |
 |---:|:---:|---|---|---|---|:---:|
+| **100/100** | `A` (Clean) | [9001/copyparty](https://github.com/9001/copyparty) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/9001/copyparty.json) |
 | **100/100** | `A` (Clean) | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-p/markdown-here.json) |
 | **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
 | **100/100** | `A` (Clean) | [alacritty/alacritty](https://github.com/alacritty/alacritty) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alacritty/alacritty.json) |
@@ -126,18 +127,17 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 | **100/100** | `A` (Clean) | [gorhill/uBlock](https://github.com/gorhill/uBlock) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gorhill/ublock.json) |
 | **100/100** | `A` (Clean) | [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/h5bp/html5-boilerplate.json) |
+| **100/100** | `A` (Clean) | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/hiroi-sora/umi-ocr.json) |
 | **100/100** | `A` (Clean) | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/hmjz100/linkswift.json) |
 | **100/100** | `A` (Clean) | [iawia002/lux](https://github.com/iawia002/lux) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/iawia002/lux.json) |
 | **100/100** | `A` (Clean) | [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/lllyasviel/fooocus.json) |
 | **100/100** | `A` (Clean) | [lodash/lodash](https://github.com/lodash/lodash) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/lodash/lodash.json) |
 | **100/100** | `A` (Clean) | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/maboloshi/github-chinese.json) |
+| **100/100** | `A` (Clean) | [minimaxir/big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) | go, npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/minimaxir/big-list-of-naughty-strings.json) |
 | **100/100** | `A` (Clean) | [moment/moment](https://github.com/moment/moment) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/moment/moment.json) |
 | **100/100** | `A` (Clean) | [NARKOZ/hacker-scripts](https://github.com/NARKOZ/hacker-scripts) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/narkoz/hacker-scripts.json) |
-| **100/100** | `A` (Clean) | [nwjs/nw.js](https://github.com/nwjs/nw.js) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/nwjs/nw.js.json) |
-| **100/100** | `A` (Clean) | [resume/resume.github.com](https://github.com/resume/resume.github.com) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/resume/resume.github.com.json) |
-| **100/100** | `A` (Clean) | [ryanhanwu/How-To-Ask-Questions-The-Smart-Way](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ryanhanwu/how-to-ask-questions-the-smart-way.json) |
 
-See all **509** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **524** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
