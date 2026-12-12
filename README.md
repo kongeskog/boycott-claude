@@ -137,7 +137,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [gorhill/uBlock](https://github.com/gorhill/uBlock) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gorhill/ublock.json) |
 | **100/100** | `A` (Clean) | [greensock/GSAP](https://github.com/greensock/GSAP) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/greensock/gsap.json) |
 
-See all **764** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **779** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
