@@ -113,6 +113,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 |---:|:---:|---|---|---|---|:---:|
 | **100/100** | `A` (Clean) | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/521xueweihan/github520.json) |
 | **100/100** | `A` (Clean) | [9001/copyparty](https://github.com/9001/copyparty) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/9001/copyparty.json) |
+| **100/100** | `A` (Clean) | [adam-golab/react-developer-roadmap](https://github.com/adam-golab/react-developer-roadmap) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-golab/react-developer-roadmap.json) |
 | **100/100** | `A` (Clean) | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-p/markdown-here.json) |
 | **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
 | **100/100** | `A` (Clean) | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/airbnb/lottie-web.json) |
@@ -123,6 +124,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
 | **100/100** | `A` (Clean) | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/baidu/unlimited-ocr.json) |
 | **100/100** | `A` (Clean) | [bevacqua/dragula](https://github.com/bevacqua/dragula) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bevacqua/dragula.json) |
+| **100/100** | `A` (Clean) | [bgstaal/multipleWindow3dScene](https://github.com/bgstaal/multipleWindow3dScene) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bgstaal/multiplewindow3dscene.json) |
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
 | **100/100** | `A` (Clean) | [casey/just](https://github.com/casey/just) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/casey/just.json) |
 | **100/100** | `A` (Clean) | [chalk/chalk](https://github.com/chalk/chalk) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/chalk/chalk.json) |
@@ -134,10 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [fanmingming/live](https://github.com/fanmingming/live) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fanmingming/live.json) |
 | **100/100** | `A` (Clean) | [fathyb/carbonyl](https://github.com/fathyb/carbonyl) | cargo, npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fathyb/carbonyl.json) |
 | **100/100** | `A` (Clean) | [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/filosottile/mkcert.json) |
-| **100/100** | `A` (Clean) | [floodsung/Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/floodsung/deep-learning-papers-reading-roadmap.json) |
-| **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 
-See all **1214** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1229** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
