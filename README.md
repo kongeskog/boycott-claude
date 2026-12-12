@@ -122,6 +122,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-javascript.json) |
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-python.json) |
 | **100/100** | `A` (Clean) | [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/astaxie/build-web-application-with-golang.json) |
+| **100/100** | `A` (Clean) | [auchenberg/volkswagen](https://github.com/auchenberg/volkswagen) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/auchenberg/volkswagen.json) |
 | **100/100** | `A` (Clean) | [auth0/node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/auth0/node-jsonwebtoken.json) |
 | **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
 | **100/100** | `A` (Clean) | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/baidu/unlimited-ocr.json) |
@@ -135,9 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [defunkt/jquery-pjax](https://github.com/defunkt/jquery-pjax) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/defunkt/jquery-pjax.json) |
 | **100/100** | `A` (Clean) | [Delgan/loguru](https://github.com/Delgan/loguru) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/delgan/loguru.json) |
 | **100/100** | `A` (Clean) | [denisidoro/navi](https://github.com/denisidoro/navi) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/denisidoro/navi.json) |
-| **100/100** | `A` (Clean) | [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/dnshe/dnshe-freedomains.json) |
 
-See all **1698** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1713** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
