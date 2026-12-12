@@ -1,0 +1,970 @@
+{
+  "repo": "supermemoryai/supermemory",
+  "url": "https://github.com/supermemoryai/supermemory",
+  "scored_at": "2026-12-12T15:43:06Z",
+  "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
+  "primary_language": "TypeScript",
+  "stars": 32180,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "npm",
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "supermemory-mcp"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "supermemory-agent-framework"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "supermemory-cartesia"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "supermemory-livekit"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@supermemory/memory-graph"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "supermemory-openai-sdk"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "supermemory-pipecat"
+    }
+  ],
+  "scores": {
+    "score": 1,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 54,
+      "direct_deps": 90,
+      "transitive_deps": 75,
+      "references": 44,
+      "intrinsic_total": 97,
+      "total": 99
+    },
+    "reasons": [
+      "30/200 recent commits (15.0%) Claude-authored/co-authored",
+      "72/975 merged PRs (7.4%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: @anthropic-ai/sdk, anthropic",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-python (score 0/100 via anthropic, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/claude-auto-fix-ci.yml, .github/workflows/claude.yml)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/claude-auto-fix-ci.yml, .github/workflows/claude.yml)",
+      "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "supermemoryai",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 30,
+      "recent_claude_commit_ratio": 0.15,
+      "recent_claude_commit_shas": [
+        "9e676f1c0fd3",
+        "b4e4f3f4723c",
+        "cf3191c3991f",
+        "67bb549c3e2c",
+        "ec5e89fec2a4",
+        "700aab821989",
+        "4fdfbe451653",
+        "0da13138fa1c",
+        "ad443e155c1d",
+        "9f55a3701303"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 2046,
+      "all_time_claude_commits": 60,
+      "total_merged_prs": 975,
+      "merged_claude_prs": 72,
+      "merged_claude_pr_ratio": 0.0738,
+      "top_contributors_total_commits": 1931,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "package.json",
+        "apps/mcp/package.json",
+        "apps/memory-graph-playground/package.json",
+        "apps/sdk-playground/package.json",
+        "apps/web/package.json",
+        "packages/agent-framework-python/pyproject.toml",
+        "packages/cartesia-sdk-python/pyproject.toml",
+        "packages/cartesia-sdk-python/requirements.txt",
+        "packages/docs-test/package.json",
+        "packages/docs-test/requirements.txt",
+        "packages/livekit-sdk-python/pyproject.toml",
+        "packages/memory-graph/package.json",
+        "packages/openai-sdk-python/pyproject.toml",
+        "packages/pipecat-sdk-python/pyproject.toml"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "tier": "integration_wrapper",
+          "scope": "required",
+          "manifest_path": "packages/docs-test/package.json",
+          "version": "^3.0.15"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "packages/docs-test/package.json",
+          "version": "latest"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "packages/docs-test/requirements.txt",
+          "version": ""
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 130,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@biomejs/biome",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@cloudflare/workers-types",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/ext-apps",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opennextjs/cloudflare",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@phosphor-icons/react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@posthog/mcp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@radix-ui/react-popover",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@radix-ui/react-tooltip",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@supermemory/memory-graph",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@supermemory/tools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tailwindcss/postcss",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tailwindcss/vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/jest-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@total-typescript/tsconfig",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/d3-force",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitejs/plugin-react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "agents",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "babel-plugin-react-compiler",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "class-variance-authority",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "clsx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "concurrently",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "d3-force",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "dotenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "happy-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "hono",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jose",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "next",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "posthog-node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "supermemory",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tailwind-merge",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tailwindcss",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "turbo",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite-plugin-singlefile",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "wrangler",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "agent-framework-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiohttp",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "black",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cartesia-line",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "flake8",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "isort",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "livekit-agents",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "loguru",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pipecat-ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-asyncio",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "python-dotenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "supermemory",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typing-extensions",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/provider",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@posthog/ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/bun",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@voltagent/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint-config-next",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lru-cache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mintlify",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tsdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiohappyeyeballs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiosignal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "annotated-doc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "anyio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "async-timeout",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "attrs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "backports-asyncio-runner",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "certifi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "charset-normalizer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "click",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "colorama",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "distro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "exceptiongroup",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "frozenlist",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "h11",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpcore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httptools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "idna",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "iniconfig",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jiter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mccabe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "multidict",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy-extensions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "packaging",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pathspec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "platformdirs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pluggy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "propcache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pycodestyle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyflakes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pygments",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytokens",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyyaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sdk-playground-python",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sniffio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "starlette",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tomli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tqdm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typing-inspection",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "urllib3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "uvicorn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "uvloop",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "watchfiles",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "websockets",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "yarl",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-python",
+          "ecosystem": "pypi",
+          "package": "anthropic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 50.0
+        },
+        {
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 50.0
+        },
+        {
+          "repo": "vercel/ai",
+          "ecosystem": "npm",
+          "package": "@ai-sdk/anthropic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 45.0
+        },
+        {
+          "repo": "react/react",
+          "ecosystem": "npm",
+          "package": "react-dom",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 34,
+          "upstream_intrinsic_penalty": 66,
+          "penalty_added": 33.0
+        },
+        {
+          "repo": "pydantic/pydantic",
+          "ecosystem": "pypi",
+          "package": "pydantic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 41,
+          "upstream_intrinsic_penalty": 59,
+          "penalty_added": 29.5
+        },
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        },
+        {
+          "repo": "honojs/hono",
+          "ecosystem": "npm",
+          "package": "hono",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "openai/openai-node",
+          "ecosystem": "npm",
+          "package": "openai",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "openai/openai-python",
+          "ecosystem": "pypi",
+          "package": "openai",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "psf/requests",
+          "ecosystem": "pypi",
+          "package": "requests",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "fastapi/fastapi",
+          "ecosystem": "pypi",
+          "package": "fastapi",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/claude-auto-fix-ci.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "CLAUDE_CODE_OAUTH_TOKEN"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/claude.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code",
+            "CLAUDE_CODE_OAUTH_TOKEN"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        }
+      ],
+      "sbom_claude_actions": [
+        "anthropics/claude-code-action"
+      ],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            "CLAUDE.md",
+            "Claude Code",
+            "claude-code"
+          ]
+        },
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
