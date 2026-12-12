@@ -112,6 +112,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | Score | Grade | Library | Ecosystems | Deductions (`attr` / `direct` / `trans` / `refs`) | Primary Finding | Evidence |
 |---:|:---:|---|---|---|---|:---:|
 | **100/100** | `A` (Clean) | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-p/markdown-here.json) |
+| **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
 | **100/100** | `A` (Clean) | [alacritty/alacritty](https://github.com/alacritty/alacritty) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alacritty/alacritty.json) |
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-javascript.json) |
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-python.json) |
@@ -127,6 +128,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/h5bp/html5-boilerplate.json) |
 | **100/100** | `A` (Clean) | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/hmjz100/linkswift.json) |
 | **100/100** | `A` (Clean) | [iawia002/lux](https://github.com/iawia002/lux) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/iawia002/lux.json) |
+| **100/100** | `A` (Clean) | [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/lllyasviel/fooocus.json) |
 | **100/100** | `A` (Clean) | [lodash/lodash](https://github.com/lodash/lodash) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/lodash/lodash.json) |
 | **100/100** | `A` (Clean) | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/maboloshi/github-chinese.json) |
 | **100/100** | `A` (Clean) | [moment/moment](https://github.com/moment/moment) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/moment/moment.json) |
@@ -134,10 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [nwjs/nw.js](https://github.com/nwjs/nw.js) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/nwjs/nw.js.json) |
 | **100/100** | `A` (Clean) | [resume/resume.github.com](https://github.com/resume/resume.github.com) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/resume/resume.github.com.json) |
 | **100/100** | `A` (Clean) | [ryanhanwu/How-To-Ask-Questions-The-Smart-Way](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ryanhanwu/how-to-ask-questions-the-smart-way.json) |
-| **100/100** | `A` (Clean) | [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ryanmcdermott/clean-code-javascript.json) |
-| **100/100** | `A` (Clean) | [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/scutan90/deeplearning-500-questions.json) |
 
-See all **494** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **509** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
