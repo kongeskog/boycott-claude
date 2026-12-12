@@ -74,21 +74,21 @@
     }
   ],
   "scores": {
-    "score": 9,
+    "score": 8,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 86,
       "direct_deps": 0,
-      "transitive_deps": 9,
+      "transitive_deps": 13,
       "references": 34,
       "intrinsic_total": 91,
-      "total": 91
+      "total": 92
     },
     "reasons": [
       "180/200 recent commits (90.0%) Claude-authored/co-authored",
       "472/9614 merged PRs (4.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo babel/babel (score 85/100 via @babel/code-frame, depth 1)",
+      "Depends on lower-scoring indexed repo mattermost/mattermost (score 17/100 via cypress, depth 1)",
       ".claude/ directory present (13 path(s))",
       "CLAUDE.md instruction file present (.circleci/CLAUDE.md, CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
@@ -3418,6 +3418,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mattermost/mattermost",
+          "ecosystem": "npm",
+          "package": "cypress",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 17,
+          "upstream_intrinsic_penalty": 83,
+          "penalty_added": 10.38
+        },
+        {
           "repo": "babel/babel",
           "ecosystem": "npm",
           "package": "@babel/code-frame",
@@ -3426,16 +3436,6 @@
           "upstream_score": 85,
           "upstream_intrinsic_penalty": 15,
           "penalty_added": 7.5
-        },
-        {
-          "repo": "juspay/hyperswitch",
-          "ecosystem": "npm",
-          "package": "cypress",
-          "depth": 1,
-          "scope": "optional",
-          "upstream_score": 64,
-          "upstream_intrinsic_penalty": 36,
-          "penalty_added": 4.5
         },
         {
           "repo": "iamkun/dayjs",
