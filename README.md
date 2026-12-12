@@ -120,6 +120,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
 | **100/100** | `A` (Clean) | [casey/just](https://github.com/casey/just) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/casey/just.json) |
 | **100/100** | `A` (Clean) | [Dogfalo/materialize](https://github.com/Dogfalo/materialize) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/dogfalo/materialize.json) |
+| **100/100** | `A` (Clean) | [ehang-io/nps](https://github.com/ehang-io/nps) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ehang-io/nps.json) |
 | **100/100** | `A` (Clean) | [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/filosottile/mkcert.json) |
 | **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 | **100/100** | `A` (Clean) | [gorhill/uBlock](https://github.com/gorhill/uBlock) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gorhill/ublock.json) |
@@ -135,9 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ryanmcdermott/clean-code-javascript.json) |
 | **100/100** | `A` (Clean) | [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/scutan90/deeplearning-500-questions.json) |
 | **100/100** | `A` (Clean) | [serde-rs/serde](https://github.com/serde-rs/serde) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/serde-rs/serde.json) |
-| **100/100** | `A` (Clean) | [stretchr/testify](https://github.com/stretchr/testify) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/stretchr/testify.json) |
 
-See all **449** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **464** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).

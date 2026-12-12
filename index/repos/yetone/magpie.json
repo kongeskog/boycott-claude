@@ -34,20 +34,21 @@
     }
   ],
   "scores": {
-    "score": 66,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 53,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 18,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 26,
       "references": 19,
       "intrinsic_total": 34,
-      "total": 34
+      "total": 47
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
       "21/402 merged PRs (5.2%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo wailsapp/wails (score 49/100 via github.com/wailsapp/wails/v3, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
@@ -690,7 +691,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "wailsapp/wails",
+          "ecosystem": "go",
+          "package": "github.com/wailsapp/wails/v3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 49,
+          "upstream_intrinsic_penalty": 51,
+          "penalty_added": 25.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
