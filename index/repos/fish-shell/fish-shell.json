@@ -113,14 +113,14 @@
     "penalties": {
       "attribution": 5,
       "direct_deps": 0,
-      "transitive_deps": 1,
+      "transitive_deps": 2,
       "references": 0,
       "intrinsic_total": 5,
       "total": 6
     },
     "reasons": [
       "2 historical commit(s) with Claude attribution",
-      "Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 2)"
+      "Depends on lower-scoring indexed repo crossbeam-rs/crossbeam (score 91/100 via crossbeam-deque, depth 2)"
     ]
   },
   "evidence": {
@@ -1208,6 +1208,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "crossbeam-rs/crossbeam",
+          "ecosystem": "cargo",
+          "package": "crossbeam-deque",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
+        },
         {
           "repo": "psf/requests",
           "ecosystem": "pypi",

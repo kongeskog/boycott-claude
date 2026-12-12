@@ -42,19 +42,19 @@
     }
   ],
   "scores": {
-    "score": 94,
+    "score": 91,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 2,
+      "transitive_deps": 5,
       "references": 5,
       "intrinsic_total": 5,
-      "total": 6
+      "total": 9
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo tokio-rs/tokio (score 97/100 via tokio, depth 1)",
+      "Depends on lower-scoring indexed repo crossbeam-rs/crossbeam (score 91/100 via crossbeam-channel, depth 1)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
     ]
   },
@@ -745,6 +745,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "crossbeam-rs/crossbeam",
+          "ecosystem": "cargo",
+          "package": "crossbeam-channel",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
         {
           "repo": "tokio-rs/tokio",
           "ecosystem": "cargo",

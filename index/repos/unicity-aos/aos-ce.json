@@ -1,0 +1,248 @@
+{
+  "repo": "unicity-aos/aos-ce",
+  "url": "https://github.com/unicity-aos/aos-ce",
+  "scored_at": "2026-12-12T21:57:42Z",
+  "description": "AOS Community Edition: the open agent operating system.",
+  "primary_language": "Rust",
+  "stars": 8454,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "cargo",
+      "name": "aos-agents"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "aos-cli"
+    }
+  ],
+  "scores": {
+    "score": 90,
+    "grade": "B",
+    "label": "Minimal",
+    "penalties": {
+      "attribution": 0,
+      "direct_deps": 0,
+      "transitive_deps": 7,
+      "references": 5,
+      "intrinsic_total": 5,
+      "total": 10
+    },
+    "reasons": [
+      "Depends on lower-scoring indexed repo tokio-rs/axum (score 88/100 via axum, depth 1)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "unicity-aos",
+      "recent_commits_sampled": 184,
+      "recent_claude_commits": 0,
+      "recent_claude_commit_ratio": 0.0,
+      "recent_claude_commit_shas": [],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 184,
+      "all_time_claude_commits": 0,
+      "total_merged_prs": 160,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 184,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "Cargo.toml",
+        "apps/adaptive-shell/Cargo.toml",
+        "capsules/capsule-agents/Cargo.toml",
+        "capsules/capsule-cli/Cargo.toml",
+        "capsules/capsule-context-engine/Cargo.toml",
+        "capsules/capsule-forge/Cargo.toml",
+        "capsules/capsule-fs/Cargo.toml",
+        "capsules/capsule-hook-adapter-oracle/Cargo.toml",
+        "capsules/capsule-hook-bridge/Cargo.toml",
+        "capsules/capsule-http/Cargo.toml",
+        "capsules/capsule-identity/Cargo.toml",
+        "capsules/capsule-mcp/Cargo.toml",
+        "capsules/capsule-memory/Cargo.toml",
+        "capsules/capsule-meta-harness/Cargo.toml",
+        "capsules/capsule-openai-compat/Cargo.toml",
+        "capsules/capsule-openai/Cargo.toml",
+        "capsules/capsule-prompt-builder/Cargo.toml",
+        "capsules/capsule-react/Cargo.toml",
+        "capsules/capsule-registry/Cargo.toml",
+        "capsules/capsule-rhai/Cargo.toml",
+        "capsules/capsule-router/Cargo.toml",
+        "capsules/capsule-session/Cargo.toml",
+        "capsules/capsule-shell/Cargo.toml",
+        "capsules/capsule-skills/Cargo.toml",
+        "capsules/capsule-surface-catalog/Cargo.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "none",
+      "total_dependencies_seen": 19,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "ahash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "aos-mcp-broker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "astrid-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "astrid-crypto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "astrid-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "astrid-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "astrid-uplink",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "axum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "blake3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "capsule-surface-model",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fs2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rhai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "semver",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "uuid",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "tokio-rs/axum",
+          "ecosystem": "cargo",
+          "package": "axum",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 6.0
+        },
+        {
+          "repo": "astrid-runtime/astrid",
+          "ecosystem": "cargo",
+          "package": "astrid-core",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        },
+        {
+          "repo": "tokio-rs/tokio",
+          "ecosystem": "cargo",
+          "package": "tokio",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "claude-code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

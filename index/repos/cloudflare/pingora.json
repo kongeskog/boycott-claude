@@ -110,20 +110,20 @@
     }
   ],
   "scores": {
-    "score": 85,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 84,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 12,
       "direct_deps": 0,
-      "transitive_deps": 4,
+      "transitive_deps": 6,
       "references": 0,
       "intrinsic_total": 12,
-      "total": 15
+      "total": 16
     },
     "reasons": [
       "7/200 recent commits (3.5%) Claude-authored/co-authored",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
+      "Depends on lower-scoring indexed repo crossbeam-rs/crossbeam (score 91/100 via crossbeam-queue, depth 1)"
     ]
   },
   "evidence": {
@@ -1336,6 +1336,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "crossbeam-rs/crossbeam",
+          "ecosystem": "cargo",
+          "package": "crossbeam-queue",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
