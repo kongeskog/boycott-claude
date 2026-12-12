@@ -137,7 +137,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [fxsjy/jieba](https://github.com/fxsjy/jieba) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fxsjy/jieba.json) |
 | **100/100** | `A` (Clean) | [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gar-b-age/cooklikehoc.json) |
 
-See all **1109** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1124** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
