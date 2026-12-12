@@ -1,0 +1,159 @@
+{
+  "repo": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "scored_at": "2026-12-12T11:34:15Z",
+  "description": "Public repository for Agent Skills",
+  "primary_language": "Python",
+  "stars": 207244,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [],
+  "scores": {
+    "score": 0,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 100,
+      "direct_deps": 0,
+      "transitive_deps": 59,
+      "references": 5,
+      "intrinsic_total": 100,
+      "total": 100
+    },
+    "reasons": [
+      "Owned by Anthropic GitHub org (anthropics)",
+      "Transitive Anthropic SDK (anthropic, depth 2, runtime): com.github.anthropics/skills -> anthropic",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-python (score 0/100 via anthropic, depth 2)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": true,
+      "owner_login": "anthropics",
+      "recent_commits_sampled": 66,
+      "recent_claude_commits": 9,
+      "recent_claude_commit_ratio": 0.1364,
+      "recent_claude_commit_shas": [
+        "c82f95bc9d46",
+        "6e83444fface",
+        "dbd4588f9e10",
+        "683bc88e56f3",
+        "34040c9c5685",
+        "1ed29a03dc85",
+        "69c0b1a06741",
+        "f23222824449",
+        "00756142ab04"
+      ],
+      "recent_staff_commits": 28,
+      "recent_staff_commit_ratio": 0.4242,
+      "total_commits_default_branch": 66,
+      "all_time_claude_commits": 9,
+      "total_merged_prs": 65,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 0,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "skills/slack-gif-creator/requirements.txt"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 6,
+      "direct_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "imageio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "imageio-ffmpeg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "numpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pillow",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mcp",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [
+        {
+          "ecosystem": "pypi",
+          "package": "anthropic",
+          "tier": "core_sdk",
+          "depth": 2,
+          "scope": "runtime",
+          "chain": [
+            "com.github.anthropics/skills",
+            "anthropic"
+          ]
+        }
+      ],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-python",
+          "ecosystem": "pypi",
+          "package": "anthropic",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 25.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code",
+            "Claude.ai",
+            "anthropic",
+            "anthropic.com"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

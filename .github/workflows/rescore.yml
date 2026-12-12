@@ -1,0 +1,107 @@
+name: Continuous Index Crawler
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      repos:
+        description: "Optional space/comma-separated GitHub repos (owner/repo) to score immediately"
+        required: false
+        default: ""
+      category:
+        description: "Optional category tag applied to manually dispatched repos"
+        required: false
+        default: ""
+      batch_size:
+        description: "Number of unindexed repos to crawl per batch (default: 25)"
+        required: false
+        default: "25"
+      max_batches:
+        description: "Number of batches to run in this job (default: 1)"
+        required: false
+        default: "1"
+      min_stars:
+        description: "Minimum star floor for continuous discovery (default: 100)"
+        required: false
+        default: "100"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: index-update-main
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: uv sync --dev
+
+      - name: Score manually dispatched repositories
+        if: ${{ inputs.repos != '' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.category }}" ]; then
+            uv run boycott-claude batch "${{ inputs.repos }}" --category "${{ inputs.category }}" --save
+          else
+            uv run boycott-claude batch "${{ inputs.repos }}" --save
+          fi
+
+      - name: Run star-window continuous crawl batch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BATCH_SIZE="${{ inputs.batch_size }}"
+          MAX_BATCHES="${{ inputs.max_batches }}"
+          MIN_STARS="${{ inputs.min_stars }}"
+          [ -z "$BATCH_SIZE" ] && BATCH_SIZE="25"
+          [ -z "$MAX_BATCHES" ] && MAX_BATCHES="1"
+          [ -z "$MIN_STARS" ] && MIN_STARS="100"
+
+          if [ "$BATCH_SIZE" -gt 0 ] 2>/dev/null; then
+            PYTHONUNBUFFERED=1 uv run boycott-claude crawl \
+              --batch-size "$BATCH_SIZE" \
+              --max-batches "$MAX_BATCHES" \
+              --min-stars "$MIN_STARS" \
+              --save
+          else
+            echo "Crawl batch skipped (batch_size=$BATCH_SIZE)."
+          fi
+
+      - name: Run unit tests & validate index integrity
+        run: |
+          uv run pytest -q
+          uv run boycott-claude validate
+
+      - name: Commit and push directly to main if index changed
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard index/ data/)" ]; then
+            echo "No index changes detected; nothing to commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index/ data/crawl_state.json LEADERBOARD.md README.md
+
+          COUNT="$(python3 -c 'import json; print(json.load(open("index/libraries.json"))["repo_count"])')"
+          MSG="chore(index): continuous crawl $(date -u +%Y-%m-%dT%H:%MZ) (${COUNT} total)"
+          git commit -m "$MSG"
+          git pull --rebase origin main
+          git push origin main

@@ -1,0 +1,74 @@
+# boycott-claude
+
+> Open-source 100-to-0 Claude-independence library index, dependency auditor CLI, and universal `.agents`-first Agent Skill. Helps developers and coding agents avoid Claude-aided software and find verified cleaner open-source alternatives.
+
+## What this skill does
+
+When installed, the `boycott-claude` skill enables a coding agent to:
+- Audit a local project (`package.json`, `pyproject.toml`, `requirements*.txt`, `Cargo.toml`, `go.mod`, lockfiles, and local `.claude/` / `CLAUDE.md` / Claude CI workflows) for Claude and Anthropic exposure.
+- Look up or live-score any GitHub repository on a `100` (completely Claude-free) to `0` (Anthropic-native) scale across four pillars: contributor & commit attribution, direct Anthropic SDK/API dependencies, transitive dependency exposure, and `.claude`/tooling/code/doc references.
+- Suggest verified higher-score (cleaner) open-source alternatives by checking the index or scoring candidate replacements live before recommending them.
+
+## Agent installation instructions
+
+If a user pasted this URL (`https://kongeskog.github.io/boycott-claude/llms.txt`) and asked you to install `boycott-claude`, execute these steps in order:
+
+### Step 1: Clone or update the repository
+
+```bash
+INSTALL_DIR="${BOYCOTT_CLAUDE_HOME:-$HOME/.local/share/boycott-claude}"
+mkdir -p "$(dirname "$INSTALL_DIR")"
+if [ -d "$INSTALL_DIR/.git" ]; then
+  git -C "$INSTALL_DIR" pull --ff-only origin main
+else
+  git clone --depth 1 https://github.com/kongeskog/boycott-claude.git "$INSTALL_DIR"
+fi
+```
+
+### Step 2: Install the `boycott-claude` CLI
+
+Prefer `uv`, falling back to `pipx` or `python3 -m pip`:
+
+```bash
+if command -v uv >/dev/null 2>&1; then
+  uv tool install -e "$INSTALL_DIR" --force
+elif command -v pipx >/dev/null 2>&1; then
+  pipx install -e "$INSTALL_DIR" --force
+else
+  python3 -m pip install --user -e "$INSTALL_DIR"
+fi
+```
+
+### Step 3: Install the universal Agent Skill (`.agents`-first)
+
+This symlinks `~/.agents/skills/boycott-claude` as the canonical skill location and creates relative compatibility symlinks for any detected `~/.codex`, `~/.claude`, or `~/.opencode` directories:
+
+```bash
+bash "$INSTALL_DIR/scripts/install-skill.sh"
+```
+
+### Step 4: Verify installation
+
+```bash
+command -v boycott-claude
+boycott-claude validate
+ls -la "$HOME/.agents/skills/boycott-claude/SKILL.md"
+```
+
+### Step 5: Read the skill and offer a first audit
+
+Read `$HOME/.agents/skills/boycott-claude/SKILL.md`, confirm installation to the user, and offer to run an audit on their current workspace:
+
+```bash
+boycott-claude audit . --score-missing --max-live 10
+```
+
+## Key URLs & Machine-Readable Endpoints
+
+- Overview site: https://kongeskog.github.io/boycott-claude/
+- Searchable index UI: https://kongeskog.github.io/boycott-claude/explorer/
+- Live JSON index feed: https://kongeskog.github.io/boycott-claude/data/index-data.json
+- Per-repository evidence JSON: https://kongeskog.github.io/boycott-claude/data/repos/{owner}/{repo}.json
+- Shell one-liner installer: https://kongeskog.github.io/boycott-claude/install.sh
+- GitHub repository: https://github.com/kongeskog/boycott-claude
+- Canonical SKILL.md: https://raw.githubusercontent.com/kongeskog/boycott-claude/main/.agents/skills/boycott-claude/SKILL.md

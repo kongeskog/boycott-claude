@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search index · boycott-claude</title>
+  <meta name="description" content="Search and filter every open-source GitHub library scored in the boycott-claude 100-to-0 Claude-independence index, and inspect full commit, dependency, and .claude tooling evidence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css?v=4">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../">
+        <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="14" height="14" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="3.5" y1="12.5" x2="12.5" y2="3.5" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span>boycott-claude</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../#ecosystem">Ecosystem data</a>
+        <a href="../#reasoning">Why it matters</a>
+        <a href="../#lobbying">Lobbying and Congress</a>
+        <a href="../#install">Install skill</a>
+        <a href="./" aria-current="page">Search index</a>
+      </nav>
+
+      <a class="btn-pill btn-secondary" href="https://github.com/kongeskog/boycott-claude" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-section" style="padding-top: 48px; padding-bottom: 64px; border-bottom: none;">
+      <div class="container">
+        <div class="section-intro" style="margin-bottom: 32px;">
+          <div class="section-intro-head">
+            <h1 class="h-section">Search the open-source index.</h1>
+          </div>
+          <div class="section-intro-copy">
+            <p class="prose">
+              Filter every scored repository by name, package, ecosystem, grade, or detected Claude signal. Select any row to inspect commit ratios, SDK chains, <span class="mono">.claude</span> paths, and cleaner alternatives.
+            </p>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="explorer-controls" role="search" aria-label="Filter indexed libraries">
+          <div class="field">
+            <label for="filter-q">Search repository, package, or finding</label>
+            <input id="filter-q" type="search" placeholder="e.g. flask, pydantic, anthropic, prisma..." autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="filter-grade">Grade</label>
+            <select id="filter-grade">
+              <option value="all">All grades</option>
+              <option value="A">A · Clean (100)</option>
+              <option value="B">B · Minimal (85–99)</option>
+              <option value="C">C · Moderate (60–84)</option>
+              <option value="D">D · Heavy (30–59)</option>
+              <option value="F">F · Anthropic-Native (0–29)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="filter-eco">Ecosystem</label>
+            <select id="filter-eco">
+              <option value="all">All ecosystems</option>
+              <option value="pypi">Python (PyPI)</option>
+              <option value="npm">JS / TS (npm)</option>
+              <option value="cargo">Rust (Cargo)</option>
+              <option value="go">Go</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="filter-signal">Signal</label>
+            <select id="filter-signal">
+              <option value="all">Any signal</option>
+              <option value="clean">100/100 Clean only</option>
+              <option value="claude_commits">Has Claude commits</option>
+              <option value="dot_claude_or_md">Has .claude/ or CLAUDE.md</option>
+              <option value="direct_sdk">Has direct Anthropic SDK</option>
+              <option value="claude_ci">Has Claude CI workflow</option>
+              <option value="anthropic_staff">Has Anthropic staff contributor</option>
+              <option value="transitive">Has transitive exposure</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="filter-sort">Sort by</label>
+            <select id="filter-sort">
+              <option value="score_desc">Score: Cleanest first</option>
+              <option value="score_asc">Score: Most dependent first</option>
+              <option value="commits_desc">Recent Claude commit %</option>
+              <option value="stars_desc">GitHub stars</option>
+              <option value="name_asc">Repository name (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="explorer-status">
+          <span id="status-count" aria-live="polite">Loading index...</span>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <span class="caption" id="status-updated"></span>
+            <button class="tab-btn" type="button" id="reset-filters">Reset filters</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table" id="index-table">
+            <caption class="sr-only">Scored open-source libraries ranked by Claude-independence score</caption>
+            <thead>
+              <tr>
+                <th scope="col">Library</th>
+                <th scope="col">Ecosystems</th>
+                <th scope="col" class="is-num">Score</th>
+                <th scope="col">Grade</th>
+                <th scope="col" class="is-num">Attr</th>
+                <th scope="col" class="is-num">Direct</th>
+                <th scope="col" class="is-num">Trans</th>
+                <th scope="col" class="is-num">Refs</th>
+                <th scope="col">Primary finding</th>
+              </tr>
+            </thead>
+            <tbody id="index-tbody">
+              <tr>
+                <td colspan="9" class="caption">Loading live index data...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="explorer-status" id="pagination-bar" style="margin-top: 24px; margin-bottom: 0; display: none;">
+          <span id="page-info" class="num">Page 1 of 1</span>
+          <div style="display: flex; gap: 8px;">
+            <button class="tab-btn" type="button" id="page-prev">Previous</button>
+            <button class="tab-btn" type="button" id="page-next">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-over Evidence Inspector -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="drawer-panel" id="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-top">
+      <div>
+        <h2 class="h-sub mono" id="drawer-title">Repository</h2>
+        <p class="caption" id="drawer-meta"></p>
+      </div>
+      <button class="tab-btn" type="button" id="drawer-close" aria-label="Close evidence inspector">Close</button>
+    </div>
+    <div id="drawer-body"></div>
+  </aside>
+
+  <footer class="site-footer" style="border-top: 1px solid var(--border);">
+    <div class="container footer-inner">
+      <span class="brand-mark">
+        <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="14" height="14" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="3.5" y1="12.5" x2="12.5" y2="3.5" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span>boycott-claude · Live index synced from <span class="mono">index/libraries.json</span></span>
+      </span>
+      <div class="footer-links">
+        <a href="../">Overview</a>
+        <a href="https://github.com/kongeskog/boycott-claude" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/kongeskog/boycott-claude/blob/main/index/libraries.json" target="_blank" rel="noopener noreferrer">Raw JSON ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/explorer.js?v=4"></script>
+</body>
+</html>

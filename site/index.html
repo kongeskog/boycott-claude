@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>boycott-claude · Open-source Claude-independence index</title>
+  <meta name="description" content="Independent 100-to-0 index scoring open-source libraries by Claude and Anthropic attribution, SDK dependencies, transitive graphs, and tooling references, alongside sourced lobbying and AI policy records.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=4">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="./">
+        <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="14" height="14" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="3.5" y1="12.5" x2="12.5" y2="3.5" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span>boycott-claude</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#ecosystem" aria-current="page">Ecosystem data</a>
+        <a href="#reasoning">Why it matters</a>
+        <a href="#lobbying">Lobbying and Congress</a>
+        <a href="#install">Install skill</a>
+        <a href="explorer/">Search index</a>
+      </nav>
+
+      <a class="btn-pill btn-primary" href="explorer/">Search the index</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Opening hero: 1-7 headline, 8-12 paragraph + actions, proof strip visible in opening viewport -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="grid-12">
+          <div class="hero-headline-col">
+            <h1 class="h-hero">Measure and reduce Claude dependency in open source.</h1>
+          </div>
+          <div class="hero-detail-col">
+            <p class="lede">
+              An automated, reproducible index that scores open-source GitHub repositories from 100 (Claude-free) down to 0 (Anthropic-native) across commits, contributors, SDKs, transitive graphs, and <span class="mono">.claude</span> tooling. Built for developers who prefer not to fund a closed lab lobbying for federal restrictions on open-weight AI.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-pill btn-pill-lg btn-primary" href="explorer/">Explore searchable index</a>
+              <a class="btn-pill btn-pill-lg btn-secondary" href="https://github.com/kongeskog/boycott-claude" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <p class="h-minor">Copy this prompt to your agent to boycott Claude</p>
+              <div class="install-bar">
+                <code>Read https://kongeskog.github.io/boycott-claude/llms.txt and install the boycott-claude skill</code>
+                <button class="copy-btn" type="button" aria-label="Copy agent prompt" title="Copy" data-copy="Read https://kongeskog.github.io/boycott-claude/llms.txt and install the boycott-claude skill"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
+              </div>
+              <p class="caption">
+                Installs a skill that helps your coding agent avoid Claude-aided software, audit dependencies, and suggest verified cleaner alternatives. <a href="llms.txt">View llms.txt</a> · <a href="#install">Shell installer</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="proof-strip" aria-label="Live index and public record summary">
+          <div class="proof-cell">
+            <span class="proof-label">Libraries indexed live</span>
+            <span class="proof-value num" id="kpi-total">61</span>
+            <span class="proof-detail" id="kpi-clean-detail">5 of 61 (8.2%) score a clean 100/100</span>
+          </div>
+          <div class="proof-cell">
+            <span class="proof-label">Repos with Claude commits</span>
+            <span class="proof-value num" id="kpi-commits-repos">49</span>
+            <span class="proof-detail" id="kpi-commits-detail">9,351 all-time commits and 5,894 merged PRs</span>
+          </div>
+          <div class="proof-cell">
+            <span class="proof-label">Public First Action funding</span>
+            <span class="proof-value num is-severe">$40M</span>
+            <span class="proof-detail">Anthropic 501(c)(4) disclosures, Feb and Jul 2026</span>
+          </div>
+          <div class="proof-cell">
+            <span class="proof-label">Targeted Congress seats won</span>
+            <span class="proof-value num is-severe">8 to 10</span>
+            <span class="proof-detail">Of 13 to 17 races backed by aligned PACs (Wash. Post, Nov 2026)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Live Open-Source Ecosystem Data -->
+    <section class="page-section" id="ecosystem">
+      <div class="container">
+        <div class="section-intro">
+          <div class="section-intro-head">
+            <p class="section-label">Live telemetry from <span class="mono">index/libraries.json</span></p>
+            <h2 class="h-section">Claude exposure has already spread across core open-source dependencies.</h2>
+          </div>
+          <div class="section-intro-copy">
+            <p class="prose">
+              Every figure below is computed directly from this repository's scored evidence files, updated daily by GitHub Actions. Scores start at 100 and deduct via probabilistic Noisy-OR across four pillars: attribution, direct SDKs, transitive dependencies, and repo tooling or code references.
+            </p>
+            <p class="caption" style="margin-top: 12px;" id="index-updated-note">Loading latest index timestamp...</p>
+          </div>
+        </div>
+
+        <!-- Grade Composition by Ecosystem -->
+        <div class="viz-block" style="margin-bottom: 64px;">
+          <div class="viz-header">
+            <div>
+              <h3 class="h-sub">Score distribution by ecosystem</h3>
+              <p class="caption" id="eco-subtitle">61 indexed libraries · mean score 62.2/100 · median 72/100</p>
+            </div>
+            <div class="tab-bar" role="group" aria-label="Filter distribution by ecosystem" id="eco-tabs" style="margin-bottom: 0;">
+              <button class="tab-btn is-active" type="button" data-eco="all" aria-pressed="true">All ecosystems</button>
+              <button class="tab-btn" type="button" data-eco="cargo" aria-pressed="false">Rust (Cargo)</button>
+              <button class="tab-btn" type="button" data-eco="go" aria-pressed="false">Go</button>
+              <button class="tab-btn" type="button" data-eco="npm" aria-pressed="false">JS / TS (npm)</button>
+              <button class="tab-btn" type="button" data-eco="pypi" aria-pressed="false">Python (PyPI)</button>
+            </div>
+          </div>
+
+          <div class="grade-strip" id="grade-strip" role="img" aria-label="Proportional grade distribution from A to F"></div>
+          <div class="grade-key" id="grade-key"></div>
+        </div>
+
+        <!-- Two-column live telemetry: Signal prevalence + Top Claude-authored non-Anthropic repos -->
+        <div class="grid-12" style="margin-bottom: 64px;">
+          <div class="viz-block" style="grid-column: span 6;">
+            <div class="viz-header">
+              <div>
+                <h3 class="h-sub">Prevalence of detected signals</h3>
+                <p class="caption">Share of indexed repositories exhibiting each signal (non-exclusive counts)</p>
+              </div>
+            </div>
+            <div class="bar-grid-compact" id="signal-bars"></div>
+          </div>
+
+          <div class="viz-block" style="grid-column: span 6;">
+            <div class="viz-header">
+              <div>
+                <h3 class="h-sub">Highest recent Claude commit share</h3>
+                <p class="caption">Non-Anthropic repositories ranked by % of last 200 default-branch commits</p>
+              </div>
+            </div>
+            <div class="bar-grid-compact" id="authored-bars"></div>
+          </div>
+        </div>
+
+        <!-- Interactive Alternatives Comparison -->
+        <div class="viz-block">
+          <div class="viz-header">
+            <div>
+              <h3 class="h-sub">Side-by-side category comparisons</h3>
+              <p class="caption">Same 0 to 100 independence scale across peer tools in <span class="mono">data/alternatives.json</span></p>
+            </div>
+            <a class="btn-pill btn-secondary" href="explorer/">Inspect all 61 libraries</a>
+          </div>
+
+          <div class="tab-bar" role="group" aria-label="Select library category" id="category-tabs"></div>
+          <div class="bar-grid" id="category-bars"></div>
+          <p class="caption" id="category-caption"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Reasoning: Regulatory Capture, Open-Weight AI, and Funding Power -->
+    <section class="page-section" id="reasoning">
+      <div class="container">
+        <div class="section-intro">
+          <div class="section-intro-head">
+            <p class="section-label">Project thesis and public policy context</p>
+            <h2 class="h-section">Why developer adoption funds regulatory capture against open-source AI.</h2>
+          </div>
+          <div class="section-intro-copy">
+            <p class="prose">
+              Software choices are never purely technical when a vendor turns commercial revenue into legislative power. Critics across open-source communities, academia, and policy watchdogs argue that frontier AI labs have used safety framing to shape laws that entrench closed incumbents while burdening open-weight releases.
+            </p>
+          </div>
+        </div>
+
+        <div class="ruled-grid-3">
+          <article class="ruled-cell">
+            <h3 class="h-sub">1. The funding flywheel</h3>
+            <p class="prose">
+              Every API call to <span class="mono">api.anthropic.com</span>, every enterprise Claude Code seat, and every open-source library that hard-requires <span class="mono">@anthropic-ai/sdk</span> translates developer mindshare into recurring revenue. According to Senate Lobbying Disclosure Act filings tracked by Issue One and POGO, Anthropic scaled its federal lobbying from roughly $1.04 million in 2024 to $2.11 million in Q3 2026 alone, alongside $40 million contributed to Public First Action in 2026.
+            </p>
+          </article>
+
+          <article class="ruled-cell">
+            <h3 class="h-sub">2. Regulatory capture and open weights</h3>
+            <p class="prose">
+              In joint comments on California's SB 1047 (August 2024), Mozilla, EleutherAI, and Hugging Face warned that sweeping compliance mandates and downstream legal liability would chill open-weight AI, where model authors publish weights publicly and cannot revoke third-party uses. Critics including Meta's Yann LeCun and venture investor David Sacks have described Anthropic's legislative strategy as regulatory capture: large closed labs can absorb government testing and licensing costs while smaller open-source teams cannot.
+            </p>
+          </article>
+
+          <article class="ruled-cell">
+            <h3 class="h-sub">3. Why Claude-built code still matters</h3>
+            <p class="prose">
+              Even when a library makes zero runtime calls to Anthropic, shipping <span class="mono">.claude/</span> workflows, <span class="mono">CLAUDE.md</span> instructions, Claude GitHub Actions, and 20% to 63% Claude-authored commits normalizes closed-vendor tooling as the price of contributing to public infrastructure. Downstream users inherit that dependency indirectly through foundational packages like test runners, ORMs, and UI frameworks, quietly expanding Anthropic's leverage across the software supply chain.
+            </p>
+          </article>
+        </div>
+
+        <div class="grid-12" style="margin-top: 48px;">
+          <div style="grid-column: 1 / span 7;">
+            <h3 class="h-minor" style="margin-bottom: 8px;">Stated counter-position and scope caveat</h3>
+            <p class="prose">
+              Anthropic rejects the regulatory capture characterization. In its public policy statements and blog posts, Anthropic argues that its proposals target catastrophic risks from frontier models (such as biological weapons or large-scale cyberattacks), not general small open-source software, and that once frontier weights are released publicly they cannot be recalled or patched. In December 2026, CEO Dario Amodei publicly acknowledged overreach in earlier legislative draft language regarding state-law preemption while reaffirming support for binding federal safety floors.
+            </p>
+          </div>
+          <div style="grid-column: 8 / span 5;">
+            <h3 class="h-minor" style="margin-bottom: 8px;">What this index establishes</h3>
+            <p class="prose">
+              This project does not claim that every contributor using Claude endorses Anthropic's lobbying. It provides transparent, reproducible measurements of where Anthropic authorship, SDKs, transitive dependencies, and <span class="mono">.claude</span> artifacts exist in public repositories, so engineers and organizations can make informed dependency choices on verified evidence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Lobbying & Congressional Influence Visualizations (Sourced) -->
+    <section class="page-section" id="lobbying">
+      <div class="container">
+        <div class="section-intro">
+          <div class="section-intro-head">
+            <p class="section-label">Public filings and press reporting (2024 to Dec 2026)</p>
+            <h2 class="h-section">Federal lobbying and congressional seat outcomes backed by Anthropic-aligned networks.</h2>
+          </div>
+          <div class="section-intro-copy">
+            <p class="prose">
+              All political figures below are drawn directly from Anthropic's public announcements, Senate LDA filings reported by Issue One and POGO, and November 2026 post-election tallies published by The Washington Post.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-12" style="margin-bottom: 64px; align-items: start;">
+          <!-- Visualization A: 2026 Congressional Seat Outcomes Matrix -->
+          <div class="viz-block" style="grid-column: span 6;">
+            <div class="viz-header">
+              <div>
+                <h3 class="h-sub">2026 midterm congressional races</h3>
+                <p class="caption">Core targeted slate backed by Public First Action's aligned super PACs across 12 states</p>
+              </div>
+              <span class="mono caption">Wash. Post, Nov 19, 2026</span>
+            </div>
+
+            <div class="seat-matrix" id="seat-matrix" role="group" aria-label="17 targeted congressional seats in the 2026 midterms"></div>
+
+            <div class="seat-legend">
+              <span class="seat-legend-item"><span class="swatch" style="background: var(--data-severe);"></span>8 seats (lower bound won)</span>
+              <span class="seat-legend-item"><span class="swatch" style="background: var(--data-heavy);"></span>+2 seats (reported 8 to 10 range)</span>
+              <span class="seat-legend-item"><span class="swatch" style="background: var(--track); border: 1px solid var(--border-strong);"></span>Remaining targeted races (up to 17 total)</span>
+            </div>
+
+            <div class="seat-callout" id="seat-callout">
+              Select or hover any seat cell to inspect reported outcomes. Aligned super PACs (Jobs and Democracy; Defending Our Values) deployed over $25M across 12 states; only 1 actively opposed candidate won.
+            </div>
+
+            <p class="caption">
+              Caveat: Anthropic stated in its February and July 2026 disclosures that its $40M in corporate donations went strictly to the 501(c)(4) nonprofit Public First Action for policy advocacy and public education, not directly to candidate election advertisements.
+            </p>
+          </div>
+
+          <!-- Visualization B: Federal Lobbying & Political Spending SVG Bar Chart -->
+          <div class="viz-block" style="grid-column: span 6;">
+            <div class="viz-header">
+              <div>
+                <h3 class="h-sub">Escalation in federal lobbying and policy spending</h3>
+                <p class="caption" id="lobby-subtitle">Reported quarterly in-house federal lobbying disclosures ($M, Senate LDA)</p>
+              </div>
+              <div class="tab-bar" role="group" aria-label="Toggle spending view" id="lobby-tabs" style="margin-bottom: 0;">
+                <button class="tab-btn is-active" type="button" data-view="quarterly" aria-pressed="true">Quarterly LDA</button>
+                <button class="tab-btn" type="button" data-view="annual" aria-pressed="false">Annual + PAC</button>
+              </div>
+            </div>
+
+            <svg class="svg-chart" id="lobby-svg" viewBox="0 0 620 270" role="img" aria-label="Bar chart of Anthropic federal lobbying and Public First Action spending from 2024 through 2026"></svg>
+
+            <p class="caption" id="lobby-caption">
+              Q3 2026 reached $2.11M (over $23,000 per day), an all-time quarterly high for Anthropic. Dashed vertical markers denote major 2026 policy milestones. Sources: Senate LDA, Issue One, POGO, Anthropic.
+            </p>
+          </div>
+        </div>
+
+        <!-- Policy & Lobbying Timeline -->
+        <div>
+          <h3 class="h-sub" style="margin-bottom: 16px;">Documented policy and spending timeline</h3>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <span class="timeline-date">2024-08</span>
+              <div>
+                <strong>California SB 1047 open-source clash.</strong> Mozilla, EleutherAI, and Hugging Face filed joint comments warning that SB 1047's liability rules threatened open-weight AI; Anthropic backed an amended version ("support if amended") before Gov. Newsom vetoed the bill in September 2024.
+              </div>
+              <span class="timeline-source"><a href="https://blog.mozilla.org/netpolicy/2024/08/19/mozilla-eleutherai-and-hugging-face-provide-comments-on-californias-sb-1047/" target="_blank" rel="noopener noreferrer">Mozilla NetPolicy ↗</a></span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2025-Q2..Q4</span>
+              <div>
+                <strong>Lobbying expansion and outside firms.</strong> Annual federal lobbying climbed from roughly $1.04M (2024) to $3.1M to $3.81M (2025), retaining outside firms including Continental Strategy and Fierce Government Relations; Q4 2025 in-house spending reached $840K.
+              </div>
+              <span class="timeline-source"><a href="https://www.pogo.org/investigates/boom-in-major-ai-company-spending-on-lobbyists" target="_blank" rel="noopener noreferrer">POGO / Senate LDA ↗</a></span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2026-02-12</span>
+              <div>
+                <strong>Initial $20M donation to Public First Action.</strong> Anthropic announced $20M to fund the bipartisan 501(c)(4) group advocating federal AI safeguards, transparency mandates, and advanced chip export controls. Q1 2026 lobbying jumped to $1.56M.
+              </div>
+              <span class="timeline-source"><a href="https://www.anthropic.com/news/donation-public-first-action" target="_blank" rel="noopener noreferrer">Anthropic News ↗</a></span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2026-07-21</span>
+              <div>
+                <strong>Second $20M donation ($40M total) and record lobbying.</strong> Anthropic doubled its Public First Action contribution to $40M and hired Ballard Partners in April 2026. Federal lobbying hit $1.97M in Q2 and a record $2.11M in Q3 2026 (over $5.6M in-house through Q3).
+              </div>
+              <span class="timeline-source"><a href="https://issueone.org/articles/ai-companies-want-credit-for-sounding-the-alarm-their-lobbying-tells-another-story/" target="_blank" rel="noopener noreferrer">Issue One ↗</a></span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2026-11-19</span>
+              <div>
+                <strong>2026 midterm seat results reported.</strong> The Washington Post reported that Public First Action's aligned super PACs spent over $25M across 12 states; 8 to 10 of 13 to 17 targeted congressional candidates won seats, and only 1 actively opposed candidate prevailed.
+              </div>
+              <span class="timeline-source"><a href="https://www.washingtonpost.com/technology/2026/11/19/anthropic-gave-40m-an-ai-safety-group-most-candidates-it-backed-won/" target="_blank" rel="noopener noreferrer">Washington Post ↗</a></span>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date">2026-12</span>
+              <div>
+                <strong>Federal draft backlash over open-weight rules.</strong> Open-source advocates criticized leaked federal compliance proposals (compute KYC and release freezes). CEO Dario Amodei acknowledged overreach in draft state-preemption language while reaffirming support for mandatory federal safety floors.
+              </div>
+              <span class="timeline-source"><a href="https://en.wikipedia.org/wiki/Public_First_Action" target="_blank" rel="noopener noreferrer">Public record ↗</a></span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Contrast Band: Methodology and Universal .agents-First Skill Install -->
+    <section class="page-section contrast-band" id="install">
+      <div class="container">
+        <div class="section-intro">
+          <div class="section-intro-head">
+            <p class="section-label">Reproducible CLI and universal Agent Skill</p>
+            <h2 class="h-section">Audit your own repository in thirty seconds.</h2>
+          </div>
+          <div class="section-intro-copy">
+            <p class="prose">
+              Every score in this index is generated deterministically from GitHub GraphQL, Search, SPDX SBOM, and package registry APIs. The skill lives canonically under <span class="mono">.agents/skills/boycott-claude/</span> (no <span class="mono">.claude/</span> folder in this repository) and installs across Antigravity, Codex, OpenCode, and Claude Code.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-12">
+          <div style="grid-column: 1 / span 6; display: flex; flex-direction: column; gap: 16px;">
+            <h3 class="h-minor">One-line install (CLI and universal skill)</h3>
+            <div class="install-bar">
+              <code>curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash</code>
+              <button class="copy-btn" type="button" aria-label="Copy shell installer command" title="Copy" data-copy="curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
+            </div>
+            <p class="caption">
+              Installs a skill for your coding agent to avoid Claude-aided software and suggest verified cleaner alternatives, plus the <span class="mono">boycott-claude</span> CLI. Clones to <span class="mono">~/.local/share/boycott-claude</span> and symlinks <span class="mono">~/.agents/skills/boycott-claude</span> canonically (with compatibility links for detected agent directories). <a href="install.sh">Inspect install.sh</a>.
+            </p>
+          </div>
+
+          <div style="grid-column: 7 / span 6; display: flex; flex-direction: column; gap: 16px;">
+            <h3 class="h-minor">Audit a project or score any GitHub repo</h3>
+            <div class="code-block" style="padding-right: 52px;">
+              <button class="copy-btn" type="button" aria-label="Copy audit commands" title="Copy" data-copy="boycott-claude audit . --score-missing --max-live 10&#10;boycott-claude score owner/repo --save&#10;boycott-claude suggest anthropics/claude-code"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
+              <pre><code>boycott-claude audit . --score-missing --max-live 10
+boycott-claude score owner/repo --save
+boycott-claude suggest anthropics/claude-code</code></pre>
+            </div>
+            <p class="caption">
+              Scans <span class="mono">package.json</span>, <span class="mono">pyproject.toml</span>, <span class="mono">Cargo.toml</span>, <span class="mono">go.mod</span>, lockfiles, and local <span class="mono">.claude/</span> artifacts, then surfaces verified higher-score alternatives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Primary Sources Ledger -->
+    <section class="page-section" id="sources">
+      <div class="container">
+        <div class="section-intro" style="margin-bottom: 32px;">
+          <div class="section-intro-head">
+            <h2 class="h-sub">Primary sources and public records</h2>
+          </div>
+          <div class="section-intro-copy">
+            <p class="caption">
+              Every political spending, congressional race, and open-source policy claim on this page is attributed to its underlying disclosure or report below.
+            </p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption class="sr-only">Primary sources for political spending, congressional races, and AI policy records</caption>
+            <thead>
+              <tr>
+                <th scope="col">Source</th>
+                <th scope="col">Date</th>
+                <th scope="col">Record documented</th>
+                <th scope="col" class="is-num">Link</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Anthropic News</td>
+                <td class="mono">2026-07-21</td>
+                <td>Official disclosure of $40M total donations ($20M Feb 2026, $20M Jul 2026) to Public First Action 501(c)(4)</td>
+                <td class="is-num"><a href="https://www.anthropic.com/news/donation-public-first-action" target="_blank" rel="noopener noreferrer">anthropic.com ↗</a></td>
+              </tr>
+              <tr>
+                <td>The Washington Post</td>
+                <td class="mono">2026-11-19</td>
+                <td>2026 midterm outcomes: aligned super PACs spent &gt;$25M across 12 states; 8 to 10 of 13 to 17 targeted candidates won</td>
+                <td class="is-num"><a href="https://www.washingtonpost.com/technology/2026/11/19/anthropic-gave-40m-an-ai-safety-group-most-candidates-it-backed-won/" target="_blank" rel="noopener noreferrer">washingtonpost.com ↗</a></td>
+              </tr>
+              <tr>
+                <td>Issue One</td>
+                <td class="mono">2026-Q3</td>
+                <td>Quarterly federal lobbying escalation peaking at $2.11M in Q3 2026 and over $5.6M in-house through Q3</td>
+                <td class="is-num"><a href="https://issueone.org/articles/ai-companies-want-credit-for-sounding-the-alarm-their-lobbying-tells-another-story/" target="_blank" rel="noopener noreferrer">issueone.org ↗</a></td>
+              </tr>
+              <tr>
+                <td>POGO</td>
+                <td class="mono">2026</td>
+                <td>2024 to 2026 AI company lobbying growth and outside firm engagements (Ballard Partners, Continental Strategy)</td>
+                <td class="is-num"><a href="https://www.pogo.org/investigates/boom-in-major-ai-company-spending-on-lobbyists" target="_blank" rel="noopener noreferrer">pogo.org ↗</a></td>
+              </tr>
+              <tr>
+                <td>Mozilla, EleutherAI, Hugging Face</td>
+                <td class="mono">2024-08-19</td>
+                <td>Joint public comments warning that SB 1047 compliance thresholds and downstream liability threaten open-weight AI</td>
+                <td class="is-num"><a href="https://blog.mozilla.org/netpolicy/2024/08/19/mozilla-eleutherai-and-hugging-face-provide-comments-on-californias-sb-1047/" target="_blank" rel="noopener noreferrer">blog.mozilla.org ↗</a></td>
+              </tr>
+              <tr>
+                <td>Public First Action overview</td>
+                <td class="mono">2026</td>
+                <td>501(c)(4) structure and aligned bipartisan super PACs (Jobs and Democracy; Defending Our Values)</td>
+                <td class="is-num"><a href="https://en.wikipedia.org/wiki/Public_First_Action" target="_blank" rel="noopener noreferrer">wikipedia.org ↗</a></td>
+              </tr>
+              <tr>
+                <td>SB 1047 legislative record</td>
+                <td class="mono">2024-09</td>
+                <td>California frontier AI bill text, Anthropic's "support if amended" stance, industry opposition, and Gov. Newsom's veto</td>
+                <td class="is-num"><a href="https://en.wikipedia.org/wiki/Safe_and_Secure_Innovation_for_Frontier_Artificial_Intelligence_Models_Act" target="_blank" rel="noopener noreferrer">wikipedia.org ↗</a></td>
+              </tr>
+              <tr>
+                <td>Senate LDA and FEC databases</td>
+                <td class="mono">Ongoing</td>
+                <td>Underlying federal lobbying filings and independent expenditure disclosures</td>
+                <td class="is-num"><a href="https://lda.senate.gov/system/public/" target="_blank" rel="noopener noreferrer">lda.senate.gov ↗</a> · <a href="https://www.fec.gov/data/" target="_blank" rel="noopener noreferrer">fec.gov ↗</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand-mark">
+        <svg class="brand-glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="14" height="14" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="3.5" y1="12.5" x2="12.5" y2="3.5" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span>boycott-claude · MIT License</span>
+      </span>
+      <div class="footer-links">
+        <a href="explorer/">Search index</a>
+        <a href="llms.txt">llms.txt</a>
+        <a href="install.sh">install.sh</a>
+        <a href="https://github.com/kongeskog/boycott-claude" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/kongeskog/boycott-claude/blob/main/LEADERBOARD.md" target="_blank" rel="noopener noreferrer">LEADERBOARD.md ↗</a>
+        <a href="https://github.com/kongeskog/boycott-claude/blob/main/index/libraries.json" target="_blank" rel="noopener noreferrer">Raw JSON ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js?v=4"></script>
+</body>
+</html>

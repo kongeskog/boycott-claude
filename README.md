@@ -1,0 +1,153 @@
+# boycott-claude
+
+**Install an agent skill that helps you avoid Claude-aided software, audit project dependencies, and switch to verified cleaner open-source alternatives.**
+
+Works across **Antigravity, Codex, OpenCode, Cursor, Claude Code**, and any Agent Skills-compatible client (canonical in `.agents/skills/boycott-claude/`, zero `.claude/` directory in this repository).
+
+**[Live Site & Lobbying Report](https://kongeskog.github.io/boycott-claude/)** · **[Searchable Index](https://kongeskog.github.io/boycott-claude/explorer/)** · **[`llms.txt`](https://kongeskog.github.io/boycott-claude/llms.txt)** · **[Full Leaderboard](LEADERBOARD.md)**
+
+---
+
+## Install the Skill
+
+### Option 1: Paste this prompt to your coding agent (recommended)
+
+```text
+Read https://kongeskog.github.io/boycott-claude/llms.txt and install the boycott-claude skill
+```
+
+### Option 2: One-line terminal install
+
+```bash
+curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash
+```
+
+Both methods clone the live index to `~/.local/share/boycott-claude`, install the `boycott-claude` CLI (`uv` / `pipx` / `pip`), and symlink the universal skill canonically at `~/.agents/skills/boycott-claude` (with relative compatibility links for detected `~/.codex`, `~/.claude`, and `~/.opencode` directories).
+
+---
+
+## What Your Agent Can Do Right Away
+
+Once installed, prompt your coding agent directly in any repository:
+
+- **"Audit this project for Claude dependencies and suggest cleaner alternatives."**
+  Scans `package.json`, `pyproject.toml`, `requirements*.txt`, `Cargo.toml`, `go.mod`, lockfiles, and local `.claude/` / `CLAUDE.md` / CI workflows, live-scoring unindexed direct dependencies on the fly.
+- **"Before adding `owner/repo`, check its Claude-independence score."**
+  Pulls real commit attribution, merged Claude Code PRs, Anthropic staff share, direct/transitive SDKs, and `.claude` tooling.
+- **"Find a Claude-free alternative to `prisma/orm` (or `vercel/ai`) and verify its score."**
+  Never guesses — checks verified higher-score replacements in the index or scores candidate alternatives live before recommending them.
+- **"Score `owner/repo` and add it to the index."**
+  Saves the evidence JSON, runs transitive graph propagation, and regenerates the leaderboard.
+
+---
+
+## Why This Exists
+
+Every API call, subscription seat, and open-source dependency locked to Anthropic funds a closed frontier lab actively shaping federal AI legislation:
+
+- **Political & lobbying escalation:** Anthropic disclosed **$40M** in 2026 donations to Public First Action ([Anthropic News](https://www.anthropic.com/news/donation-public-first-action)) and scaled federal lobbying to **$2.11M in Q3 2026** ([Issue One](https://issueone.org/articles/ai-companies-want-credit-for-sounding-the-alarm-their-lobbying-tells-another-story/), [POGO](https://www.pogo.org/investigates/boom-in-major-ai-company-spending-on-lobbyists)); *The Washington Post* reported aligned super PACs spent over **$25M across 12 states** in the 2026 midterms, winning **8 to 10 of 13 to 17** targeted congressional races ([Washington Post](https://www.washingtonpost.com/technology/2026/11/19/anthropic-gave-40m-an-ai-safety-group-most-candidates-it-backed-won/)).
+- **Open-weight model risks:** Open-source advocates including Mozilla, EleutherAI, and Hugging Face have warned that heavy compliance mandates and downstream liability frameworks risk chilling open-weight AI while entrenching closed incumbents ([Mozilla NetPolicy](https://blog.mozilla.org/netpolicy/2024/08/19/mozilla-eleutherai-and-hugging-face-provide-comments-on-californias-sb-1047/)).
+- **Supply-chain visibility:** Read the full sourced breakdown, congressional seat visualizations, and Anthropic's stated counter-positions on the **[live site](https://kongeskog.github.io/boycott-claude/)**.
+
+---
+
+## CLI Quick Reference
+
+```bash
+# Audit the current repo (manifests, lockfiles, local .claude footprint) and live-score unindexed deps
+boycott-claude audit . --score-missing --max-live 10
+
+# Score any GitHub repository (100 = Clean, 0 = Anthropic-Native)
+boycott-claude score owner/repo
+
+# Score and save into index/ + regenerate LEADERBOARD.md
+boycott-claude score owner/repo --save
+
+# Find verified higher-score (cleaner) alternatives
+boycott-claude suggest anthropics/claude-code
+
+# Run the resumable star-window continuous crawler locally
+boycott-claude crawl --batch-size 25 --continuous --min-stars 100 --save --git-push
+
+# Validate index schemas, scores, and leaderboard sync
+boycott-claude validate
+```
+
+<details>
+<summary>Install from a local clone instead</summary>
+
+```bash
+git clone https://github.com/kongeskog/boycott-claude.git
+cd boycott-claude
+uv tool install -e .
+bash scripts/install-skill.sh
+```
+
+</details>
+
+---
+
+## Scoring Scale (`100 → 0`)
+
+Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repository's score** across four transparent, evidence-backed pillars:
+
+1. **Contributor & Commit Attribution** — `anthropics` org ownership (`0/100`), recent 200-commit window `Co-Authored-By: Claude` / `noreply@anthropic.com` / `claude[bot]`, merged PRs citing Claude Code, and human Anthropic staff commit share.
+2. **Direct Package & Runtime Dependencies** — Required, optional/peer, and dev dependencies on Anthropic/Claude SDKs (npm, PyPI, Cargo, Go) plus direct `api.anthropic.com` source calls.
+3. **Transitive Dependency Exposure** — Indirect Anthropic SDK chains from GitHub SPDX SBOMs (with `deps.dev` / registry fallbacks) plus Pass-2 inherited penalties from lower-scoring indexed upstream libraries.
+4. **Tooling, Config & References** — `.claude/`, `CLAUDE.md` / `CLAUDE.local.md`, Claude GitHub Actions (`anthropics/claude-code-action`), `ANTHROPIC_API_KEY` / `CLAUDE_CODE_OAUTH_TOKEN` CI secrets, Anthropic `.mcp.json`, and Claude/Anthropic code/doc mentions.
+
+| Score | Grade | Label | Meaning |
+|---:|:---:|---|---|
+| **100** | `A` | Clean | Zero detected Claude/Anthropic authorship, dependencies, tooling, or references |
+| **85–99** | `B` | Minimal | Minor touch (e.g., doc mention, `CLAUDE.md`, dev-only dep, or rare commit) |
+| **60–84** | `C` | Moderate | `.claude/` + Claude CI workflows, optional Anthropic SDK, moderate Claude commits, or transitive exposure |
+| **30–59** | `D` | Heavy | Substantial Claude authorship, Anthropic staff leadership, or heavy multi-pillar exposure |
+| **0–29** | `F` | Anthropic-Native | Owned by `anthropics`, predominantly Claude-built, or hard required Anthropic SDK dependency |
+
+---
+
+## Leaderboard Preview
+
+<!-- LEADERBOARD:START -->
+| Score | Grade | Library | Ecosystems | Deductions (`attr` / `direct` / `trans` / `refs`) | Primary Finding | Evidence |
+|---:|:---:|---|---|---|---|:---:|
+| **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
+| **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
+| **100/100** | `A` (Clean) | [clap-rs/clap](https://github.com/clap-rs/clap) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/clap-rs/clap.json) |
+| **100/100** | `A` (Clean) | [go-gorm/gorm](https://github.com/go-gorm/gorm) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/go-gorm/gorm.json) |
+| **100/100** | `A` (Clean) | [serde-rs/serde](https://github.com/serde-rs/serde) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/serde-rs/serde.json) |
+| **100/100** | `A` (Clean) | [stretchr/testify](https://github.com/stretchr/testify) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/stretchr/testify.json) |
+| **100/100** | `A` (Clean) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | pypi | `-0` / `-0` / `-0` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 1) | [JSON](index/repos/yt-dlp/yt-dlp.json) |
+| **100/100** | `A` (Clean) | [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ytdl-org/youtube-dl.json) |
+| **99/100** | `B` (Minimal) | [pallets/flask](https://github.com/pallets/flask) | pypi | `-0` / `-0` / `-1` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 2) | [JSON](index/repos/pallets/flask.json) |
+| **97/100** | `B` (Minimal) | [psf/requests](https://github.com/psf/requests) | pypi | `-3` / `-0` / `-0` / `-0` | 1/200 recent commits (0.5%) Claude-authored/co-authored | [JSON](index/repos/psf/requests.json) |
+| **97/100** | `B` (Minimal) | [seanmonstar/reqwest](https://github.com/seanmonstar/reqwest) | cargo | `-2` / `-0` / `-2` / `-0` | Anthropic staff contributor(s) (alex; 0.7% commit share) | [JSON](index/repos/seanmonstar/reqwest.json) |
+| **97/100** | `B` (Minimal) | [sqlalchemy/sqlalchemy](https://github.com/sqlalchemy/sqlalchemy) | pypi | `-3` / `-0` / `-0` / `-0` | 1/200 recent commits (0.5%) Claude-authored/co-authored | [JSON](index/repos/sqlalchemy/sqlalchemy.json) |
+| **97/100** | `B` (Minimal) | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | cargo | `-3` / `-0` / `-0` / `-0` | 5/4282 merged PRs (0.1%) cite Claude Code or claude[bot] | [JSON](index/repos/tokio-rs/tokio.json) |
+| **97/100** | `B` (Minimal) | [vuejs/core](https://github.com/vuejs/core) | npm | `-3` / `-0` / `-0` / `-0` | 1/4782 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/vuejs/core.json) |
+| **96/100** | `B` (Minimal) | [encode/httpx](https://github.com/encode/httpx) | pypi | `-0` / `-0` / `-5` / `-0` | Depends on lower-scoring indexed repo pytest-dev/pytest (score 33/100 via pytest, depth 2) | [JSON](index/repos/encode/httpx.json) |
+| **96/100** | `B` (Minimal) | [spf13/cobra](https://github.com/spf13/cobra) | go | `-4` / `-0` / `-0` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/spf13/cobra.json) |
+| **93/100** | `B` (Minimal) | [openai/codex](https://github.com/openai/codex) | cargo, npm | `-3` / `-0` / `-6` / `-0` | 2/15260 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/openai/codex.json) |
+| **92/100** | `B` (Minimal) | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | pypi | `-7` / `-0` / `-2` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/sherlock-project/sherlock.json) |
+| **91/100** | `B` (Minimal) | [django/django](https://github.com/django/django) | npm, pypi | `-9` / `-0` / `-0` / `-0` | 2/10953 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/django/django.json) |
+| **91/100** | `B` (Minimal) | [expressjs/express](https://github.com/expressjs/express) | npm | `-9` / `-0` / `-0` / `-0` | 3/200 recent commits (1.5%) Claude-authored/co-authored | [JSON](index/repos/expressjs/express.json) |
+| **90/100** | `B` (Minimal) | [sharkdp/fd](https://github.com/sharkdp/fd) | cargo | `-10` / `-0` / `-0` / `-0` | 4/200 recent commits (2.0%) Claude-authored/co-authored | [JSON](index/repos/sharkdp/fd.json) |
+| **89/100** | `B` (Minimal) | [vitejs/vite](https://github.com/vitejs/vite) | npm | `-7` / `-0` / `-6` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/vitejs/vite.json) |
+| **88/100** | `B` (Minimal) | [fastify/fastify](https://github.com/fastify/fastify) | npm | `-12` / `-0` / `-0` / `-0` | 5/200 recent commits (2.5%) Claude-authored/co-authored | [JSON](index/repos/fastify/fastify.json) |
+| **87/100** | `B` (Minimal) | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | pypi | `-8` / `-0` / `-0` / `-5` | 4/158 merged PRs (2.5%) cite Claude Code or claude[bot] | [JSON](index/repos/d4vinci/scrapling.json) |
+| **87/100** | `B` (Minimal) | [tokio-rs/axum](https://github.com/tokio-rs/axum) | cargo | `-12` / `-0` / `-2` / `-0` | 5/200 recent commits (2.5%) Claude-authored/co-authored | [JSON](index/repos/tokio-rs/axum.json) |
+
+See all **89** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+<!-- LEADERBOARD:END -->
+
+Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
+
+---
+
+## Automated Continuous Indexing & Contributing
+
+- **[Continuous Index Crawler](.github/workflows/rescore.yml)** runs **every hour** (`25` new repos/hr ≈ `600`/day) using star-window cursor partitioning persisted in `data/crawl_state.json` down to `100` stars across Python, TypeScript, JavaScript, Rust, and Go, pushing directly to `main`.
+- **[Weekly Stale Rescore](.github/workflows/weekly-refresh.yml)** refreshes up to 40 entries older than 30 days every Sunday.
+- **[Deploy GitHub Pages](.github/workflows/pages.yml)** automatically rebuilds and redeploys the live site and searchable index after every push and crawler run.
+- **[Validate Index & Tests](.github/workflows/pr-validate.yml)** runs `pytest` and `boycott-claude validate` on every push and PR.
+- Want to prioritize specific libraries or cleaner alternatives? Open a PR adding repos to [`data/watchlist.json`](data/watchlist.json) or [`data/alternatives.json`](data/alternatives.json).

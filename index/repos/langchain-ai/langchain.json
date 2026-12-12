@@ -1,0 +1,1687 @@
+{
+  "repo": "langchain-ai/langchain",
+  "url": "https://github.com/langchain-ai/langchain",
+  "scored_at": "2026-12-12T10:46:21Z",
+  "description": "The agent engineering platform.",
+  "primary_language": "Python",
+  "stars": 150693,
+  "archived": false,
+  "default_branch": "master",
+  "ecosystems": [
+    "pypi"
+  ],
+  "categories": [
+    "ai-sdk-python"
+  ],
+  "published_packages": [
+    {
+      "ecosystem": "pypi",
+      "name": "langchain-core"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "langchain-classic"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "langchain"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "langchain-model-profiles"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "langchain-tests"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "langchain-text-splitters"
+    }
+  ],
+  "scores": {
+    "score": 26,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 10,
+      "direct_deps": 25,
+      "transitive_deps": 73,
+      "references": 16,
+      "intrinsic_total": 62,
+      "total": 74
+    },
+    "reasons": [
+      "4/200 recent commits (2.0%) Claude-authored/co-authored",
+      "26/18035 merged PRs (0.1%) cite Claude Code or claude[bot]",
+      "Optional/peer Anthropic dependency: langchain-anthropic",
+      "Direct api.anthropic.com reference (multi-provider) in 3 source file(s)",
+      "Transitive Anthropic SDK (anthropic, depth 2, runtime): com.github.langchain-ai/langchain -> langchain-anthropic -> anthropic",
+      "Depends on lower-scoring indexed repo pytest-dev/pytest (score 33/100 via pytest, depth 1)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/openwiki-update.yml)",
+      "Claude/Anthropic references in docs/README (AGENTS.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "langchain-ai",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 4,
+      "recent_claude_commit_ratio": 0.02,
+      "recent_claude_commit_shas": [
+        "952b30b8f47b",
+        "ea17e48f0a43",
+        "157db65ef663",
+        "399579226a73"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 17398,
+      "all_time_claude_commits": 16,
+      "total_merged_prs": 18035,
+      "merged_claude_prs": 26,
+      "merged_claude_pr_ratio": 0.0014,
+      "top_contributors_total_commits": 9485,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "libs/core/pyproject.toml",
+        "libs/langchain/pyproject.toml",
+        "libs/langchain_v1/pyproject.toml",
+        "libs/model-profiles/pyproject.toml",
+        "libs/standard-tests/pyproject.toml",
+        "libs/text-splitters/pyproject.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-anthropic",
+          "tier": "integration_wrapper",
+          "scope": "optional",
+          "manifest_path": "libs/langchain/pyproject.toml",
+          "version": ""
+        }
+      ],
+      "dev_packages": [],
+      "api_reference_hits": [
+        {
+          "path": "libs/partners/anthropic/langchain_anthropic/_client_utils.py",
+          "is_test_or_doc": false,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/partners/anthropic/langchain_anthropic/llms.py",
+          "is_test_or_doc": false,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/partners/anthropic/langchain_anthropic/chat_models.py",
+          "is_test_or_doc": false,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/partners/anthropic/tests/unit_tests/test_standard.py",
+          "is_test_or_doc": true,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/partners/anthropic/tests/unit_tests/test_client_utils.py",
+          "is_test_or_doc": true,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr",
+          "is_test_or_doc": true,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/partners/anthropic/tests/unit_tests/test_finish_signal.py",
+          "is_test_or_doc": true,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/langchain/tests/unit_tests/chat_models/test_base.py",
+          "is_test_or_doc": true,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/partners/anthropic/tests/unit_tests/test_chat_models.py",
+          "is_test_or_doc": true,
+          "multi_provider": true
+        },
+        {
+          "path": "libs/langchain_v1/tests/unit_tests/chat_models/test_chat_models.py",
+          "is_test_or_doc": true,
+          "multi_provider": true
+        }
+      ],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 429,
+      "direct_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "blockbuster",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cassio",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "certifi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "en-core-web-sm",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastapi",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastmcp",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "freezegun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "grandalf",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonpatch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonpointer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jupyter",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-anthropic",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-aws",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-azure-ai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-baseten",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-cohere",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-community",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-deepseek",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-fireworks",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-google-genai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-google-vertexai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-groq",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-huggingface",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-meta",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-mistralai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-ollama",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-openai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-perplexity",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-protocol",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-tests",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-text-splitters",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-together",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-xai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchainhub",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langgraph",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langsmith",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "lark",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "lxml-stubs",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy-protobuf",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nltk",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "numpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "packaging",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pandas",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "playwright",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-asyncio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-benchmark",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-codspeed",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-cov",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-dotenv",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-mock",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-recording",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-socket",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-watcher",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-xdist",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "python-dotenv",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyyaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests-mock",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "responses",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ruff",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sentence-transformers",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "setuptools",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "spacy",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sqlalchemy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "syrupy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tenacity",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tiktoken",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "toml",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "transformers",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ty",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-chardet",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-pytz",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-pyyaml",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-redis",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-requests",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-toml",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typing-extensions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "uuid-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "vcrpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "wrapt",
+          "scope": "dev"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "aiohappyeyeballs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiohttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiosignal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "annotated-doc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "annotated-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "anyio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "appnope",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ast-serialize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "attrs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "azure-ai-contentsafety",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "azure-ai-contentunderstanding",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "azure-ai-projects",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "azure-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "azure-identity",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "azure-search-documents",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "baseten-performance-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "bcrypt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "beartype",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "beautifulsoup4",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "boto3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "bottleneck",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "build",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cassandra-driver",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "catalogue",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cffi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "charset-normalizer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "chromadb",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "click",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cohere",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "colorama",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "comm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "confection",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "coverage",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cryptography",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cymem",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "dataclasses-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "debugpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "defusedxml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "distro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "docstring-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "email-validator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "exa-py",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "execnet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastembed",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastmcp-slim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "filelock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "filetype",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fireworks-ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "forbiddenfruit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "frozenlist",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fsspec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-api-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-auth",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-cloud-aiplatform",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-cloud-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-cloud-storage",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-cloud-vectorsearch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-crc32c",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-genai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-resumable-media",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "googleapis-common-protos",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "greenlet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "groq",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "grpcio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "grpcio-status",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "h11",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "h2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "hf-xet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpcore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpcore2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx-aiohttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx-sse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx2-jsfetch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "huggingface-hub",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "idna",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "importlib-resources",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "iniconfig",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ipykernel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ipython",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ipywidgets",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jinja2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jiter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "joblib",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonlines",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonpath-python",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonschema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jupyter-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jupyter-console",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jupyter-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jupyterlab",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "kubernetes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-chroma",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-exa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-nomic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-openrouter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-qdrant",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langchain-typesafe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langgraph-checkpoint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langgraph-prebuilt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "langgraph-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "librt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "llama-api-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "loguru",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "matplotlib-inline",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "meteorjson",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mmh3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "msal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "msal-extensions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "multidict",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "murmurhash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy-extensions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nbconvert",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nest-asyncio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nomic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "notebook",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "numexpr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ollama",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "onnxruntime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openrouter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-exporter-otlp-proto-grpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "orjson",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "overrides",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pathspec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "perplexityai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pillow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pluggy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "portalocker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "preshed",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "propcache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "proto-plus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "protobuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "psutil",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "py-cpuinfo2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "py-rust-stemmers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyarrow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pybase64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic-settings",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyee",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pygments",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyjwt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyparsing",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pypika",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-retry",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-timeout",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "python-dateutil",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytz",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyzmq",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "qdrant-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests-toolbelt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "rich",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "safetensors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "scikit-learn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "scipy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "simsimd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "six",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sniffio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "soupsieve",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "spacy-legacy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "spacy-loggers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "srsly",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "starlette",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "thinc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tokenizers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "torch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tornado",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tqdm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "traitlets",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "truststore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-protobuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-pyopenssl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-tqdm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-urllib3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typing-inspection",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tzdata",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "urllib3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "uvicorn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "validators",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "wasabi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "watchdog",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "weasel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "websockets",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "xxhash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "yarl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "zstandard",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [
+        {
+          "ecosystem": "pypi",
+          "package": "anthropic",
+          "tier": "core_sdk",
+          "depth": 2,
+          "scope": "runtime",
+          "chain": [
+            "com.github.langchain-ai/langchain",
+            "langchain-anthropic",
+            "anthropic"
+          ]
+        }
+      ],
+      "upstream_index_hits": [
+        {
+          "repo": "pytest-dev/pytest",
+          "ecosystem": "pypi",
+          "package": "pytest",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 33,
+          "upstream_intrinsic_penalty": 67,
+          "penalty_added": 33.5
+        },
+        {
+          "repo": "pydantic/pydantic",
+          "ecosystem": "pypi",
+          "package": "pydantic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 41,
+          "upstream_intrinsic_penalty": 59,
+          "penalty_added": 29.5
+        },
+        {
+          "repo": "anthropics/anthropic-sdk-python",
+          "ecosystem": "pypi",
+          "package": "anthropic",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 25.0
+        },
+        {
+          "repo": "pytorch/pytorch",
+          "ecosystem": "pypi",
+          "package": "torch",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 29,
+          "upstream_intrinsic_penalty": 71,
+          "penalty_added": 17.75
+        },
+        {
+          "repo": "psf/requests",
+          "ecosystem": "pypi",
+          "package": "requests",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "sqlalchemy/sqlalchemy",
+          "ecosystem": "pypi",
+          "package": "sqlalchemy",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "googleapis/python-genai",
+          "ecosystem": "pypi",
+          "package": "google-genai",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 1.25
+        },
+        {
+          "repo": "openai/openai-python",
+          "ecosystem": "pypi",
+          "package": "openai",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/openwiki-update.yml",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": false,
+          "uses_anthropic_secret": true
+        }
+      ],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "anthropic"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
