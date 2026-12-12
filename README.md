@@ -128,6 +128,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **97/100** | `B` (Minimal) | [seanmonstar/reqwest](https://github.com/seanmonstar/reqwest) | cargo | `-2` / `-0` / `-2` / `-0` | Anthropic staff contributor(s) (alex; 0.7% commit share) | [JSON](index/repos/seanmonstar/reqwest.json) |
 | **97/100** | `B` (Minimal) | [sqlalchemy/sqlalchemy](https://github.com/sqlalchemy/sqlalchemy) | pypi | `-3` / `-0` / `-0` / `-0` | 1/200 recent commits (0.5%) Claude-authored/co-authored | [JSON](index/repos/sqlalchemy/sqlalchemy.json) |
 | **97/100** | `B` (Minimal) | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | cargo | `-3` / `-0` / `-0` / `-0` | 5/4282 merged PRs (0.1%) cite Claude Code or claude[bot] | [JSON](index/repos/tokio-rs/tokio.json) |
+| **97/100** | `B` (Minimal) | [type-challenges/type-challenges](https://github.com/type-challenges/type-challenges) | npm | `-3` / `-0` / `-0` / `-0` | 1/600 merged PRs (0.2%) cite Claude Code or claude[bot] | [JSON](index/repos/type-challenges/type-challenges.json) |
 | **96/100** | `B` (Minimal) | [commaai/openpilot](https://github.com/commaai/openpilot) | pypi | `-3` / `-0` / `-2` / `-0` | 6/13865 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/commaai/openpilot.json) |
 | **96/100** | `B` (Minimal) | [encode/httpx](https://github.com/encode/httpx) | pypi | `-0` / `-0` / `-5` / `-0` | Depends on lower-scoring indexed repo pytest-dev/pytest (score 33/100 via pytest, depth 2) | [JSON](index/repos/encode/httpx.json) |
 | **96/100** | `B` (Minimal) | [spf13/cobra](https://github.com/spf13/cobra) | go | `-4` / `-0` / `-0` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/spf13/cobra.json) |
@@ -135,9 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **94/100** | `B` (Minimal) | [scrapy/scrapy](https://github.com/scrapy/scrapy) | pypi | `-6` / `-0` / `-0` / `-0` | 1/200 recent commits (0.5%) Claude-authored/co-authored | [JSON](index/repos/scrapy/scrapy.json) |
 | **93/100** | `B` (Minimal) | [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | npm | `-6` / `-0` / `-2` / `-0` | 3/200 recent commits (1.5%) Claude-authored/co-authored | [JSON](index/repos/lyswhut/lx-music-desktop.json) |
 | **93/100** | `B` (Minimal) | [openai/codex](https://github.com/openai/codex) | cargo, npm | `-3` / `-0` / `-6` / `-0` | 2/15260 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/openai/codex.json) |
-| **92/100** | `B` (Minimal) | [apache/echarts](https://github.com/apache/echarts) | npm | `-7` / `-0` / `-1` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/apache/echarts.json) |
 
-See all **209** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **224** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
