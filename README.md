@@ -125,6 +125,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [casey/just](https://github.com/casey/just) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/casey/just.json) |
 | **100/100** | `A` (Clean) | [Dogfalo/materialize](https://github.com/Dogfalo/materialize) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/dogfalo/materialize.json) |
 | **100/100** | `A` (Clean) | [ehang-io/nps](https://github.com/ehang-io/nps) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ehang-io/nps.json) |
+| **100/100** | `A` (Clean) | [elsewhencode/project-guidelines](https://github.com/elsewhencode/project-guidelines) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/elsewhencode/project-guidelines.json) |
+| **100/100** | `A` (Clean) | [fanmingming/live](https://github.com/fanmingming/live) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fanmingming/live.json) |
 | **100/100** | `A` (Clean) | [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/filosottile/mkcert.json) |
 | **100/100** | `A` (Clean) | [floodsung/Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/floodsung/deep-learning-papers-reading-roadmap.json) |
 | **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
@@ -134,10 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/h5bp/html5-boilerplate.json) |
 | **100/100** | `A` (Clean) | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/hiroi-sora/umi-ocr.json) |
 | **100/100** | `A` (Clean) | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/hmjz100/linkswift.json) |
-| **100/100** | `A` (Clean) | [httpie/cli](https://github.com/httpie/cli) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/httpie/cli.json) |
-| **100/100** | `A` (Clean) | [iawia002/lux](https://github.com/iawia002/lux) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/iawia002/lux.json) |
 
-See all **704** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **719** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
