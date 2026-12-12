@@ -18,19 +18,20 @@
     }
   ],
   "scores": {
-    "score": 87,
+    "score": 86,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 8,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 2,
       "references": 5,
       "intrinsic_total": 13,
-      "total": 13
+      "total": 14
     },
     "reasons": [
       "4/158 merged PRs (2.5%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo scrapy/scrapy (score 94/100 via scrapy, depth 2)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
   },
@@ -256,7 +257,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "scrapy/scrapy",
+          "ecosystem": "pypi",
+          "package": "scrapy",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 1.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
