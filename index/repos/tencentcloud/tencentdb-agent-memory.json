@@ -1,0 +1,774 @@
+{
+  "repo": "TencentCloud/TencentDB-Agent-Memory",
+  "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+  "scored_at": "2026-12-12T17:54:10Z",
+  "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents \u2014 turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+  "primary_language": "TypeScript",
+  "stars": 31469,
+  "archived": false,
+  "default_branch": "feat/server_team",
+  "ecosystems": [
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "@tencentdb-agent-memory/memory-tencentdb-v2"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@tencentdb-agent-memory/knowledge-service"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "team-memory-control"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "context-proxy"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@tencentdb-agent-memory/pi-tdai-client"
+    }
+  ],
+  "scores": {
+    "score": 14,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 4,
+      "direct_deps": 65,
+      "transitive_deps": 75,
+      "references": 5,
+      "intrinsic_total": 68,
+      "total": 86
+    },
+    "reasons": [
+      "2/147 merged PRs (1.4%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic wrapper dependency: @ai-sdk/anthropic",
+      "Depends on lower-scoring indexed repo colbymchenry/codegraph (score 3/100 via @colbymchenry/codegraph, depth 1)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "TencentCloud",
+      "recent_commits_sampled": 99,
+      "recent_claude_commits": 0,
+      "recent_claude_commit_ratio": 0.0,
+      "recent_claude_commit_shas": [],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 99,
+      "all_time_claude_commits": 0,
+      "total_merged_prs": 147,
+      "merged_claude_prs": 2,
+      "merged_claude_pr_ratio": 0.0136,
+      "top_contributors_total_commits": 77,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "MemoryCore/package.json",
+        "MemoryKnowledge/package.json",
+        "MemoryPanel/package.json",
+        "MemoryProxy/package.json",
+        "MemoryCore/openclaw-plugin/package.json",
+        "MemoryCore/pi-plugin/package.json",
+        "MemoryPanel/web/package.json"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "tier": "integration_wrapper",
+          "scope": "required",
+          "manifest_path": "MemoryKnowledge/package.json",
+          "version": "^3.0.95"
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "registry",
+      "total_dependencies_seen": 111,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@clickhouse/client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@colbymchenry/codegraph",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@earendil-works/pi-coding-agent",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@hono/node-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@hono/swagger-ui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@kubb/cli",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@kubb/core",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@kubb/plugin-oas",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@kubb/plugin-ts",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@kubb/plugin-zod",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@langfuse/otel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@langfuse/tracing",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@node-rs/jieba",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/api-logs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/context-async-hooks",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-logs-otlp-grpc",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-logs-otlp-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-trace-otlp-grpc",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-trace-otlp-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/resources",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-logs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-trace-base",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/semantic-conventions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@react-sigma/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tailwindcss/typography",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tencentdb-agent-memory/memory-sdk-ts-v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tencentdb-agent-memory/tcvdb-text",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/jest-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/better-sqlite3",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/js-yaml",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/eslint-plugin",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/parser",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitejs/plugin-react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitest/coverage-v8",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "autoprefixer",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "better-sqlite3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cos-nodejs-sdk-v5",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "crc-32",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "dayjs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "docx-preview",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "dotenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "drizzle-kit",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "drizzle-orm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint-config-prettier",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint-plugin-react-hooks",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fflate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "graphology",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "graphology-communities-louvain",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "graphology-layout-forceatlas2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "graphology-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "hono",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "i18next",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ioredis",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jose",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "js-tiktoken",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "js-yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsdom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jszip",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "kafkajs",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lru-cache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lucide-react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "minisearch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "moment",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mongodb",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mongodb-memory-server",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "node-llama-cpp",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "node-pty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "officeparser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openclaw",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "opik",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "p-limit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "postcss",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "prettier",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-i18next",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-markdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-router-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remark-gfm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sigma",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "simple-git",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sonner",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sqlite-vec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tailwindcss",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tea-component",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tea-icons-react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tsdown",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tsx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ulid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "undici",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "xlsx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zustand",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "colbymchenry/codegraph",
+          "ecosystem": "npm",
+          "package": "@colbymchenry/codegraph",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 3,
+          "upstream_intrinsic_penalty": 97,
+          "penalty_added": 48.5
+        },
+        {
+          "repo": "vercel/ai",
+          "ecosystem": "npm",
+          "package": "@ai-sdk/anthropic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 45.0
+        },
+        {
+          "repo": "react/react",
+          "ecosystem": "npm",
+          "package": "react-dom",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 34,
+          "upstream_intrinsic_penalty": 66,
+          "penalty_added": 33.0
+        },
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        },
+        {
+          "repo": "openclaw/openclaw",
+          "ecosystem": "npm",
+          "package": "openclaw",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 3,
+          "upstream_intrinsic_penalty": 97,
+          "penalty_added": 12.12
+        },
+        {
+          "repo": "earendil-works/pi",
+          "ecosystem": "npm",
+          "package": "@earendil-works/pi-coding-agent",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 10.25
+        },
+        {
+          "repo": "honojs/hono",
+          "ecosystem": "npm",
+          "package": "hono",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "iamkun/dayjs",
+          "ecosystem": "npm",
+          "package": "dayjs",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 2.0
+        },
+        {
+          "repo": "drizzle-team/drizzle-orm",
+          "ecosystem": "npm",
+          "package": "drizzle-orm",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Claude Code",
+            "claude-code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

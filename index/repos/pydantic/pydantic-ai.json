@@ -48,22 +48,22 @@
     }
   ],
   "scores": {
-    "score": 12,
+    "score": 9,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 58,
       "direct_deps": 25,
-      "transitive_deps": 44,
+      "transitive_deps": 62,
       "references": 45,
       "intrinsic_total": 83,
-      "total": 88
+      "total": 91
     },
     "reasons": [
       "17/200 recent commits (8.5%) Claude-authored/co-authored",
       "1343/6897 merged PRs (19.5%) cite Claude Code or claude[bot]",
       "Optional/peer Anthropic dependency: anthropic",
-      "Depends on lower-scoring indexed repo pydantic/pydantic (score 41/100 via pydantic, depth 1)",
+      "Depends on lower-scoring indexed repo PrefectHQ/fastmcp (score 11/100 via fastmcp-slim, depth 1)",
       ".claude/ directory present (30 path(s))",
       "CLAUDE.md instruction file present (.github/workflows/CLAUDE.md, CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/at-claude.yml, .github/workflows/bots.yml)",
@@ -2697,6 +2697,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "PrefectHQ/fastmcp",
+          "ecosystem": "pypi",
+          "package": "fastmcp-slim",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 11,
+          "upstream_intrinsic_penalty": 89,
+          "penalty_added": 44.5
+        },
         {
           "repo": "pydantic/pydantic",
           "ecosystem": "pypi",
