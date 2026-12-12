@@ -128,6 +128,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [bgstaal/multipleWindow3dScene](https://github.com/bgstaal/multipleWindow3dScene) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bgstaal/multiplewindow3dscene.json) |
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
 | **100/100** | `A` (Clean) | [chalk/chalk](https://github.com/chalk/chalk) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/chalk/chalk.json) |
+| **100/100** | `A` (Clean) | [Delgan/loguru](https://github.com/Delgan/loguru) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/delgan/loguru.json) |
 | **100/100** | `A` (Clean) | [denisidoro/navi](https://github.com/denisidoro/navi) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/denisidoro/navi.json) |
 | **100/100** | `A` (Clean) | [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/dnshe/dnshe-freedomains.json) |
 | **100/100** | `A` (Clean) | [donnemartin/data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/donnemartin/data-science-ipython-notebooks.json) |
@@ -135,9 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [fanmingming/live](https://github.com/fanmingming/live) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fanmingming/live.json) |
 | **100/100** | `A` (Clean) | [fathyb/carbonyl](https://github.com/fathyb/carbonyl) | cargo, npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fathyb/carbonyl.json) |
 | **100/100** | `A` (Clean) | [ffuf/ffuf](https://github.com/ffuf/ffuf) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ffuf/ffuf.json) |
-| **100/100** | `A` (Clean) | [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/filosottile/mkcert.json) |
 
-See all **1484** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1499** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
