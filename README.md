@@ -137,7 +137,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [stretchr/testify](https://github.com/stretchr/testify) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/stretchr/testify.json) |
 | **100/100** | `A` (Clean) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | pypi | `-0` / `-0` / `-0` / `-0` | Depends on lower-scoring indexed repo psf/requests (score 97/100 via requests, depth 1) | [JSON](index/repos/yt-dlp/yt-dlp.json) |
 
-See all **374** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **389** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
