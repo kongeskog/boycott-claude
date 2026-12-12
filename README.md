@@ -134,7 +134,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **92/100** | `B` (Minimal) | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | pypi | `-7` / `-0` / `-2` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/sherlock-project/sherlock.json) |
 | **92/100** | `B` (Minimal) | [vuejs/core](https://github.com/vuejs/core) | npm | `-3` / `-0` / `-7` / `-0` | 1/4782 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/vuejs/core.json) |
 
-See all **164** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **179** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
