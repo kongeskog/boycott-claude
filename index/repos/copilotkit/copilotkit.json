@@ -95,23 +95,23 @@
     }
   ],
   "scores": {
-    "score": 10,
+    "score": 8,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 70,
       "direct_deps": 10,
-      "transitive_deps": 58,
+      "transitive_deps": 74,
       "references": 35,
       "intrinsic_total": 84,
-      "total": 90
+      "total": 92
     },
     "reasons": [
       "40/200 recent commits (20.0%) Claude-authored/co-authored",
       "959/5299 merged PRs (18.1%) cite Claude Code or claude[bot]",
       "Dev/test Anthropic dependency: @anthropic-ai/claude-code",
       "Transitive Anthropic SDK (langchain-anthropic, depth 2, optional): copilotkit -> langchain -> langchain-anthropic",
-      "Depends on lower-scoring indexed repo langchain-ai/langchain (score 38/100 via langchain, depth 1)",
+      "Depends on lower-scoring indexed repo ag-ui-protocol/ag-ui (score 4/100 via ag-ui-protocol, depth 1)",
       ".claude/ directory present (28 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, examples/integrations/langgraph-python/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
@@ -1397,6 +1397,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "ag-ui-protocol/ag-ui",
+          "ecosystem": "pypi",
+          "package": "ag-ui-protocol",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 4,
+          "upstream_intrinsic_penalty": 96,
+          "penalty_added": 48.0
+        },
         {
           "repo": "langchain-ai/langchain",
           "ecosystem": "pypi",
