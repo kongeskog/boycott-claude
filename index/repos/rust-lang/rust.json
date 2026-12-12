@@ -103,19 +103,20 @@
     }
   ],
   "scores": {
-    "score": 79,
+    "score": 74,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 8,
       "references": 19,
       "intrinsic_total": 21,
-      "total": 21
+      "total": 26
     },
     "reasons": [
       "1 historical commit(s) with Claude attribution",
+      "Depends on lower-scoring indexed repo warpdotdev/warp (score 69/100 via handlebars, depth 2)",
       "CLAUDE.md instruction file present (src/tools/rust-analyzer/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
     ]
@@ -2751,7 +2752,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "warpdotdev/warp",
+          "ecosystem": "cargo",
+          "package": "handlebars",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 69,
+          "upstream_intrinsic_penalty": 31,
+          "penalty_added": 7.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

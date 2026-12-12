@@ -102,19 +102,20 @@
     }
   ],
   "scores": {
-    "score": 65,
+    "score": 61,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 7,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 8,
       "references": 30,
       "intrinsic_total": 35,
-      "total": 35
+      "total": 39
     },
     "reasons": [
       "355/16606 merged PRs (2.1%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo warpdotdev/warp (score 69/100 via handlebars, depth 2)",
       ".claude/ directory present (14 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
@@ -3430,7 +3431,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "warpdotdev/warp",
+          "ecosystem": "cargo",
+          "package": "handlebars",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 69,
+          "upstream_intrinsic_penalty": 31,
+          "penalty_added": 7.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [
