@@ -1,0 +1,1011 @@
+{
+  "repo": "nanocoai/nanoclaw",
+  "url": "https://github.com/nanocoai/nanoclaw",
+  "scored_at": "2026-12-12T17:55:11Z",
+  "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
+  "primary_language": "TypeScript",
+  "stars": 31263,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo",
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "nanoclaw"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nanoclaw-agent-runner"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "gateway-approval-summary"
+    }
+  ],
+  "scores": {
+    "score": 1,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 65,
+      "direct_deps": 90,
+      "transitive_deps": 75,
+      "references": 35,
+      "intrinsic_total": 98,
+      "total": 99
+    },
+    "reasons": [
+      "14/200 recent commits (7.0%) Claude-authored/co-authored",
+      "300/1051 merged PRs (28.5%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: @anthropic-ai/claude-agent-sdk, @anthropic-ai/sdk",
+      "Transitive Anthropic SDK (@anthropic-ai/claude-code, depth 2, runtime): com.github.nanocoai/nanoclaw -> @anthropic-ai/claude-code",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-typescript (score 0/100 via @anthropic-ai/sdk, depth 1)",
+      ".claude/ directory present (50 path(s))",
+      "CLAUDE.md instruction file present (CLAUDE.md, container/CLAUDE.md)",
+      "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "nanocoai",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 14,
+      "recent_claude_commit_ratio": 0.07,
+      "recent_claude_commit_shas": [
+        "0c8a7cb35e6d",
+        "fa3b6a7c7b34",
+        "cd78eebc6a2d",
+        "708622125c69",
+        "422ebc927abc",
+        "7bf3e9c701f0",
+        "6387d8334883",
+        "6f5d71ff031c",
+        "6ea946b7c74d",
+        "f7440e85f8b2"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 3236,
+      "all_time_claude_commits": 1189,
+      "total_merged_prs": 1051,
+      "merged_claude_prs": 300,
+      "merged_claude_pr_ratio": 0.2854,
+      "top_contributors_total_commits": 2913,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "package.json",
+        "container/agent-runner/package.json",
+        "gateway-compat/onecli-summary/Cargo.toml"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "container/agent-runner/package.json",
+          "version": "^0.3.325"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "container/agent-runner/package.json",
+          "version": "^1.7.0"
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 338,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "base64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@clack/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@clack/prompts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/js",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/better-sqlite3",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/bun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "better-sqlite3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chat",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cron-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint-plugin-no-catch-all",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "globals",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "husky",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "kleur",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "prettier",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tsx",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript-eslint",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "itoa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "memchr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quote",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ryu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "syn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-ident",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/net",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/sys",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/text",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/genproto/googleapis/rpc",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/grpc",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/protobuf",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-code",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@beeper/chat-adapter-matrix",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@bitbasti/chat-adapter-webex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/discord",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/gchat",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/github",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/linear",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/slack",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/teams",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/telegram",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@chat-adapter/whatsapp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@cursor/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@deltachat/stdio-rpc-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint-community/eslint-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint-community/regexpp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/config-array",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/config-helpers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/eslintrc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/plugin-kit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@firecrawl/anydoc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@getdial/cli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@grpc/grpc-js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@grpc/proto-loader",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@humanfs/node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@humanwhocodes/module-importer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@humanwhocodes/retry",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@microsoft/teams.cli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@onecli-sh/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@openai/codex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opencode-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@resend/chat-sdk-adapter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/chai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/estree",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/qrcode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/ws",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/eslint-plugin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/typescript-estree",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitest/mocker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@whiskeysockets/baileys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@workflow/serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "agent-browser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ajv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chalk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chat-adapter-imessage",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cross-spawn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "debug",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "es-module-lexer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "esbuild",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "escape-string-regexp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint-scope",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint-visitor-keys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "espree",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "esquery",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "esutils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "expect-type",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fast-deep-equal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fast-string-width",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fast-wrap-ansi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "file-entry-cache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "find-up",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fsevents",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "glob-parent",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ignore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "imurmurhash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "is-glob",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json-stable-stringify-without-jsonify",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lightningcss",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lodash.merge",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "luxon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "magic-string",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mcp-remote",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-to-string",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "minimatch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "natural-compare",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "node-addon-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "obug",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "opencode-ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "optionator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "picomatch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "pino",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "postcss",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "qrcode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remark-gfm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remark-parse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remark-stringify",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remend",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "rolldown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sisteransi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "spectrum-ts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "std-env",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tinybench",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tinyexec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tinyglobby",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "undici-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "unified",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vercel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "wechat-ilink-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "why-is-node-running",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [
+        {
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/claude-code",
+          "tier": "core_sdk",
+          "depth": 2,
+          "scope": "runtime",
+          "chain": [
+            "com.github.nanocoai/nanoclaw",
+            "@anthropic-ai/claude-code"
+          ]
+        }
+      ],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 50.0
+        },
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        },
+        {
+          "repo": "vercel-labs/agent-browser",
+          "ecosystem": "npm",
+          "package": "agent-browser",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 63,
+          "upstream_intrinsic_penalty": 37,
+          "penalty_added": 9.25
+        },
+        {
+          "repo": "firecrawl/anydoc",
+          "ecosystem": "npm",
+          "package": "@firecrawl/anydoc",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 92,
+          "upstream_intrinsic_penalty": 8,
+          "penalty_added": 2.0
+        },
+        {
+          "repo": "openai/codex",
+          "ecosystem": "npm",
+          "package": "@openai/codex",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        ".claude",
+        ".claude/scheduled_tasks.lock",
+        ".claude/settings.json",
+        ".claude/skills",
+        ".claude/skills/add-anydoc",
+        ".claude/skills/add-anydoc/REMOVE.md",
+        ".claude/skills/add-anydoc/SKILL.md",
+        ".claude/skills/add-anydoc/anydoc-manifest.test.ts",
+        ".claude/skills/add-anydoc/container-skills",
+        ".claude/skills/add-anydoc/container-skills/convert-documents-to-markdown",
+        ".claude/skills/add-anydoc/container-skills/convert-documents-to-markdown/SKILL.md",
+        ".claude/skills/add-atomic-chat-tool",
+        ".claude/skills/add-atomic-chat-tool/REMOVE.md",
+        ".claude/skills/add-atomic-chat-tool/SKILL.md",
+        ".claude/skills/add-atomic-chat-tool/atomic-chat-env.ts",
+        ".claude/skills/add-atomic-chat-tool/atomic-chat-mcp-stdio.ts",
+        ".claude/skills/add-atomic-chat-tool/atomic-chat-registration.test.ts",
+        ".claude/skills/add-atomic-chat-tool/atomic-chat-wiring.test.ts",
+        ".claude/skills/add-clidash",
+        ".claude/skills/add-clidash/REMOVE.md",
+        ".claude/skills/add-clidash/SKILL.md",
+        ".claude/skills/add-clidash/add",
+        ".claude/skills/add-clidash/add/tools",
+        ".claude/skills/add-clidash/add/tools/clidash",
+        ".claude/skills/add-clidash/add/tools/clidash/README.md",
+        ".claude/skills/add-clidash/add/tools/clidash/activity.js",
+        ".claude/skills/add-clidash/add/tools/clidash/clidash.config.example.json",
+        ".claude/skills/add-clidash/add/tools/clidash/docs.js",
+        ".claude/skills/add-clidash/add/tools/clidash/logs.js",
+        ".claude/skills/add-clidash/add/tools/clidash/package.json",
+        ".claude/skills/add-clidash/add/tools/clidash/parsers.js",
+        ".claude/skills/add-clidash/add/tools/clidash/public",
+        ".claude/skills/add-clidash/add/tools/clidash/public/app.js",
+        ".claude/skills/add-clidash/add/tools/clidash/public/apple-touch-icon.png",
+        ".claude/skills/add-clidash/add/tools/clidash/public/favicon.ico",
+        ".claude/skills/add-clidash/add/tools/clidash/public/favicon.svg",
+        ".claude/skills/add-clidash/add/tools/clidash/public/icon-192.png",
+        ".claude/skills/add-clidash/add/tools/clidash/public/icon-512.png",
+        ".claude/skills/add-clidash/add/tools/clidash/public/index.html",
+        ".claude/skills/add-clidash/add/tools/clidash/public/md.js",
+        ".claude/skills/add-clidash/add/tools/clidash/public/site.webmanifest",
+        ".claude/skills/add-clidash/add/tools/clidash/public/style.css",
+        ".claude/skills/add-clidash/add/tools/clidash/server.js",
+        ".claude/skills/add-clidash/add/tools/clidash/test",
+        ".claude/skills/add-clidash/add/tools/clidash/test/activity-server.test.js",
+        ".claude/skills/add-clidash/add/tools/clidash/test/activity.test.js",
+        ".claude/skills/add-clidash/add/tools/clidash/test/cmd.test.js",
+        ".claude/skills/add-clidash/add/tools/clidash/test/css.test.js",
+        ".claude/skills/add-clidash/add/tools/clidash/test/docs-server.test.js",
+        ".claude/skills/add-clidash/add/tools/clidash/test/docs.test.js"
+      ],
+      "claude_md_paths": [
+        "CLAUDE.md",
+        "container/CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "CLAUDE.md",
+            "Claude Code",
+            "anthropic",
+            "claude-code"
+          ]
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "CLAUDE.md",
+            "Claude Code"
+          ]
+        },
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "Anthropic",
+            "CLAUDE.md",
+            "Claude Code",
+            "claude.ai"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
