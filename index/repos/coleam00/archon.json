@@ -1,0 +1,807 @@
+{
+  "repo": "coleam00/Archon",
+  "url": "https://github.com/coleam00/Archon",
+  "scored_at": "2026-12-12T20:47:11Z",
+  "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
+  "primary_language": "TypeScript",
+  "stars": 24104,
+  "archived": false,
+  "default_branch": "dev",
+  "ecosystems": [
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "@archon/adapters"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/chat-contract"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/cli"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/core"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/forge"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/git"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/isolation"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/paths"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/plugin-manifest"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/provider-contract"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/providers"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/script-api"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/server"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@archon/workflows"
+    }
+  ],
+  "scores": {
+    "score": 2,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 66,
+      "direct_deps": 80,
+      "transitive_deps": 64,
+      "references": 45,
+      "intrinsic_total": 96,
+      "total": 98
+    },
+    "reasons": [
+      "56/200 recent commits (28.0%) Claude-authored/co-authored",
+      "137/3052 merged PRs (4.5%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: @anthropic-ai/claude-agent-sdk",
+      "Depends on lower-scoring indexed repo earendil-works/pi (score 18/100 via @earendil-works/pi-ai, depth 1)",
+      ".claude/ directory present (50 path(s))",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/e2e-smoke.yml, .github/workflows/release.yml)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/e2e-smoke.yml)",
+      "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "coleam00",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 56,
+      "recent_claude_commit_ratio": 0.28,
+      "recent_claude_commit_shas": [
+        "4ce5f5b78d02",
+        "5790e9c1e477",
+        "4fad8193117f",
+        "813c279b9e45",
+        "555dafbb414f",
+        "8058623450b8",
+        "e41092032c3d",
+        "14c0c69860c2",
+        "da4e3aa6dac2",
+        "296415b3088c"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 5380,
+      "all_time_claude_commits": 601,
+      "total_merged_prs": 3052,
+      "merged_claude_prs": 137,
+      "merged_claude_pr_ratio": 0.0449,
+      "top_contributors_total_commits": 5250,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "package.json",
+        "auth-service/package.json",
+        "packages/adapters/package.json",
+        "packages/chat-contract/package.json",
+        "packages/chat-slack/package.json",
+        "packages/cli/package.json",
+        "packages/core/package.json",
+        "packages/docs-web/package.json",
+        "packages/forge/package.json",
+        "packages/git/package.json",
+        "packages/isolation/package.json",
+        "packages/paths/package.json",
+        "packages/plugin-manifest/package.json",
+        "packages/provider-contract/package.json",
+        "packages/providers/package.json",
+        "packages/script-api/package.json",
+        "packages/server/package.json",
+        "packages/web/package.json",
+        "packages/workflows/package.json"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "packages/providers/package.json",
+          "version": "^0.3.337"
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 83,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@agentclientprotocol/sdk",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/adapters",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/chat-contract",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/forge",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/git",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/isolation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/paths",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/plugin-manifest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/provider-contract",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/providers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/script-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@archon/workflows",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@astrojs/markdown-remark",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@astrojs/starlight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@biomejs/biome",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@clack/prompts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dagrejs/dagre",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@earendil-works/pi-ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@earendil-works/pi-coding-agent",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@hono/zod-openapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@octokit/auth-app",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@octokit/rest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@openai/codex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@sinclair/typebox",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@slack/bolt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tailwindcss/vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/bun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/pg",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/web-push",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitejs/plugin-react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ajv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "astro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "bcryptjs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "better-auth",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "bun-types",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "dotenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "escape-string-regexp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "happy-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "highlight.js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "hono",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "husky",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsonrepair",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lucide-react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-find-and-replace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-from-markdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-gfm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-gfm-autolink-literal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-gfm-footnote",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-gfm-strikethrough",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-gfm-table",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-gfm-task-list-item",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-newline-to-break",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mdast-util-to-markdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "nanostores",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openapi-typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "pg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "pino",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "pino-pretty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "posthog-node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-markdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-router",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "rehype-highlight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remark-breaks",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remark-gfm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "saxes",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sharp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "starlight-llms-txt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tailwindcss",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typebox",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript-native",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "undici",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "web-push",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "earendil-works/pi",
+          "ecosystem": "npm",
+          "package": "@earendil-works/pi-ai",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 41.0
+        },
+        {
+          "repo": "react/react",
+          "ecosystem": "npm",
+          "package": "react-dom",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 34,
+          "upstream_intrinsic_penalty": 66,
+          "penalty_added": 33.0
+        },
+        {
+          "repo": "better-auth/better-auth",
+          "ecosystem": "npm",
+          "package": "better-auth",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 37,
+          "upstream_intrinsic_penalty": 63,
+          "penalty_added": 31.5
+        },
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        },
+        {
+          "repo": "lucide-icons/lucide",
+          "ecosystem": "npm",
+          "package": "lucide-react",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 57,
+          "upstream_intrinsic_penalty": 43,
+          "penalty_added": 21.5
+        },
+        {
+          "repo": "withastro/astro",
+          "ecosystem": "npm",
+          "package": "astro",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 60,
+          "upstream_intrinsic_penalty": 40,
+          "penalty_added": 20.0
+        },
+        {
+          "repo": "remix-run/react-router",
+          "ecosystem": "npm",
+          "package": "react-router",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 69,
+          "upstream_intrinsic_penalty": 31,
+          "penalty_added": 15.5
+        },
+        {
+          "repo": "highlightjs/highlight.js",
+          "ecosystem": "npm",
+          "package": "highlight.js",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
+          "repo": "pinojs/pino",
+          "ecosystem": "npm",
+          "package": "pino",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 6.0
+        },
+        {
+          "repo": "honojs/hono",
+          "ecosystem": "npm",
+          "package": "hono",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "motdotla/dotenv",
+          "ecosystem": "npm",
+          "package": "dotenv",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        },
+        {
+          "repo": "openai/codex",
+          "ecosystem": "npm",
+          "package": "@openai/codex",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        ".claude",
+        ".claude/PRPs",
+        ".claude/PRPs/issues",
+        ".claude/PRPs/issues/completed",
+        ".claude/PRPs/issues/completed/issue-1168.md",
+        ".claude/PRPs/issues/completed/issue-497.md",
+        ".claude/PRPs/issues/completed/issue-509.md",
+        ".claude/PRPs/issues/completed/issue-986.md",
+        ".claude/PRPs/issues/issue-1001-1002-1003.md",
+        ".claude/PRPs/issues/issue-252-378.md",
+        ".claude/PRPs/issues/issue-260-263-264.md",
+        ".claude/PRPs/issues/issue-393-394.md",
+        ".claude/PRPs/issues/issue-396.md",
+        ".claude/PRPs/issues/issue-488.md",
+        ".claude/PRPs/issues/issue-497.md",
+        ".claude/PRPs/issues/issue-978.md",
+        ".claude/PRPs/issues/issues-392-395.md",
+        ".claude/agents",
+        ".claude/agents/code-reviewer.md",
+        ".claude/agents/code-simplifier.md",
+        ".claude/agents/codebase-analyst.md",
+        ".claude/agents/codebase-explorer.md",
+        ".claude/agents/comment-analyzer.md",
+        ".claude/agents/docs-impact.md",
+        ".claude/agents/pr-test-analyzer.md",
+        ".claude/agents/rulecheck-agent.md",
+        ".claude/agents/sdk-verifier.md",
+        ".claude/agents/silent-failure-hunter.md",
+        ".claude/agents/triage-agent.md",
+        ".claude/agents/type-design-analyzer.md",
+        ".claude/agents/web-researcher.md",
+        ".claude/commands",
+        ".claude/commands/commit.md",
+        ".claude/commands/create-command.md",
+        ".claude/commands/execute.md",
+        ".claude/commands/github_bug_fix",
+        ".claude/commands/github_bug_fix/implement-fix.md",
+        ".claude/commands/github_bug_fix/rca.md",
+        ".claude/commands/handoff.md",
+        ".claude/commands/plan-feature.md",
+        ".claude/commands/prime-backend.md",
+        ".claude/commands/prime-frontend.md",
+        ".claude/commands/prime-isolation.md",
+        ".claude/commands/prime-workflows.md",
+        ".claude/commands/prime.md",
+        ".claude/commands/review-doc.md",
+        ".claude/commands/validate.md",
+        ".claude/commands/validation",
+        ".claude/commands/validation/code-review-fix.md",
+        ".claude/commands/validation/code-review.md"
+      ],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/e2e-smoke.yml",
+          "matches": [
+            "Claude Code",
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/release.yml",
+          "matches": [
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        }
+      ],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code"
+          ]
+        },
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Claude Code",
+            "claude.ai"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
