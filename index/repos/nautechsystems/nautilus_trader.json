@@ -103,20 +103,20 @@
     }
   ],
   "scores": {
-    "score": 73,
+    "score": 72,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 15,
+      "transitive_deps": 17,
       "references": 15,
       "intrinsic_total": 18,
-      "total": 27
+      "total": 28
     },
     "reasons": [
       "5/2838 merged PRs (0.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo pandas-dev/pandas (score 18/100 via pandas, depth 1)",
+      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
   },
@@ -3063,6 +3063,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "foundry-rs/foundry",
+          "ecosystem": "cargo",
+          "package": "cast",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 55,
+          "upstream_intrinsic_penalty": 45,
+          "penalty_added": 11.25
+        },
+        {
           "repo": "pandas-dev/pandas",
           "ecosystem": "pypi",
           "package": "pandas",
@@ -3141,6 +3151,16 @@
           "upstream_score": 98,
           "upstream_intrinsic_penalty": 2,
           "penalty_added": 1.0
+        },
+        {
+          "repo": "anomalyco/hex",
+          "ecosystem": "cargo",
+          "package": "hex",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
         }
       ]
     },

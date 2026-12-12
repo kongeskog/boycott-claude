@@ -110,20 +110,20 @@
     }
   ],
   "scores": {
-    "score": 90,
+    "score": 86,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 9,
+      "transitive_deps": 15,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 10
+      "total": 14
     },
     "reasons": [
       "1 historical commit(s) with Claude attribution",
-      "Depends on lower-scoring indexed repo tokio-rs/axum (score 88/100 via axum, depth 1)"
+      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)"
     ]
   },
   "evidence": {
@@ -2803,6 +2803,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "foundry-rs/foundry",
+          "ecosystem": "cargo",
+          "package": "cast",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 55,
+          "upstream_intrinsic_penalty": 45,
+          "penalty_added": 11.25
+        },
         {
           "repo": "tokio-rs/axum",
           "ecosystem": "cargo",

@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 18,
+    "score": 17,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 64,
       "direct_deps": 0,
-      "transitive_deps": 12,
+      "transitive_deps": 16,
       "references": 45,
       "intrinsic_total": 80,
-      "total": 82
+      "total": 83
     },
     "reasons": [
       "14/200 recent commits (7.0%) Claude-authored/co-authored",
       "1049/3906 merged PRs (26.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo GitoxideLabs/gitoxide (score 62/100 via gix-error, depth 2)",
+      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)",
       ".claude/ directory present (17 path(s))",
       "CI workflow uses Claude action/CLI (max-sixty/tend/claude)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/tend-mention.yaml, .github/workflows/tend-nightly.yaml)",
@@ -2512,6 +2512,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "foundry-rs/foundry",
+          "ecosystem": "cargo",
+          "package": "cast",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 55,
+          "upstream_intrinsic_penalty": 45,
+          "penalty_added": 11.25
+        },
+        {
           "repo": "GitoxideLabs/gitoxide",
           "ecosystem": "cargo",
           "package": "gix-error",
@@ -2550,6 +2560,16 @@
           "upstream_score": 94,
           "upstream_intrinsic_penalty": 6,
           "penalty_added": 1.5
+        },
+        {
+          "repo": "anomalyco/hex",
+          "ecosystem": "cargo",
+          "package": "hex",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
         },
         {
           "repo": "tokio-rs/tokio",

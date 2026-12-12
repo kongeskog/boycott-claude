@@ -62,20 +62,21 @@
     }
   ],
   "scores": {
-    "score": 94,
+    "score": 86,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 11,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 6
+      "total": 14
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
-      "1/3946 merged PRs (0.0%) cite Claude Code or claude[bot]"
+      "1/3946 merged PRs (0.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)"
     ]
   },
   "evidence": {
@@ -1459,7 +1460,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "foundry-rs/foundry",
+          "ecosystem": "cargo",
+          "package": "cast",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 55,
+          "upstream_intrinsic_penalty": 45,
+          "penalty_added": 11.25
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
