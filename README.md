@@ -137,7 +137,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [fathyb/carbonyl](https://github.com/fathyb/carbonyl) | cargo, npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fathyb/carbonyl.json) |
 | **100/100** | `A` (Clean) | [ffuf/ffuf](https://github.com/ffuf/ffuf) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ffuf/ffuf.json) |
 
-See all **1499** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1514** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
