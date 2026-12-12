@@ -23,22 +23,22 @@
     }
   ],
   "scores": {
-    "score": 7,
+    "score": 5,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 14,
       "direct_deps": 80,
-      "transitive_deps": 55,
+      "transitive_deps": 68,
       "references": 35,
       "intrinsic_total": 89,
-      "total": 93
+      "total": 95
     },
     "reasons": [
       "6/200 recent commits (3.0%) Claude-authored/co-authored",
       "178/19866 merged PRs (0.9%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic SDK dependency: github.com/anthropics/anthropic-sdk-go",
-      "Depends on lower-scoring indexed repo gohugoio/hugo (score 28/100 via github.com/gohugoio/hugo, depth 1)",
+      "Depends on lower-scoring indexed repo chromedp/chromedp (score 11/100 via github.com/chromedp/chromedp, depth 1)",
       ".claude/ directory present (50 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, site/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
@@ -3221,6 +3221,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "chromedp/chromedp",
+          "ecosystem": "go",
+          "package": "github.com/chromedp/chromedp",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 11,
+          "upstream_intrinsic_penalty": 89,
+          "penalty_added": 44.5
+        },
+        {
           "repo": "gohugoio/hugo",
           "ecosystem": "go",
           "package": "github.com/gohugoio/hugo",
@@ -3379,6 +3389,16 @@
           "upstream_score": 90,
           "upstream_intrinsic_penalty": 10,
           "penalty_added": 2.5
+        },
+        {
+          "repo": "swaggo/swag",
+          "ecosystem": "go",
+          "package": "github.com/swaggo/swag",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 2.0
         },
         {
           "repo": "golang-migrate/migrate",
