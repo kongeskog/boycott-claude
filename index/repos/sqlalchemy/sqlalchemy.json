@@ -20,19 +20,20 @@
     }
   ],
   "scores": {
-    "score": 97,
+    "score": 96,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 3
+      "total": 4
     },
     "reasons": [
-      "1/200 recent commits (0.5%) Claude-authored/co-authored"
+      "1/200 recent commits (0.5%) Claude-authored/co-authored",
+      "Depends on lower-scoring indexed repo python/mypy (score 94/100 via mypy, depth 1)"
     ]
   },
   "evidence": {
@@ -299,7 +300,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "python/mypy",
+          "ecosystem": "pypi",
+          "package": "mypy",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 0.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
