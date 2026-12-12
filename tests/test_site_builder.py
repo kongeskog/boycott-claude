@@ -94,6 +94,9 @@ def test_build_site_payload_computes_live_summary_and_alternatives(tmp_path: Pat
     assert payload["summary"]["signal_counts"]["clean_100"] == 1
     assert len(payload["category_comparisons"]) == 1
     assert payload["category_comparisons"][0]["spread"] == 100
+    heavy_row = next(r for r in payload["libraries"] if r["repo"] == "anthropics/cc")
+    assert heavy_row["alternatives"][0]["repo"] == "clean/agent"
+    assert heavy_row["alternatives"][0]["score"] == 100
     assert "repos/anthropics/cc.json" in details
     assert details["repos/anthropics/cc.json"]["references"]["claude_md_paths"] == ["CLAUDE.md"]
 

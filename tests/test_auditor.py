@@ -127,3 +127,23 @@ def test_find_alternative_gaps_returns_only_uncurated_low_scoring_repos() -> Non
     )
     assert [g["repo"] for g in gaps] == ["org/heavy-orm"]
     assert gaps[0]["score"] < 59
+
+
+def test_find_alternatives_never_recommends_d_or_f_tier_peers() -> None:
+    from boycott_claude.auditor import find_alternatives
+
+    worst = _make_report("org/f-tool", "f-tool", claude_ratio=0.95, categories=[])
+    still_bad = _make_report("org/d-tool", "d-tool", claude_ratio=0.35, categories=[])
+    assert still_bad.scores.score < 60
+    assert still_bad.scores.score > worst.scores.score
+
+    alts = find_alternatives(
+        "org/f-tool",
+        target_score=worst.scores.score,
+        reports_by_slug={
+            "org/f-tool": worst,
+            "org/d-tool": still_bad,
+        },
+        alternatives_catalog={"schema_version": 1, "categories": {"tools": ["org/f-tool", "org/d-tool"]}},
+    )
+    assert alts == []

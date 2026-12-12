@@ -88,13 +88,15 @@ def find_alternatives(
     target_score: int | None,
     reports_by_slug: dict[str, RepoReport],
     alternatives_catalog: dict[str, Any],
+    min_alternative_score: int = 60,
 ) -> list[AlternativeSuggestion]:
     """
     Return verified higher-score (cleaner) open-source alternatives for a repo.
 
     Only uses explicitly curated functional peer groups from `data/alternatives.json`
     (human- or agent-curated) so unrelated repos sharing a programming language are
-    never suggested as replacements.
+    never suggested as replacements. Never recommends another D/F-tier repo
+    (`score < min_alternative_score`) as a viable alternative.
     """
     if not target_repo:
         return []
@@ -125,7 +127,7 @@ def find_alternatives(
                 continue
             cand_rep = reports_by_slug.get(cand_slug.lower())
             if cand_rep is not None:
-                if cand_rep.scores.score <= baseline:
+                if cand_rep.scores.score <= baseline or cand_rep.scores.score < min_alternative_score:
                     continue
                 suggestions[cand_slug.lower()] = AlternativeSuggestion(
                     repo=cand_rep.repo,

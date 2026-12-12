@@ -156,45 +156,56 @@ def build_site_payload(index_root: Path) -> tuple[dict[str, Any], dict[str, dict
         github_report_url = f"https://github.com/kongeskog/boycott-claude/blob/main/index/repos/{owner.lower()}/{name.lower()}.json"
 
         # Compact table/search row stored in index-data.json
-        libraries_out.append(
+        compact_alts = [
             {
-                "repo": rep.repo,
-                "url": rep.url,
-                "description": (rep.description or "")[:180],
-                "primary_language": rep.primary_language,
-                "stars": rep.stars,
-                "scored_at": rep.scored_at,
-                "ecosystems": rep.ecosystems,
-                "categories": rep.categories,
-                "published_packages": [
-                    f"{pkg.ecosystem}:{pkg.name}" for pkg in rep.published_packages[:6]
-                ],
-                "score": s.score,
-                "grade": s.grade,
-                "label": s.label,
-                "penalties": {
-                    "attribution": p.attribution,
-                    "direct_deps": p.direct_deps,
-                    "transitive_deps": p.transitive_deps,
-                    "references": p.references,
-                    "total": p.total,
-                },
-                "top_reason": s.reasons[0] if s.reasons else "",
-                "recent_claude_commit_ratio": a.recent_claude_commit_ratio,
-                "flags": {
-                    "anthropic_org": a.is_anthropic_org,
-                    "claude_commits": has_claude_commits,
-                    "claude_prs": has_claude_prs,
-                    "anthropic_staff": has_staff,
-                    "direct_sdk": has_direct_sdk,
-                    "transitive": has_transitive,
-                    "dot_claude_or_md": has_dot_claude,
-                    "claude_ci": has_claude_ci,
-                },
-                "detail_path": rel_detail,
-                "report_github_url": github_report_url,
+                "repo": alt.repo,
+                "score": alt.score,
+                "grade": alt.grade,
+                "category": alt.category,
             }
-        )
+            for alt in alts
+            if alt.score is not None
+        ][:3]
+        lib_row: dict[str, Any] = {
+            "repo": rep.repo,
+            "url": rep.url,
+            "description": (rep.description or "")[:180],
+            "primary_language": rep.primary_language,
+            "stars": rep.stars,
+            "scored_at": rep.scored_at,
+            "ecosystems": rep.ecosystems,
+            "categories": rep.categories,
+            "published_packages": [
+                f"{pkg.ecosystem}:{pkg.name}" for pkg in rep.published_packages[:6]
+            ],
+            "score": s.score,
+            "grade": s.grade,
+            "label": s.label,
+            "penalties": {
+                "attribution": p.attribution,
+                "direct_deps": p.direct_deps,
+                "transitive_deps": p.transitive_deps,
+                "references": p.references,
+                "total": p.total,
+            },
+            "top_reason": s.reasons[0] if s.reasons else "",
+            "recent_claude_commit_ratio": a.recent_claude_commit_ratio,
+            "flags": {
+                "anthropic_org": a.is_anthropic_org,
+                "claude_commits": has_claude_commits,
+                "claude_prs": has_claude_prs,
+                "anthropic_staff": has_staff,
+                "direct_sdk": has_direct_sdk,
+                "transitive": has_transitive,
+                "dot_claude_or_md": has_dot_claude,
+                "claude_ci": has_claude_ci,
+            },
+            "detail_path": rel_detail,
+            "report_github_url": github_report_url,
+        }
+        if compact_alts:
+            lib_row["alternatives"] = compact_alts
+        libraries_out.append(lib_row)
 
         # Full evidence drawer payload written lazily to data/repos/<owner>/<repo>.json
         details_by_path[rel_detail] = {

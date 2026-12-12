@@ -39,6 +39,10 @@ hits = [
 ]
 for h in hits[:5]:
     print("%s: %s/100 (%s - %s) | %s" % (h["repo"], h["score"], h["grade"], h["label"], h.get("top_reason", "")))
+    alts = h.get("alternatives") or []
+    if alts:
+        alt_str = ", ".join("%s (%s/100 %s)" % (a["repo"], a["score"], a["grade"]) for a in alts)
+        print("  Curated alternatives: " + alt_str)
 if not hits:
     print("NOT_INDEXED")
 ' "<package-or-owner/repo>"
@@ -76,8 +80,8 @@ Additional rules:
 
 ## Step 4: Finding Cleaner Alternatives
 
-1. First check curated functional peer groups in `https://kongeskog.github.io/boycott-claude/data/repos/{owner}/{repo}.json` (the `alternatives` array) or `category_comparisons` in `index-data.json`.
-2. If no curated peer exists for that category:
+1. First use the curated viable alternatives returned directly in `index-data.json` (`alternatives` on each library row) or in `https://kongeskog.github.io/boycott-claude/data/repos/{owner}/{repo}.json` (and `category_comparisons`). These are curated functional peers verified to score higher and Grade `C` or better (`>= 60`, preferring `A`/`B`).
+2. If no curated peer exists for that category yet:
    - Identify 1–3 functionally equivalent open-source libraries in the same ecosystem.
    - Verify each candidate via Step 1 or Step 2 **before** recommending it.
    - Recommend only functionally relevant candidates that are strictly cleaner, showing the side-by-side scores or findings.
