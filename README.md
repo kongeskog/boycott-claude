@@ -111,6 +111,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 <!-- LEADERBOARD:START -->
 | Score | Grade | Library | Ecosystems | Deductions (`attr` / `direct` / `trans` / `refs`) | Primary Finding | Evidence |
 |---:|:---:|---|---|---|---|:---:|
+| **100/100** | `A` (Clean) | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/521xueweihan/github520.json) |
 | **100/100** | `A` (Clean) | [9001/copyparty](https://github.com/9001/copyparty) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/9001/copyparty.json) |
 | **100/100** | `A` (Clean) | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-p/markdown-here.json) |
 | **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
@@ -135,9 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [floodsung/Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/floodsung/deep-learning-papers-reading-roadmap.json) |
 | **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 | **100/100** | `A` (Clean) | [fxsjy/jieba](https://github.com/fxsjy/jieba) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fxsjy/jieba.json) |
-| **100/100** | `A` (Clean) | [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gar-b-age/cooklikehoc.json) |
 
-See all **1019** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1034** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
