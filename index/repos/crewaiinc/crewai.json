@@ -38,22 +38,22 @@
     }
   ],
   "scores": {
-    "score": 8,
+    "score": 7,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 72,
       "direct_deps": 25,
-      "transitive_deps": 43,
+      "transitive_deps": 60,
       "references": 43,
       "intrinsic_total": 88,
-      "total": 92
+      "total": 93
     },
     "reasons": [
       "63/200 recent commits (31.5%) Claude-authored/co-authored",
       "235/2739 merged PRs (8.6%) cite Claude Code or claude[bot]",
       "Optional/peer Anthropic dependency: anthropic",
-      "Depends on lower-scoring indexed repo pydantic/pydantic (score 41/100 via pydantic, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/python-sdk (score 14/100 via mcp, depth 1)",
       "CLAUDE.md instruction file present (lib/cli/src/crewai_cli/templates/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/agents-md-eval.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/agents-md-eval.yml)",
@@ -1989,6 +1989,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/python-sdk",
+          "ecosystem": "pypi",
+          "package": "mcp",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 14,
+          "upstream_intrinsic_penalty": 86,
+          "penalty_added": 43.0
+        },
         {
           "repo": "pydantic/pydantic",
           "ecosystem": "pypi",

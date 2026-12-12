@@ -26,23 +26,23 @@
     }
   ],
   "scores": {
-    "score": 24,
+    "score": 20,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 42,
       "direct_deps": 25,
-      "transitive_deps": 41,
+      "transitive_deps": 59,
       "references": 19,
       "intrinsic_total": 65,
-      "total": 76
+      "total": 80
     },
     "reasons": [
       "8/200 recent commits (4.0%) Claude-authored/co-authored",
       "112/873 merged PRs (12.8%) cite Claude Code or claude[bot]",
       "Optional/peer Anthropic dependency: anthropic",
       "Dev/test Anthropic dependency: anthropic",
-      "Depends on lower-scoring indexed repo pydantic/pydantic (score 41/100 via pydantic, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/python-sdk (score 14/100 via mcp, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
@@ -799,6 +799,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/python-sdk",
+          "ecosystem": "pypi",
+          "package": "mcp",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 14,
+          "upstream_intrinsic_penalty": 86,
+          "penalty_added": 43.0
+        },
         {
           "repo": "pydantic/pydantic",
           "ecosystem": "pypi",

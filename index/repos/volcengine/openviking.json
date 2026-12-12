@@ -61,22 +61,22 @@
     }
   ],
   "scores": {
-    "score": 7,
+    "score": 6,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 22,
       "direct_deps": 80,
-      "transitive_deps": 68,
+      "transitive_deps": 72,
       "references": 13,
       "intrinsic_total": 86,
-      "total": 93
+      "total": 94
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
       "243/4259 merged PRs (5.7%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic SDK dependency: @anthropic-ai/sandbox-runtime",
-      "Depends on lower-scoring indexed repo voideditor/void (score 20/100 via diff, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/python-sdk (score 14/100 via mcp, depth 1)",
       "MCP config references Claude/Anthropic (examples/agent-hook-plugin/.mcp.json)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
@@ -3398,6 +3398,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/python-sdk",
+          "ecosystem": "pypi",
+          "package": "mcp",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 14,
+          "upstream_intrinsic_penalty": 86,
+          "penalty_added": 43.0
+        },
         {
           "repo": "voideditor/void",
           "ecosystem": "npm",

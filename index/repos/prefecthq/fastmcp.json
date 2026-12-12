@@ -39,23 +39,23 @@
     }
   ],
   "scores": {
-    "score": 8,
+    "score": 6,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 74,
       "direct_deps": 25,
-      "transitive_deps": 38,
+      "transitive_deps": 57,
       "references": 45,
       "intrinsic_total": 89,
-      "total": 92
+      "total": 94
     },
     "reasons": [
       "55/200 recent commits (27.5%) Claude-authored/co-authored",
       "468/3382 merged PRs (13.8%) cite Claude Code or claude[bot]",
       "Optional/peer Anthropic dependency: @anthropic-ai/sdk, anthropic",
       "Dev/test Anthropic dependency: @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo pydantic/pydantic (score 41/100 via pydantic, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/python-sdk (score 14/100 via mcp-types, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/marvin-dedupe-issues.yml, .github/workflows/marvin-label-triage.yml)",
@@ -2279,6 +2279,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/python-sdk",
+          "ecosystem": "pypi",
+          "package": "mcp-types",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 14,
+          "upstream_intrinsic_penalty": 86,
+          "penalty_added": 43.0
+        },
         {
           "repo": "pydantic/pydantic",
           "ecosystem": "pypi",
