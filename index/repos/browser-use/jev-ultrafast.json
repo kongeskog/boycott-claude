@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 6,
+    "score": 4,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 94,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 47,
       "references": 0,
       "intrinsic_total": 94,
-      "total": 94
+      "total": 96
     },
     "reasons": [
       "4/7 recent commits (57.1%) Claude-authored/co-authored",
-      "3/5 merged PRs (60.0%) cite Claude Code or claude[bot]"
+      "3/5 merged PRs (60.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo browser-use/browser-harness (score 7/100 via browser-harness, depth 1)"
     ]
   },
   "evidence": {
@@ -166,7 +167,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "browser-use/browser-harness",
+          "ecosystem": "pypi",
+          "package": "browser-harness",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 7,
+          "upstream_intrinsic_penalty": 93,
+          "penalty_added": 46.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
