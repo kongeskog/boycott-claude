@@ -31,21 +31,21 @@
     }
   ],
   "scores": {
-    "score": 30,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 28,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 40,
       "direct_deps": 0,
-      "transitive_deps": 16,
+      "transitive_deps": 24,
       "references": 43,
       "intrinsic_total": 66,
-      "total": 70
+      "total": 72
     },
     "reasons": [
       "13/200 recent commits (6.5%) Claude-authored/co-authored",
       "89/1029 merged PRs (8.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo gin-gonic/gin (score 79/100 via github.com/gin-gonic/gin, depth 1)",
+      "Depends on lower-scoring indexed repo vuejs/vitepress (score 28/100 via vitepress, depth 2)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/claude.yml)",
@@ -1506,6 +1506,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "vuejs/vitepress",
+          "ecosystem": "npm",
+          "package": "vitepress",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 28,
+          "upstream_intrinsic_penalty": 72,
+          "penalty_added": 18.0
+        },
         {
           "repo": "gin-gonic/gin",
           "ecosystem": "go",
