@@ -70,21 +70,21 @@
     }
   ],
   "scores": {
-    "score": 19,
+    "score": 18,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 77,
       "direct_deps": 0,
-      "transitive_deps": 23,
+      "transitive_deps": 31,
       "references": 0,
       "intrinsic_total": 77,
-      "total": 81
+      "total": 82
     },
     "reasons": [
       "90/200 recent commits (45.0%) Claude-authored/co-authored",
       "98/2670 merged PRs (3.7%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo gfx-rs/wgpu (score 64/100 via wgpu, depth 1)"
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 1)"
     ]
   },
   "evidence": {
@@ -2647,6 +2647,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 21.0
+        },
         {
           "repo": "gfx-rs/wgpu",
           "ecosystem": "cargo",

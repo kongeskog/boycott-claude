@@ -67,21 +67,21 @@
     }
   ],
   "scores": {
-    "score": 44,
+    "score": 42,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 21,
       "direct_deps": 0,
-      "transitive_deps": 23,
+      "transitive_deps": 30,
       "references": 32,
       "intrinsic_total": 46,
-      "total": 56
+      "total": 58
     },
     "reasons": [
       "11/200 recent commits (5.5%) Claude-authored/co-authored",
       "61/8849 merged PRs (0.7%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo gfx-rs/wgpu (score 64/100 via wgpu, depth 1)",
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude.yaml)"
     ]
@@ -3144,6 +3144,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 21.0
+        },
         {
           "repo": "gfx-rs/wgpu",
           "ecosystem": "cargo",

@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 71,
+    "score": 66,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 27,
       "direct_deps": 0,
-      "transitive_deps": 4,
+      "transitive_deps": 12,
       "references": 0,
       "intrinsic_total": 27,
-      "total": 29
+      "total": 34
     },
     "reasons": [
       "15/200 recent commits (7.5%) Claude-authored/co-authored",
       "14/1155 merged PRs (1.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo stalwartlabs/stalwart (score 95/100 via http, depth 1)"
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
     ]
   },
   "evidence": {
@@ -2313,6 +2313,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "stalwartlabs/stalwart",
           "ecosystem": "cargo",

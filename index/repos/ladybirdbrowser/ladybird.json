@@ -30,20 +30,20 @@
     }
   ],
   "scores": {
-    "score": 86,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 83,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 8,
       "direct_deps": 0,
-      "transitive_deps": 9,
+      "transitive_deps": 13,
       "references": 0,
       "intrinsic_total": 8,
-      "total": 14
+      "total": 17
     },
     "reasons": [
       "5 historical commit(s) with Claude attribution",
-      "Depends on lower-scoring indexed repo bytecodealliance/wasmtime (score 68/100 via cranelift-codegen, depth 2)"
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
     ]
   },
   "evidence": {
@@ -2154,6 +2154,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "bytecodealliance/wasmtime",
           "ecosystem": "cargo",

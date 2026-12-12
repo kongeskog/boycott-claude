@@ -91,20 +91,20 @@
     }
   ],
   "scores": {
-    "score": 37,
+    "score": 31,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 35,
       "direct_deps": 0,
-      "transitive_deps": 39,
+      "transitive_deps": 55,
       "references": 20,
       "intrinsic_total": 48,
-      "total": 63
+      "total": 69
     },
     "reasons": [
       "414/2873 merged PRs (14.4%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo react/react (score 34/100 via react-dom, depth 1)",
+      "Depends on lower-scoring indexed repo pydantic/monty (score 16/100 via monty, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (CONTRIBUTING.md, README.md)"
     ]
@@ -2922,6 +2922,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "pydantic/monty",
+          "ecosystem": "cargo",
+          "package": "monty",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 16,
+          "upstream_intrinsic_penalty": 84,
+          "penalty_added": 42.0
+        },
+        {
           "repo": "react/react",
           "ecosystem": "npm",
           "package": "react-dom",
@@ -2930,6 +2940,16 @@
           "upstream_score": 34,
           "upstream_intrinsic_penalty": 66,
           "penalty_added": 33.0
+        },
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
         },
         {
           "repo": "GitoxideLabs/gitoxide",

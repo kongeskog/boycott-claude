@@ -117,7 +117,6 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-p/markdown-here.json) |
 | **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
 | **100/100** | `A` (Clean) | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/airbnb/lottie-web.json) |
-| **100/100** | `A` (Clean) | [alacritty/alacritty](https://github.com/alacritty/alacritty) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alacritty/alacritty.json) |
 | **100/100** | `A` (Clean) | [aria2/aria2](https://github.com/aria2/aria2) | C++ | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aria2/aria2.json) |
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-javascript.json) |
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-python.json) |
@@ -136,8 +135,9 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [davidshimjs/qrcodejs](https://github.com/davidshimjs/qrcodejs) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/davidshimjs/qrcodejs.json) |
 | **100/100** | `A` (Clean) | [defunkt/jquery-pjax](https://github.com/defunkt/jquery-pjax) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/defunkt/jquery-pjax.json) |
 | **100/100** | `A` (Clean) | [Delgan/loguru](https://github.com/Delgan/loguru) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/delgan/loguru.json) |
+| **100/100** | `A` (Clean) | [denisidoro/navi](https://github.com/denisidoro/navi) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/denisidoro/navi.json) |
 
-See all **1743** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1758** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).

@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 94,
+    "score": 87,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 10,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 6
+      "total": 13
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
-      "1/429 merged PRs (0.2%) cite Claude Code or claude[bot]"
+      "1/429 merged PRs (0.2%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
     ]
   },
   "evidence": {
@@ -1138,7 +1139,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

@@ -26,21 +26,21 @@
     }
   ],
   "scores": {
-    "score": 93,
+    "score": 86,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 2,
+      "transitive_deps": 11,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 7
+      "total": 14
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
       "14/9956 merged PRs (0.1%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo anomalyco/hex (score 97/100 via hex, depth 1)"
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
     ]
   },
   "evidence": {
@@ -2350,6 +2350,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "anomalyco/hex",
           "ecosystem": "cargo",

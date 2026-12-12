@@ -18,20 +18,20 @@
     }
   ],
   "scores": {
-    "score": 61,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 57,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 11,
       "direct_deps": 0,
-      "transitive_deps": 3,
+      "transitive_deps": 12,
       "references": 30,
       "intrinsic_total": 38,
-      "total": 39
+      "total": 43
     },
     "reasons": [
       "28/728 merged PRs (3.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo tauri-apps/tauri (score 79/100 via tauri, depth 1)",
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
       "CI workflow uses Claude action/CLI (.github/workflows/duplicate-issues.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/duplicate-issues.yml)"
     ]
@@ -2354,6 +2354,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "tauri-apps/tauri",
           "ecosystem": "cargo",

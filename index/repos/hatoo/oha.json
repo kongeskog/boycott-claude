@@ -22,21 +22,21 @@
     }
   ],
   "scores": {
-    "score": 74,
+    "score": 70,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 22,
       "direct_deps": 0,
-      "transitive_deps": 7,
+      "transitive_deps": 13,
       "references": 0,
       "intrinsic_total": 22,
-      "total": 26
+      "total": 30
     },
     "reasons": [
       "12/200 recent commits (6.0%) Claude-authored/co-authored",
       "4/472 merged PRs (0.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo tokio-rs/axum (score 88/100 via axum, depth 1)"
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
     ]
   },
   "evidence": {
@@ -2329,6 +2329,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "tokio-rs/axum",
           "ecosystem": "cargo",

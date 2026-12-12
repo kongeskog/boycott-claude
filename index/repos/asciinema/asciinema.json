@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 90,
+    "score": 86,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 5,
       "direct_deps": 0,
-      "transitive_deps": 7,
+      "transitive_deps": 13,
       "references": 0,
       "intrinsic_total": 5,
-      "total": 10
+      "total": 14
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
       "Anthropic staff contributor(s) (alex; 0.1% commit share)",
-      "Depends on lower-scoring indexed repo tokio-rs/axum (score 88/100 via axum, depth 1)"
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
     ]
   },
   "evidence": {
@@ -1178,6 +1178,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "tokio-rs/axum",
           "ecosystem": "cargo",

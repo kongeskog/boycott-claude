@@ -31,21 +31,21 @@
     }
   ],
   "scores": {
-    "score": 7,
+    "score": 6,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 90,
       "direct_deps": 0,
-      "transitive_deps": 1,
+      "transitive_deps": 11,
       "references": 30,
       "intrinsic_total": 93,
-      "total": 93
+      "total": 94
     },
     "reasons": [
       "137/200 recent commits (68.5%) Claude-authored/co-authored",
       "264/1127 merged PRs (23.4%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo stalwartlabs/stalwart (score 95/100 via http, depth 2)",
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
       ".claude/ directory present (22 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
@@ -1349,6 +1349,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "stalwartlabs/stalwart",
           "ecosystem": "cargo",

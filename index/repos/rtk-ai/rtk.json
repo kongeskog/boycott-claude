@@ -23,21 +23,21 @@
     }
   ],
   "scores": {
-    "score": 14,
+    "score": 13,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 73,
       "direct_deps": 0,
-      "transitive_deps": 12,
+      "transitive_deps": 15,
       "references": 45,
       "intrinsic_total": 85,
-      "total": 86
+      "total": 87
     },
     "reasons": [
       "42/200 recent commits (21.0%) Claude-authored/co-authored",
       "183/909 merged PRs (20.1%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo juspay/hyperswitch (score 64/100 via euclid, depth 2)",
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
       ".claude/ directory present (50 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/release.yml)",
@@ -2199,6 +2199,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
         {
           "repo": "juspay/hyperswitch",
           "ecosystem": "cargo",

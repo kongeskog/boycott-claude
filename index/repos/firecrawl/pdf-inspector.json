@@ -32,21 +32,21 @@
     }
   ],
   "scores": {
-    "score": 8,
+    "score": 7,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 90,
       "direct_deps": 0,
-      "transitive_deps": 2,
+      "transitive_deps": 22,
       "references": 19,
       "intrinsic_total": 92,
-      "total": 92
+      "total": 93
     },
     "reasons": [
       "68/200 recent commits (34.0%) Claude-authored/co-authored",
       "176/315 merged PRs (55.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo PyO3/pyo3 (score 83/100 via pyo3, depth 1)",
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
     ]
@@ -529,6 +529,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 21.0
+        },
         {
           "repo": "PyO3/pyo3",
           "ecosystem": "cargo",
