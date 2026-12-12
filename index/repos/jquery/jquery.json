@@ -18,19 +18,20 @@
     }
   ],
   "scores": {
-    "score": 97,
+    "score": 94,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 4,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 3
+      "total": 6
     },
     "reasons": [
-      "1/935 merged PRs (0.1%) cite Claude Code or claude[bot]"
+      "1/935 merged PRs (0.1%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo babel/babel (score 85/100 via @babel/code-frame, depth 2)"
     ]
   },
   "evidence": {
@@ -1357,7 +1358,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "babel/babel",
+          "ecosystem": "npm",
+          "package": "@babel/code-frame",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 85,
+          "upstream_intrinsic_penalty": 15,
+          "penalty_added": 3.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
