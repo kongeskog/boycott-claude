@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 94,
+    "score": 90,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 5,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 6
+      "total": 10
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
-      "11/1794 merged PRs (0.6%) cite Claude Code or claude[bot]"
+      "11/1794 merged PRs (0.6%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo shirou/gopsutil (score 91/100 via github.com/shirou/gopsutil/v4, depth 1)"
     ]
   },
   "evidence": {
@@ -299,7 +300,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "shirou/gopsutil",
+          "ecosystem": "go",
+          "package": "github.com/shirou/gopsutil/v4",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
