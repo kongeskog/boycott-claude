@@ -18,22 +18,22 @@
     }
   ],
   "scores": {
-    "score": 4,
+    "score": 3,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 88,
       "direct_deps": 10,
-      "transitive_deps": 39,
+      "transitive_deps": 65,
       "references": 45,
       "intrinsic_total": 94,
-      "total": 96
+      "total": 97
     },
     "reasons": [
       "105/200 recent commits (52.5%) Claude-authored/co-authored",
       "724/2961 merged PRs (24.4%) cite Claude Code or claude[bot]",
       "Dev/test Anthropic dependency: @anthropic-ai/claude-agent-sdk",
-      "Depends on lower-scoring indexed repo colinhacks/zod (score 46/100 via zod, depth 1)",
+      "Depends on lower-scoring indexed repo oven-sh/bun (score 5/100 via postgres, depth 1)",
       ".claude/ directory present (15 path(s))",
       "CLAUDE.md instruction file present (.claude/CLAUDE.md, CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/ci.yml, .github/workflows/claude.yml)",
@@ -2271,6 +2271,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "oven-sh/bun",
+          "ecosystem": "npm",
+          "package": "postgres",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 5,
+          "upstream_intrinsic_penalty": 95,
+          "penalty_added": 47.5
+        },
         {
           "repo": "colinhacks/zod",
           "ecosystem": "npm",
