@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 63,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 53,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 37,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 21,
       "references": 0,
       "intrinsic_total": 37,
-      "total": 37
+      "total": 47
     },
     "reasons": [
       "24/200 recent commits (12.0%) Claude-authored/co-authored",
-      "7/15053 merged PRs (0.1%) cite Claude Code or claude[bot]"
+      "7/15053 merged PRs (0.1%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo pola-rs/polars (score 58/100 via polars, depth 1)"
     ]
   },
   "evidence": {
@@ -203,7 +204,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "pola-rs/polars",
+          "ecosystem": "pypi",
+          "package": "polars",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 21.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
