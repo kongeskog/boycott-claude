@@ -23,21 +23,21 @@
     }
   ],
   "scores": {
-    "score": 58,
+    "score": 54,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 15,
       "direct_deps": 0,
-      "transitive_deps": 27,
+      "transitive_deps": 34,
       "references": 15,
       "intrinsic_total": 28,
-      "total": 42
+      "total": 46
     },
     "reasons": [
       "7/200 recent commits (3.5%) Claude-authored/co-authored",
       "6/4537 merged PRs (0.1%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo redis/go-redis (score 62/100 via github.com/redis/go-redis/extra/redisprometheus/v9, depth 1)",
+      "Depends on lower-scoring indexed repo jackc/pgx (score 52/100 via github.com/jackc/pgx/v5, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
   },
@@ -2024,6 +2024,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "jackc/pgx",
+          "ecosystem": "go",
+          "package": "github.com/jackc/pgx/v5",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 52,
+          "upstream_intrinsic_penalty": 48,
+          "penalty_added": 24.0
+        },
+        {
           "repo": "redis/go-redis",
           "ecosystem": "go",
           "package": "github.com/redis/go-redis/extra/redisprometheus/v9",
@@ -2112,6 +2122,16 @@
           "upstream_score": 88,
           "upstream_intrinsic_penalty": 12,
           "penalty_added": 3.0
+        },
+        {
+          "repo": "coredns/coredns",
+          "ecosystem": "go",
+          "package": "github.com/coredns/coredns",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
         },
         {
           "repo": "etcd-io/etcd",
