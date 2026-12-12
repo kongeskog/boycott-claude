@@ -133,11 +133,11 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **96/100** | `B` (Minimal) | [spf13/cobra](https://github.com/spf13/cobra) | go | `-4` / `-0` / `-0` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/spf13/cobra.json) |
 | **95/100** | `B` (Minimal) | [fighting41love/funNLP](https://github.com/fighting41love/funNLP) | Python | `-0` / `-0` / `-0` / `-5` | Claude/Anthropic references in docs/README (README.md) | [JSON](index/repos/fighting41love/funnlp.json) |
 | **94/100** | `B` (Minimal) | [scrapy/scrapy](https://github.com/scrapy/scrapy) | pypi | `-6` / `-0` / `-0` / `-0` | 1/200 recent commits (0.5%) Claude-authored/co-authored | [JSON](index/repos/scrapy/scrapy.json) |
+| **93/100** | `B` (Minimal) | [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | npm | `-6` / `-0` / `-2` / `-0` | 3/200 recent commits (1.5%) Claude-authored/co-authored | [JSON](index/repos/lyswhut/lx-music-desktop.json) |
 | **93/100** | `B` (Minimal) | [openai/codex](https://github.com/openai/codex) | cargo, npm | `-3` / `-0` / `-6` / `-0` | 2/15260 merged PRs (0.0%) cite Claude Code or claude[bot] | [JSON](index/repos/openai/codex.json) |
 | **92/100** | `B` (Minimal) | [apache/echarts](https://github.com/apache/echarts) | npm | `-7` / `-0` / `-1` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/apache/echarts.json) |
-| **92/100** | `B` (Minimal) | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | pypi | `-7` / `-0` / `-2` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/sherlock-project/sherlock.json) |
 
-See all **194** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **209** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
