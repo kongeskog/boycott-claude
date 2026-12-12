@@ -1,0 +1,3556 @@
+{
+  "repo": "dagger/dagger",
+  "url": "https://github.com/dagger/dagger",
+  "scored_at": "2026-12-12T19:50:59Z",
+  "description": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
+  "primary_language": "Go",
+  "stars": 16691,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo",
+    "go",
+    "npm",
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "go",
+      "name": "github.com/dagger/dagger"
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/dagger/dagger/e2e/helm-chart"
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/dagger/dagger/e2e/helm"
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/dagger/dagger/e2e/installers"
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/dagger/dagger/engine/distconsts"
+    },
+    {
+      "ecosystem": "go",
+      "name": "difftest"
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/dagger/dagger/hack/sdl-diff"
+    },
+    {
+      "ecosystem": "go",
+      "name": "go.etcd.io/bbolt"
+    },
+    {
+      "ecosystem": "go",
+      "name": "dagger/git-releaser"
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/dagger/dagger/modules/ruff"
+    },
+    {
+      "ecosystem": "go",
+      "name": "dagger.io/dagger"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "dagger-io"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@dagger.io/dagger"
+    }
+  ],
+  "scores": {
+    "score": 13,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 3,
+      "direct_deps": 80,
+      "transitive_deps": 22,
+      "references": 18,
+      "intrinsic_total": 84,
+      "total": 87
+    },
+    "reasons": [
+      "67/8093 merged PRs (0.8%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: github.com/anthropics/anthropic-sdk-go",
+      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 1)",
+      ".claude/ directory present (2 path(s))"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "dagger",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 0,
+      "recent_claude_commit_ratio": 0.0,
+      "recent_claude_commit_shas": [],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 19081,
+      "all_time_claude_commits": 49,
+      "total_merged_prs": 8093,
+      "merged_claude_prs": 67,
+      "merged_claude_pr_ratio": 0.0083,
+      "top_contributors_total_commits": 17607,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "go.mod",
+        "e2e/helm-chart/go.mod",
+        "e2e/helm/go.mod",
+        "e2e/installers/go.mod",
+        "engine/distconsts/go.mod",
+        "hack/fastbolt-difftest/go.mod",
+        "hack/sdl-diff/go.mod",
+        "internal/fastbolt/go.mod",
+        "modules/git-releaser/go.mod",
+        "modules/ruff/go.mod",
+        "sdk/go/go.mod",
+        "sdk/python/pyproject.toml",
+        "sdk/rust/Cargo.toml",
+        "sdk/typescript/package.json"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "go",
+          "name": "github.com/anthropics/anthropic-sdk-go",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "go.mod",
+          "version": "v1.73.0"
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 2781,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "async-trait",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "base64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "color-eyre",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "convert-case",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dagger-bootstrap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dagger-codegen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dagger-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derive-builder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dirs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "eyre",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "flate2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "genco",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "graphql-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hex-literal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "home",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "itertools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "platform-info",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pretty-assertions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "reqwest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-graphql-input",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tempfile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-subscriber",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-test",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "which",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "charm.land/catwalk/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "charm.land/glamour/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "charm.land/lipgloss/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "cloud.google.com/go/secretmanager",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "dagger.io/dagger",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/1password/onepassword-sdk-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/99designs/gqlgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/BurntSushi/toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/Khan/genqlient",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/MakeNowJust/heredoc/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/Microsoft/go-winio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/Microsoft/hcsshim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/Netflix/go-expect",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/adrg/xdg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/agext/levenshtein",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/alecthomas/chroma/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/anthropics/anthropic-sdk-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/secretsmanager",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/ssm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/smithy-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/bmatcuk/doublestar/v4",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cenkalti/backoff/v4",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/bubbles",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/bubbletea",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/huh",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/lipgloss",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/ultraviolet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/ansi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/cellbuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cilium/ebpf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/coder/websocket",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/console",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/containerd/api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/containerd/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/continuity",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/errdefs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/errdefs/pkg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/go-cni",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/go-runc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/platforms",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/stargz-snapshotter/estargz",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/typeurl/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containernetworking/cni",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containernetworking/plugins",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/coreos/go-iptables",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/coreos/go-systemd/v22",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/creachadair/tomledit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/creack/pty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dagger/dagger/e2e/helm/dagger",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dagger/dagger/engine/distconsts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dagger/otel-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dagger/querybuilder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dagger/testctx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dave/jennifer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/denisbrodbeck/machineid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/distribution/reference",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/docker/cli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/docker/docker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/docker/go-connections",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/docker/go-units",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dschmidt/go-layerfs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dustin/go-humanize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/fogleman/ease",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/frioux/shellquote",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-git/go-git/v5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/godbus/dbus/v5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gofrs/flock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gogo/googleapis",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gogo/protobuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/golang/protobuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/go-cmp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/go-containerregistry",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/go-github/v66",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/pprof",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/shlex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/uuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/googleapis/gax-go/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/goproxy/goproxy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-cleanhttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-immutable-radix/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-multierror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-set/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/golang-lru/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/vault/api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/vault/api/auth/approle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/iancoleman/strcase",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/in-toto/in-toto-golang",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/invopop/jsonschema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/jackpal/gateway",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/jedevc/go-libsecret",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/jinzhu/inflection",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/joho/godotenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/juju/ansiterm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/klauspost/compress",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/koron-go/prefixw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/lmittmann/tint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mackerelio/go-osstat",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mark3labs/mcp-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mattn/go-isatty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mitchellh/go-homedir",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mitchellh/hashstructure/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mitchellh/mapstructure",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/docker-image-spec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/go-archive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/locker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/patternmatcher",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/mount",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/mountinfo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/reexec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/signal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/user",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/moby/sys/userns",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/modelcontextprotocol/go-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/morikuni/aec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/muesli/termenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/openai/openai-go/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/opencontainers/go-digest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/opencontainers/image-spec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/opencontainers/runtime-spec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/opencontainers/selinux",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/pelletier/go-toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/pkg/browser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/pkg/errors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/prometheus/client_golang",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/prometheus/procfs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/psanford/memfs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/rs/cors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/shurcooL/graphql",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/sirupsen/logrus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/sourcegraph/conc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/spf13/cobra",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/spf13/pflag",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/stretchr/testify",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/tidwall/gjson",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/tonistiigi/go-archvariant",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/tonistiigi/go-csvvalue",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/tonistiigi/units",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/tonistiigi/vt100",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/urfave/cli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vektah/gqlparser/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vishvananda/netlink",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vito/bubbline",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vito/dang/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vito/go-interact",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vito/go-sse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vito/midterm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vito/tuist",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/vito/tuist/teav1",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/yuin/goldmark",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/yuin/goldmark-emoji",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/zeebo/xxh3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.etcd.io/bbolt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/metric",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/sdk/log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/sdk/metric",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/otel/trace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.opentelemetry.io/proto/otlp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/crypto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/exp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/image",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/mod",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/net",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/oauth2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/sync",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/term",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/text",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/time",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/tools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/genai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/genproto/googleapis/rpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/grpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/protobuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "gopkg.in/yaml.v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "gotest.tools/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "modernc.org/sqlite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "mvdan.cc/sh/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "realbolt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "resenje.org/singleflight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "sigs.k8s.io/knftables",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dagger.io/mocha",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/js",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@grpc/grpc-js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lifeomic/axios-fetch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-jaeger",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-trace-otlp-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-metrics",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/semantic-conventions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@trivago/prettier-plugin-sort-imports",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/adm-zip",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/mocha",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/tar",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/eslint-plugin",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript-eslint/parser",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "adm-zip",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "env-paths",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "addr2line",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "adler",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "aho-corasick",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstream",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle-parse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle-query",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle-wincon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anyhow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ascii",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "async-recursion",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "attribute-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "attribute-derive-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "autocfg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "axum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "axum-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "backtrace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bitflags",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "block-buffer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bumpalo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "byteorder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bytes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "camino",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cfg-aliases",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cfg-if",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ciborium",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ciborium-io",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ciborium-ll",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-builder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-lex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "collection-literals",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "color-spantrace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "colorchoice",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "combine",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "const-format",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "const-format-proc-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "core-foundation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "core-foundation-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cpufeatures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crc32fast",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crunchy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crypto-common",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ctor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "darling",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "darling-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "darling-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dashmap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derive-builder-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derive-builder-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derive-where",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "diff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "digest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dirs-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "drain-filter-polyfill",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "either",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "encoding-rs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "equivalent",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "errno",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fastrand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "filetime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fnv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "form-urlencoded",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-channel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-executor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-io",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-sink",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-task",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "genco-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "generic-array",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "getrandom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gimli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gloo-net",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gloo-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "graphql-client-codegen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "graphql-introspection-query",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "graphql-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "graphql-query-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "h2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "half",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hashbrown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "heck",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hermit-abi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "html-escape",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http-body",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http-body-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "httparse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "httpdate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper-rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ident-case",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "idna",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "indenter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "indexmap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "interpolator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "inventory",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ipnet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "is-terminal-polyfill",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "itoa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "js-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lazy-static",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "leptos",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "leptos-config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "leptos-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "leptos-hot-reload",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "leptos-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "leptos-reactive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "leptos-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libredox",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "linux-raw-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lock-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lru-slab",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "manyhow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "manyhow-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "matchers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "matchit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "memchr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "minimal-lexical",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "miniz-oxide",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nu-ansi-term",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-cpus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "object",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "once-cell",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "option-ext",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "output-vt100",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "overload",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "owo-colors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pad-adapter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "parking-lot",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "parking-lot-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "paste",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pathdiff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "percent-encoding",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pin-project",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pin-project-internal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pin-project-lite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pin-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ppv-lite86",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prettyplease",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro-error",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro-error-attr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro2-diagnostics",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quinn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quinn-proto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quinn-udp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quote",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quote-use",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quote-use-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "r-efi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand-chacha",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "redox-syscall",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "redox-users",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex-automata",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex-syntax",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "relative-path",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ring",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rstml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustc-demangle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustc-hash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustix",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls-pemfile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls-pki-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls-webpki",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustversion",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ryu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "same-file",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scopeguard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sct",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "self-cell",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "send-wrapper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-path-to-error",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-qs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-spanned",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-urlencoded",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-wasm-bindgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "server-fn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "server-fn-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "server-fn-macro-default",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sharded-slab",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "signal-hook-registry",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "slab",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "slotmap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "smallvec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "socket2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "spin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "strsim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "subtle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "syn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "syn-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sync-wrapper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "system-configuration",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "system-configuration-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror-impl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thread-local",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tinyvec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tinyvec-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-datetime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-edit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower-layer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower-service",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-attributes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-error",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-test-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "try-lock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typed-builder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typed-builder-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typenum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-bidi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-ident",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-normalization",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-segmentation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicode-xid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unreachable",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "untrusted",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "url",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "utf8-width",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "utf8parse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "uuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "valuable",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "version-check",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "void",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "walkdir",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "want",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasip2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen-backend",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen-futures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen-macro-support",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-bindgen-shared",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wasm-streams",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "web-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "web-time",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "webpki-roots",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winapi-i686-pc-windows-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winapi-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winapi-x86-64-pc-windows-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-aarch64-gnullvm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-aarch64-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-i686-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-i686-gnullvm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-i686-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-link",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-targets",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-x86-64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-x86-64-gnullvm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-x86-64-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winnow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winreg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winsafe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wit-bindgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "xattr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "xxhash-rust",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "yansi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "zeroize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "../../internal/fastbolt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "./realbolt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "cloud.google.com/go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "cloud.google.com/go/auth",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "cloud.google.com/go/auth/oauth2adapt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "cloud.google.com/go/compute/metadata",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "cloud.google.com/go/iam",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "cyphar.com/go-pathrs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "dagger.io/dagger",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "dario.cat/mergo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/99designs/gqlgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/Azure/azure-sdk-for-go/sdk/azcore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/Azure/azure-sdk-for-go/sdk/internal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/Khan/genqlient",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/ProtonMail/go-crypto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/adrg/xdg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/agnivade/levenshtein",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aofei/backoff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/atotto/clipboard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/credentials",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/signin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/sso",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/ssooidc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aws/aws-sdk-go-v2/service/sts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aymanbagabas/go-osc52/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/aymerick/douceur",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/azure/azure-sdk-for-go/sdk/azcore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/azure/azure-sdk-for-go/sdk/internal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/bahlo/generic-list-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/beorn7/perks",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/buger/jsonparser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/burntsushi/toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/catppuccin/go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cenkalti/backoff/v5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cespare/xxhash/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/colorprofile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/etag",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/exp/slice",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/exp/strings",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/term",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/termios",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/charmbracelet/x/windows",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/clipperhouse/displaywidth",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/clipperhouse/uax29/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cloudflare/circl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/cgroups/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/fifo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/plugin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/containerd/ttrpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cpuguy83/go-md2man/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cyphar/filepath-securejoin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dagger/querybuilder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/danielgatis/go-ansicode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/danielgatis/go-iterator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/danielgatis/go-utf8",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/danielgatis/go-vte",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/davecgh/go-spew",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/disgoorg/disgo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/disgoorg/json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/disgoorg/snowflake/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dlclark/regexp2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/docker/docker-credential-helpers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dylibso/observe-sdk/go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/emirpasic/gods",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/erikgeiser/coninput",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/extism/go-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/felixge/httpsnoop",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-git/gcfg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-git/go-billy/v5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-jose/go-jose/v4",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-logr/logr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-logr/stdr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-openapi/errors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-openapi/strfmt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-openapi/swag",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-openapi/validate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-task/slim-sprig/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-viper/mapstructure/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gobwas/glob",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/godbus/dbus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/golang/groupcache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/go-querystring",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/jsonschema-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/s2a-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/uuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/googleapis/enterprise-certificate-proxy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gorilla/css",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gorilla/websocket",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/errwrap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-retryablehttp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-rootcerts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-secure-stdlib/parseutil",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-secure-stdlib/strutil",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/go-sockaddr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/hashicorp/hcl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/ianlancetaylor/demangle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/in-toto/attestation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/inconshreveable/mousetrap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/jbenet/go-context",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/kevinburke/ssh_config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/khan/genqlient",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/klauspost/cpuid/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/kr/pretty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/kr/text",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/lucasb-eyer/go-colorful",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/lunixbochs/vtclean",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/makenowjust/heredoc/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/masterminds/semver/v3",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "yetone/magpie",
+          "ecosystem": "go",
+          "package": "gopkg.in/yaml.v3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 66,
+          "upstream_intrinsic_penalty": 34,
+          "penalty_added": 17.0
+        },
+        {
+          "repo": "containerd/containerd",
+          "ecosystem": "go",
+          "package": "github.com/containerd/containerd/api",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 82,
+          "upstream_intrinsic_penalty": 18,
+          "penalty_added": 9.0
+        },
+        {
+          "repo": "grpc/grpc-go",
+          "ecosystem": "go",
+          "package": "google.golang.org/grpc",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 6.0
+        },
+        {
+          "repo": "grpc-ecosystem/grpc-gateway",
+          "ecosystem": "go",
+          "package": "github.com/grpc-ecosystem/grpc-gateway/v2",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 81,
+          "upstream_intrinsic_penalty": 19,
+          "penalty_added": 4.75
+        },
+        {
+          "repo": "tokio-rs/axum",
+          "ecosystem": "cargo",
+          "package": "axum",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "spf13/cobra",
+          "ecosystem": "go",
+          "package": "github.com/spf13/cobra",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 2.0
+        },
+        {
+          "repo": "anomalyco/hex",
+          "ecosystem": "cargo",
+          "package": "hex",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "sirupsen/logrus",
+          "ecosystem": "go",
+          "package": "github.com/sirupsen/logrus",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "tokio-rs/tokio",
+          "ecosystem": "cargo",
+          "package": "tokio",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "stalwartlabs/stalwart",
+          "ecosystem": "cargo",
+          "package": "http",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 1.25
+        },
+        {
+          "repo": "seanmonstar/reqwest",
+          "ecosystem": "cargo",
+          "package": "reqwest",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 1.0
+        },
+        {
+          "repo": "hyperium/hyper",
+          "ecosystem": "cargo",
+          "package": "hyper",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "leptos-rs/leptos",
+          "ecosystem": "cargo",
+          "package": "leptos",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "gorilla/websocket",
+          "ecosystem": "go",
+          "package": "github.com/gorilla/websocket",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 0.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        ".claude",
+        ".claude/skills"
+      ],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": []
+    }
+  },
+  "schema_version": 1
+}

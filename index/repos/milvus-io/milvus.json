@@ -27,21 +27,21 @@
     }
   ],
   "scores": {
-    "score": 20,
+    "score": 19,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 54,
       "direct_deps": 0,
-      "transitive_deps": 33,
+      "transitive_deps": 35,
       "references": 43,
       "intrinsic_total": 74,
-      "total": 80
+      "total": 81
     },
     "reasons": [
       "40/200 recent commits (20.0%) Claude-authored/co-authored",
       "741/28972 merged PRs (2.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo pandas-dev/pandas (score 18/100 via pandas, depth 2)",
+      "Depends on lower-scoring indexed repo dagger/dagger (score 16/100 via go.etcd.io/bbolt, depth 2)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
@@ -2275,6 +2275,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "dagger/dagger",
+          "ecosystem": "go",
+          "package": "go.etcd.io/bbolt",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 16,
+          "upstream_intrinsic_penalty": 84,
+          "penalty_added": 21.0
+        },
         {
           "repo": "pandas-dev/pandas",
           "ecosystem": "pypi",

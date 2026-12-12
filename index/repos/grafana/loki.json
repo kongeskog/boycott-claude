@@ -22,21 +22,21 @@
     }
   ],
   "scores": {
-    "score": 31,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 24,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 30,
       "direct_deps": 0,
-      "transitive_deps": 25,
+      "transitive_deps": 51,
       "references": 45,
       "intrinsic_total": 62,
-      "total": 69
+      "total": 76
     },
     "reasons": [
       "18/200 recent commits (9.0%) Claude-authored/co-authored",
       "60/16765 merged PRs (0.4%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo redis/go-redis (score 62/100 via github.com/redis/go-redis/v9, depth 1)",
+      "Depends on lower-scoring indexed repo dagger/dagger (score 16/100 via go.etcd.io/bbolt, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (pkg/logline/CLAUDE.md, pkg/logline/builder/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
@@ -2118,6 +2118,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "dagger/dagger",
+          "ecosystem": "go",
+          "package": "go.etcd.io/bbolt",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 16,
+          "upstream_intrinsic_penalty": 84,
+          "penalty_added": 42.0
+        },
         {
           "repo": "redis/go-redis",
           "ecosystem": "go",

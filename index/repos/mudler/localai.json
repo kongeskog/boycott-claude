@@ -23,22 +23,22 @@
     }
   ],
   "scores": {
-    "score": 10,
+    "score": 7,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 22,
       "direct_deps": 80,
-      "transitive_deps": 29,
+      "transitive_deps": 54,
       "references": 21,
       "intrinsic_total": 88,
-      "total": 90
+      "total": 93
     },
     "reasons": [
       "6/200 recent commits (3.0%) Claude-authored/co-authored",
       "233/5527 merged PRs (4.2%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic SDK dependency: github.com/anthropics/anthropic-sdk-go",
-      "Depends on lower-scoring indexed repo ollama/ollama (score 57/100 via github.com/ollama/ollama, depth 1)",
+      "Depends on lower-scoring indexed repo dagger/dagger (score 16/100 via go.etcd.io/bbolt, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
     ]
@@ -2990,6 +2990,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "dagger/dagger",
+          "ecosystem": "go",
+          "package": "go.etcd.io/bbolt",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 16,
+          "upstream_intrinsic_penalty": 84,
+          "penalty_added": 42.0
+        },
         {
           "repo": "ollama/ollama",
           "ecosystem": "go",

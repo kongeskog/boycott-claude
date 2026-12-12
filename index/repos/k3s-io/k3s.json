@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 81,
+    "score": 72,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 10,
       "direct_deps": 0,
-      "transitive_deps": 14,
+      "transitive_deps": 27,
       "references": 0,
       "intrinsic_total": 10,
-      "total": 19
+      "total": 28
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
       "9/5183 merged PRs (0.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo containerd/containerd (score 82/100 via github.com/containerd/containerd/api, depth 1)"
+      "Depends on lower-scoring indexed repo dagger/dagger (score 16/100 via go.etcd.io/bbolt, depth 2)"
     ]
   },
   "evidence": {
@@ -2488,6 +2488,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "dagger/dagger",
+          "ecosystem": "go",
+          "package": "go.etcd.io/bbolt",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 16,
+          "upstream_intrinsic_penalty": 84,
+          "penalty_added": 21.0
+        },
         {
           "repo": "containerd/containerd",
           "ecosystem": "go",
