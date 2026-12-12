@@ -137,7 +137,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **90/100** | `B` (Minimal) | [sharkdp/fd](https://github.com/sharkdp/fd) | cargo | `-10` / `-0` / `-0` / `-0` | 4/200 recent commits (2.0%) Claude-authored/co-authored | [JSON](index/repos/sharkdp/fd.json) |
 | **89/100** | `B` (Minimal) | [vitejs/vite](https://github.com/vitejs/vite) | npm | `-7` / `-0` / `-6` / `-0` | 2/200 recent commits (1.0%) Claude-authored/co-authored | [JSON](index/repos/vitejs/vite.json) |
 
-See all **104** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **119** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
