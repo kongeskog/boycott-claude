@@ -22,20 +22,21 @@
     }
   ],
   "scores": {
-    "score": 28,
+    "score": 23,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 66,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 20,
       "references": 19,
       "intrinsic_total": 72,
-      "total": 72
+      "total": 77
     },
     "reasons": [
       "12/200 recent commits (6.0%) Claude-authored/co-authored",
       "49/156 merged PRs (31.4%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo withastro/astro (score 60/100 via astro, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
@@ -208,7 +209,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "withastro/astro",
+          "ecosystem": "npm",
+          "package": "astro",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 60,
+          "upstream_intrinsic_penalty": 40,
+          "penalty_added": 20.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
