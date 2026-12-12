@@ -127,17 +127,17 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
 | **100/100** | `A` (Clean) | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/baidu/unlimited-ocr.json) |
 | **100/100** | `A` (Clean) | [basarat/typescript-book](https://github.com/basarat/typescript-book) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/basarat/typescript-book.json) |
-| **100/100** | `A` (Clean) | [bevacqua/dragula](https://github.com/bevacqua/dragula) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bevacqua/dragula.json) |
 | **100/100** | `A` (Clean) | [bgstaal/multipleWindow3dScene](https://github.com/bgstaal/multipleWindow3dScene) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bgstaal/multiplewindow3dscene.json) |
 | **100/100** | `A` (Clean) | [bradtraversy/vanillawebprojects](https://github.com/bradtraversy/vanillawebprojects) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bradtraversy/vanillawebprojects.json) |
 | **100/100** | `A` (Clean) | [brix/crypto-js](https://github.com/brix/crypto-js) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/brix/crypto-js.json) |
 | **100/100** | `A` (Clean) | [browserify/browserify](https://github.com/browserify/browserify) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/browserify/browserify.json) |
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
 | **100/100** | `A` (Clean) | [chalk/chalk](https://github.com/chalk/chalk) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/chalk/chalk.json) |
+| **100/100** | `A` (Clean) | [davidshimjs/qrcodejs](https://github.com/davidshimjs/qrcodejs) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/davidshimjs/qrcodejs.json) |
 | **100/100** | `A` (Clean) | [defunkt/jquery-pjax](https://github.com/defunkt/jquery-pjax) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/defunkt/jquery-pjax.json) |
 | **100/100** | `A` (Clean) | [Delgan/loguru](https://github.com/Delgan/loguru) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/delgan/loguru.json) |
 
-See all **1728** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **1743** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
