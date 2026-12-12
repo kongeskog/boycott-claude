@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 20,
+    "score": 18,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 76,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 14,
       "references": 15,
       "intrinsic_total": 80,
-      "total": 80
+      "total": 82
     },
     "reasons": [
       "84/200 recent commits (42.0%) Claude-authored/co-authored",
       "16/336 merged PRs (4.8%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo typescript-eslint/typescript-eslint (score 44/100 via @typescript-eslint/eslint-plugin, depth 2)",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
   },
@@ -683,7 +684,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "typescript-eslint/typescript-eslint",
+          "ecosystem": "npm",
+          "package": "@typescript-eslint/eslint-plugin",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 44,
+          "upstream_intrinsic_penalty": 56,
+          "penalty_added": 14.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 100,
-    "grade": "A",
-    "label": "Clean",
+    "score": 90,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 14,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 0
+      "total": 10
     },
     "reasons": [
-      "No Claude or Anthropic authorship, dependencies, tooling, or references detected"
+      "Depends on lower-scoring indexed repo typescript-eslint/typescript-eslint (score 44/100 via @typescript-eslint/eslint-plugin, depth 2)"
     ]
   },
   "evidence": {
@@ -335,7 +335,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "typescript-eslint/typescript-eslint",
+          "ecosystem": "npm",
+          "package": "@typescript-eslint/eslint-plugin",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 44,
+          "upstream_intrinsic_penalty": 56,
+          "penalty_added": 14.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
