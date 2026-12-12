@@ -35,7 +35,7 @@
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 52,
+      "transitive_deps": 53,
       "references": 30,
       "intrinsic_total": 59,
       "total": 59
@@ -43,6 +43,7 @@
     "reasons": [
       "5/4457 merged PRs (0.1%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/claude-code-darwin-x64, depth 2, dev): com.github.pydantic/pydantic -> @anthropic-ai/claude-code-darwin-x64",
+      "Depends on lower-scoring indexed repo Textualize/rich (score 94/100 via rich, depth 2)",
       "CI workflow uses Claude action/CLI (.github/workflows/backport.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/backport.yml)"
     ]
@@ -1396,7 +1397,18 @@
           ]
         }
       ],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "Textualize/rich",
+          "ecosystem": "pypi",
+          "package": "rich",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 1.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
