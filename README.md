@@ -137,7 +137,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [NARKOZ/hacker-scripts](https://github.com/NARKOZ/hacker-scripts) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/narkoz/hacker-scripts.json) |
 | **100/100** | `A` (Clean) | [nwjs/nw.js](https://github.com/nwjs/nw.js) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/nwjs/nw.js.json) |
 
-See all **539** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **554** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).

@@ -1,0 +1,158 @@
+{
+  "repo": "anthropics/financial-services",
+  "url": "https://github.com/anthropics/financial-services",
+  "scored_at": "2026-12-12T14:49:48Z",
+  "description": "",
+  "primary_language": "Python",
+  "stars": 41807,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [],
+  "categories": [],
+  "published_packages": [],
+  "scores": {
+    "score": 0,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 100,
+      "direct_deps": 0,
+      "transitive_deps": 2,
+      "references": 45,
+      "intrinsic_total": 100,
+      "total": 100
+    },
+    "reasons": [
+      "Owned by Anthropic GitHub org (anthropics)",
+      "Depends on lower-scoring indexed repo fastapi/fastapi (score 97/100 via fastapi, depth 1)",
+      ".claude/ directory present (6 path(s))",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/plugin-validate.yml)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": true,
+      "owner_login": "anthropics",
+      "recent_commits_sampled": 76,
+      "recent_claude_commits": 2,
+      "recent_claude_commit_ratio": 0.0263,
+      "recent_claude_commit_shas": [
+        "18162e3e891f",
+        "fca3cc8e6c56"
+      ],
+      "recent_staff_commits": 46,
+      "recent_staff_commit_ratio": 0.6053,
+      "total_commits_default_branch": 76,
+      "all_time_claude_commits": 2,
+      "total_merged_prs": 52,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 0,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 5,
+      "direct_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "fastapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openpyxl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyjwt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "uvicorn",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "fastapi/fastapi",
+          "ecosystem": "pypi",
+          "package": "fastapi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "psf/requests",
+          "ecosystem": "pypi",
+          "package": "requests",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        "claude-for-msft-365-install/.claude",
+        "claude-for-msft-365-install/.claude/skills",
+        "claude-for-msft-365-install/.claude/skills/verify",
+        "claude-for-msft-365-install/.claude/skills/verify/SKILL.md",
+        "plugins/vertical-plugins/investment-banking/.claude",
+        "plugins/vertical-plugins/investment-banking/.claude/investment-banking.local.md.example"
+      ],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/plugin-validate.yml",
+          "matches": [
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        }
+      ],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "ANTHROPIC_API_KEY",
+            "Anthropic",
+            "Claude Code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
