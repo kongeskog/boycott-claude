@@ -22,21 +22,21 @@
     }
   ],
   "scores": {
-    "score": 34,
+    "score": 31,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 30,
       "direct_deps": 0,
-      "transitive_deps": 14,
+      "transitive_deps": 25,
       "references": 45,
       "intrinsic_total": 62,
-      "total": 66
+      "total": 69
     },
     "reasons": [
       "18/200 recent commits (9.0%) Claude-authored/co-authored",
       "60/16765 merged PRs (0.4%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo moby/moby (score 82/100 via github.com/moby/moby/v2, depth 1)",
+      "Depends on lower-scoring indexed repo redis/go-redis (score 62/100 via github.com/redis/go-redis/v9, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (pkg/logline/CLAUDE.md, pkg/logline/builder/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
@@ -2119,6 +2119,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "redis/go-redis",
+          "ecosystem": "go",
+          "package": "github.com/redis/go-redis/v9",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 62,
+          "upstream_intrinsic_penalty": 38,
+          "penalty_added": 19.0
+        },
+        {
           "repo": "moby/moby",
           "ecosystem": "go",
           "package": "github.com/moby/moby/v2",
@@ -2147,6 +2157,16 @@
           "upstream_score": 88,
           "upstream_intrinsic_penalty": 12,
           "penalty_added": 6.0
+        },
+        {
+          "repo": "containerd/containerd",
+          "ecosystem": "go",
+          "package": "github.com/containerd/containerd/v2",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 82,
+          "upstream_intrinsic_penalty": 18,
+          "penalty_added": 4.5
         },
         {
           "repo": "hashicorp/consul",

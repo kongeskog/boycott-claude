@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 90,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 80,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 7,
+      "transitive_deps": 21,
       "references": 5,
       "intrinsic_total": 5,
-      "total": 10
+      "total": 20
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo grpc/grpc-go (score 88/100 via google.golang.org/grpc, depth 1)",
+      "Depends on lower-scoring indexed repo redis/go-redis (score 62/100 via github.com/redis/go-redis/v9, depth 1)",
       "Claude/Anthropic references in docs/README (readme.md)"
     ]
   },
@@ -842,6 +842,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "redis/go-redis",
+          "ecosystem": "go",
+          "package": "github.com/redis/go-redis/v9",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 62,
+          "upstream_intrinsic_penalty": 38,
+          "penalty_added": 19.0
+        },
         {
           "repo": "grpc/grpc-go",
           "ecosystem": "go",

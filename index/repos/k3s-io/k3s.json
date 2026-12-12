@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 82,
+    "score": 81,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 10,
       "direct_deps": 0,
-      "transitive_deps": 12,
+      "transitive_deps": 14,
       "references": 0,
       "intrinsic_total": 10,
-      "total": 18
+      "total": 19
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
       "9/5183 merged PRs (0.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 2)"
+      "Depends on lower-scoring indexed repo containerd/containerd (score 82/100 via github.com/containerd/containerd/api, depth 1)"
     ]
   },
   "evidence": {
@@ -2489,6 +2489,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "containerd/containerd",
+          "ecosystem": "go",
+          "package": "github.com/containerd/containerd/api",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 82,
+          "upstream_intrinsic_penalty": 18,
+          "penalty_added": 9.0
+        },
+        {
           "repo": "yetone/magpie",
           "ecosystem": "go",
           "package": "gopkg.in/yaml.v3",
@@ -2507,6 +2517,16 @@
           "upstream_score": 88,
           "upstream_intrinsic_penalty": 12,
           "penalty_added": 6.0
+        },
+        {
+          "repo": "nats-io/nats-server",
+          "ecosystem": "go",
+          "package": "github.com/nats-io/nats-server/v2",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 78,
+          "upstream_intrinsic_penalty": 22,
+          "penalty_added": 5.5
         },
         {
           "repo": "uber-go/zap",

@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 70,
+    "score": 66,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 17,
       "direct_deps": 0,
-      "transitive_deps": 21,
+      "transitive_deps": 28,
       "references": 0,
       "intrinsic_total": 17,
-      "total": 30
+      "total": 34
     },
     "reasons": [
       "8/200 recent commits (4.0%) Claude-authored/co-authored",
       "9/3939 merged PRs (0.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 1)"
+      "Depends on lower-scoring indexed repo redis/go-redis (score 62/100 via github.com/redis/go-redis/v9, depth 1)"
     ]
   },
   "evidence": {
@@ -2588,6 +2588,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "redis/go-redis",
+          "ecosystem": "go",
+          "package": "github.com/redis/go-redis/v9",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 62,
+          "upstream_intrinsic_penalty": 38,
+          "penalty_added": 19.0
+        },
+        {
           "repo": "yetone/magpie",
           "ecosystem": "go",
           "package": "gopkg.in/yaml.v3",
@@ -2598,9 +2608,29 @@
           "penalty_added": 17.0
         },
         {
+          "repo": "containerd/containerd",
+          "ecosystem": "go",
+          "package": "github.com/containerd/containerd/v2",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 82,
+          "upstream_intrinsic_penalty": 18,
+          "penalty_added": 9.0
+        },
+        {
           "repo": "moby/moby",
           "ecosystem": "go",
           "package": "github.com/moby/moby/api",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 82,
+          "upstream_intrinsic_penalty": 18,
+          "penalty_added": 9.0
+        },
+        {
+          "repo": "samber/lo",
+          "ecosystem": "go",
+          "package": "github.com/samber/lo",
           "depth": 1,
           "scope": "runtime",
           "upstream_score": 82,
