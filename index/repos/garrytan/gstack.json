@@ -1,0 +1,329 @@
+{
+  "repo": "garrytan/gstack",
+  "url": "https://github.com/garrytan/gstack",
+  "scored_at": "2026-12-12T12:17:34Z",
+  "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+  "primary_language": "TypeScript",
+  "stars": 143700,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "npm",
+      "name": "gstack"
+    }
+  ],
+  "scores": {
+    "score": 3,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 55,
+      "direct_deps": 80,
+      "transitive_deps": 62,
+      "references": 44,
+      "intrinsic_total": 95,
+      "total": 97
+    },
+    "reasons": [
+      "512/1786 merged PRs (28.7%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: @anthropic-ai/sdk",
+      "Dev/test Anthropic dependency: @anthropic-ai/claude-agent-sdk",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-typescript (score 0/100 via @anthropic-ai/sdk, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md, model-overlays/claude.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/evals-periodic.yml)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/eval-sweep.yml, .github/workflows/evals-marathon.yml)",
+      "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "garrytan",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 0,
+      "recent_claude_commit_ratio": 0.0,
+      "recent_claude_commit_shas": [],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 1851,
+      "all_time_claude_commits": 363,
+      "total_merged_prs": 1786,
+      "merged_claude_prs": 512,
+      "merged_claude_pr_ratio": 0.2867,
+      "top_contributors_total_commits": 1848,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "package.json",
+        "lib/diagram-render/package.json"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.78.0"
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "tier": "core_sdk",
+          "scope": "dev",
+          "manifest_path": "package.json",
+          "version": "0.2.141"
+        }
+      ],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 23,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@babel/parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@excalidraw/excalidraw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@excalidraw/mermaid-to-excalidraw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@huggingface/transformers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ngrok/ngrok",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/bun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cross-spawn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "diff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "html-to-docx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "html-to-vdom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "image-size",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "marked",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mermaid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "playwright",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sharp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "socks",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "xterm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "xterm-addon-fit",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 50.0
+        },
+        {
+          "repo": "react/react",
+          "ecosystem": "npm",
+          "package": "react-dom",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 34,
+          "upstream_intrinsic_penalty": 66,
+          "penalty_added": 33.0
+        },
+        {
+          "repo": "excalidraw/excalidraw",
+          "ecosystem": "npm",
+          "package": "@excalidraw/excalidraw",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 66,
+          "upstream_intrinsic_penalty": 34,
+          "penalty_added": 17.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md",
+        "model-overlays/claude.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/eval-sweep.yml",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": false,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/evals-marathon.yml",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": false,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/evals-periodic.yml",
+          "matches": [
+            "Claude Code",
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/evals.yml",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": false,
+          "uses_anthropic_secret": true
+        }
+      ],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "CLAUDE.md",
+            "Claude Code",
+            "claude-code"
+          ]
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "ANTHROPIC_API_KEY",
+            "Anthropic",
+            "CLAUDE.md",
+            "Claude Code",
+            "claude-haiku",
+            "claude-opus"
+          ]
+        },
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "CLAUDE.md",
+            "Claude Code",
+            "anthropic.com",
+            "claude-code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
