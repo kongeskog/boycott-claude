@@ -63,6 +63,9 @@ boycott-claude score owner/repo --save
 # Find verified higher-score (cleaner) alternatives
 boycott-claude suggest anthropics/claude-code
 
+# List lower-scoring libraries that still need curated alternatives
+boycott-claude gaps --max-score 59 --limit 30
+
 # Run the resumable star-window continuous crawler locally
 boycott-claude crawl --batch-size 25 --continuous --min-stars 100 --save --git-push
 
@@ -147,4 +150,4 @@ Browse and filter every indexed repository on the **[searchable web explorer](ht
 - **[Weekly Stale Rescore](.github/workflows/weekly-refresh.yml)** refreshes up to 40 entries older than 30 days every Sunday.
 - **[Deploy GitHub Pages](.github/workflows/pages.yml)** automatically rebuilds and redeploys the live site and searchable index after every push and crawler run.
 - **[Validate Index & Tests](.github/workflows/pr-validate.yml)** runs `pytest` and `boycott-claude validate` on every push and PR.
-- Want to prioritize specific libraries or cleaner alternatives? Open a PR adding repos to [`data/watchlist.json`](data/watchlist.json) or [`data/alternatives.json`](data/alternatives.json).
+- **Contribute curated alternatives:** See **[CONTRIBUTING.md](CONTRIBUTING.md)** for step-by-step instructions (for both coding agents and humans) to add verified cleaner replacements for lower-scoring libraries in [`data/alternatives.json`](data/alternatives.json) or prioritize repos in [`data/watchlist.json`](data/watchlist.json).

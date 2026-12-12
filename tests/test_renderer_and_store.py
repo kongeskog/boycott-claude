@@ -121,3 +121,31 @@ def test_populated_index_sorts_cleanest_first_and_validates(tmp_path: Path) -> N
     reloaded_mid = next(r for r in reports if r.repo == "mid/wrapper")
     assert reloaded_mid.scores.score < 100
     assert reloaded_mid.evidence.transitive_deps.upstream_index_hits[0].repo == "anthropics/sdk"
+
+
+def test_validate_alternatives_catalog_rejects_bad_categories_and_slugs() -> None:
+    from boycott_claude.index_store import validate_alternatives_catalog
+
+    good = {
+        "schema_version": 1,
+        "categories": {
+            "http-client-python": ["psf/requests", "encode/httpx"],
+        },
+    }
+    assert validate_alternatives_catalog(good) == []
+
+    bad = {
+        "schema_version": 1,
+        "categories": {
+            "lang-python": ["psf/requests", "yt-dlp/yt-dlp"],
+            "Bad_Name": ["a/b", "c/d"],
+            "solo-category": ["only/one"],
+            "valid-cat": ["https://github.com/foo/bar", "foo/baz", "FOO/BAZ"],
+        },
+    }
+    errs = validate_alternatives_catalog(bad)
+    assert any("lang-python" in e for e in errs)
+    assert any("Bad_Name" in e for e in errs)
+    assert any("solo-category" in e for e in errs)
+    assert any("invalid repo slug" in e for e in errs)
+    assert any("duplicate entry" in e for e in errs)

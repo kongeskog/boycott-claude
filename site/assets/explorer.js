@@ -299,7 +299,7 @@
             `
           )
           .join("")}</div>`
-      : `<p class="caption">No curated alternatives yet. Ask your coding agent (using the boycott-claude skill) to find and score functional replacements, or contribute a peer group in <a href="https://github.com/kongeskog/boycott-claude/blob/main/data/alternatives.json" target="_blank" rel="noopener noreferrer">data/alternatives.json ↗</a>.</p>`;
+      : `<p class="caption">No curated alternatives yet. Contribute a verified replacement via <a href="https://github.com/kongeskog/boycott-claude/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md ↗</a> and <a href="https://github.com/kongeskog/boycott-claude/blob/main/data/alternatives.json" target="_blank" rel="noopener noreferrer">data/alternatives.json ↗</a>.</p>`;
 
     body.innerHTML = `
       <div class="drawer-section" style="padding-top: 0;">

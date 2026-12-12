@@ -9,7 +9,12 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from boycott_claude.auditor import audit_project, find_alternatives, load_alternatives_catalog
+from boycott_claude.auditor import (
+    audit_project,
+    find_alternative_gaps,
+    find_alternatives,
+    load_alternatives_catalog,
+)
 from boycott_claude.config import resolve_index_root
 from boycott_claude.discover import (
     DEFAULT_DISCOVERY_LANGUAGES,
@@ -554,6 +559,54 @@ def _cmd_suggest(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_gaps(args: argparse.Namespace) -> int:
+    index_root = resolve_index_root(args.index_dir)
+    reports = load_all_reports(index_root)
+    catalog = load_alternatives_catalog(index_root)
+    gaps = find_alternative_gaps(
+        reports,
+        catalog,
+        max_score=args.max_score,
+        ecosystem=args.ecosystem,
+        sort_by=args.sort,
+    )
+    total = len(gaps)
+    shown = gaps[: args.limit] if args.limit and args.limit > 0 else gaps
+
+    if args.json:
+        print(
+            json.dumps(
+                {
+                    "max_score": args.max_score,
+                    "ecosystem": args.ecosystem,
+                    "total_gaps": total,
+                    "showing": len(shown),
+                    "gaps": shown,
+                },
+                indent=2,
+            )
+        )
+        return 0
+
+    if not shown:
+        print(f"No indexed libraries with score <= {args.max_score} are missing curated alternatives.")
+        return 0
+
+    print(
+        f"## Libraries needing curated alternatives (score <= {args.max_score}, showing {len(shown)} of {total})\n"
+    )
+    print("| Score | Grade | Stars | Library | Ecosystem | Description |")
+    print("|---:|:---:|---:|---|---|---|")
+    for g in shown:
+        eco = ", ".join(g["ecosystems"]) if g["ecosystems"] else (g["primary_language"] or "-")
+        desc = (g["description"] or "-").replace("|", "\\|")
+        print(
+            f"| **{g['score']}/100** | `{g['grade']}` | {g['stars']:,} | `{g['repo']}` | {eco} | {desc} |"
+        )
+    print("\nSee CONTRIBUTING.md to add curated functional peer groups to `data/alternatives.json`.")
+    return 0
+
+
 def _cmd_lookup(args: argparse.Namespace) -> int:
     index_root = resolve_index_root(args.index_dir)
     reports_by_slug, package_to_repo = load_index_state(index_root)
@@ -672,6 +725,36 @@ def build_parser() -> argparse.ArgumentParser:
     p_sug.add_argument("target", help="GitHub owner/repo, eco:package, or package name.")
     p_sug.add_argument("--json", action="store_true", help="Emit JSON output.")
     p_sug.set_defaults(func=_cmd_suggest)
+
+    p_gaps = sub.add_parser(
+        "gaps",
+        help="List low-scoring indexed repositories that do not yet have curated cleaner alternatives.",
+    )
+    p_gaps.add_argument(
+        "--max-score",
+        type=int,
+        default=59,
+        help="Include libraries with score <= N (default: 59, Grades D & F).",
+    )
+    p_gaps.add_argument(
+        "--ecosystem",
+        default=None,
+        help="Optional ecosystem filter (pypi, npm, cargo, go).",
+    )
+    p_gaps.add_argument(
+        "--sort",
+        choices=("stars", "score"),
+        default="stars",
+        help="Sort by highest star count (default) or lowest score first.",
+    )
+    p_gaps.add_argument(
+        "--limit",
+        type=int,
+        default=30,
+        help="Max rows to print (0 for all; default: 30).",
+    )
+    p_gaps.add_argument("--json", action="store_true", help="Emit JSON output.")
+    p_gaps.set_defaults(func=_cmd_gaps)
 
     p_lkp = sub.add_parser("lookup", help="Look up an already-indexed repository or eco:package.")
     p_lkp.add_argument("target", help="GitHub owner/repo or eco:package.")

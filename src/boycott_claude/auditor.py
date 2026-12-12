@@ -152,6 +152,76 @@ def find_alternatives(
     )[:5]
 
 
+def find_alternative_gaps(
+    reports: list[RepoReport],
+    alternatives_catalog: dict[str, Any],
+    *,
+    max_score: int = 59,
+    ecosystem: str | None = None,
+    sort_by: str = "stars",
+) -> list[dict[str, Any]]:
+    """
+    List lower-scoring indexed repositories that currently have no curated cleaner alternatives.
+
+    Intended for human contributors and agents adding functional peer groups to `data/alternatives.json`.
+    """
+    reports_by_slug = {r.repo.lower(): r for r in reports}
+    curated_cats = alternatives_catalog.get("categories") or {}
+    eco_filter = ecosystem.lower().strip() if ecosystem else None
+
+    gaps: list[dict[str, Any]] = []
+    for rep in reports:
+        if rep.scores.score > max_score:
+            continue
+        if eco_filter:
+            ecos_l = {e.lower() for e in rep.ecosystems}
+            lang_l = (rep.primary_language or "").lower()
+            eco_lang_aliases = {
+                "pypi": {"python"},
+                "npm": {"typescript", "javascript"},
+                "cargo": {"rust"},
+                "go": {"go"},
+            }
+            if eco_filter not in ecos_l and lang_l not in eco_lang_aliases.get(eco_filter, set()):
+                continue
+
+        alts = find_alternatives(
+            rep.repo,
+            target_score=rep.scores.score,
+            reports_by_slug=reports_by_slug,
+            alternatives_catalog=alternatives_catalog,
+        )
+        if alts:
+            continue
+
+        slug_l = rep.repo.lower()
+        existing_cats = sorted(
+            str(cat_name)
+            for cat_name, repos in curated_cats.items()
+            if isinstance(repos, list) and any(str(x).lower() == slug_l for x in repos)
+        )
+        gaps.append(
+            {
+                "repo": rep.repo,
+                "url": rep.url,
+                "score": rep.scores.score,
+                "grade": rep.scores.grade,
+                "stars": rep.stars,
+                "ecosystems": rep.ecosystems,
+                "primary_language": rep.primary_language,
+                "description": (rep.description or "")[:140],
+                "existing_categories": existing_cats,
+                "top_reason": rep.scores.reasons[0] if rep.scores.reasons else "",
+            }
+        )
+
+    if sort_by == "score":
+        gaps.sort(key=lambda g: (g["score"], -g["stars"], g["repo"].lower()))
+    else:
+        gaps.sort(key=lambda g: (-g["stars"], g["score"], g["repo"].lower()))
+    return gaps
+
+
 def scan_local_references(project_root: Path) -> tuple[int, list[str]]:
     """Scan local project tree for .claude/, CLAUDE.md, Claude workflows, and doc refs."""
     tree_entries: list[dict[str, Any]] = []

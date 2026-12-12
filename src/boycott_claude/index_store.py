@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -156,6 +157,50 @@ def load_index_state(index_root: Path) -> tuple[dict[str, RepoReport], dict[str,
     return {r.repo.lower(): r for r in reports}, build_package_index(reports)
 
 
+_CATEGORY_KEY_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+_REPO_SLUG_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+
+
+def validate_alternatives_catalog(data: Any) -> list[str]:
+    """Validate structure and curation rules for `data/alternatives.json`."""
+    errors: list[str] = []
+    if not isinstance(data, dict):
+        return ["data/alternatives.json must be a JSON object."]
+    categories = data.get("categories")
+    if not isinstance(categories, dict):
+        return ["data/alternatives.json must contain a 'categories' object."]
+
+    for cat_key, repos in categories.items():
+        if not isinstance(cat_key, str) or not _CATEGORY_KEY_RE.match(cat_key):
+            errors.append(
+                f"data/alternatives.json: category key {cat_key!r} must be lowercase kebab-case (e.g. 'http-client-python')."
+            )
+            continue
+        if cat_key.startswith("lang-"):
+            errors.append(
+                f"data/alternatives.json: category {cat_key!r} cannot use broad 'lang-*' buckets; use a functional domain name."
+            )
+        if not isinstance(repos, list) or len(repos) < 2:
+            errors.append(
+                f"data/alternatives.json: category {cat_key!r} must list at least 2 functionally equivalent 'owner/repo' entries."
+            )
+            continue
+        seen: set[str] = set()
+        for item in repos:
+            if not isinstance(item, str) or not _REPO_SLUG_RE.match(item):
+                errors.append(
+                    f"data/alternatives.json: category {cat_key!r} has invalid repo slug {item!r} (expected 'owner/repo')."
+                )
+                continue
+            low = item.lower()
+            if low in seen:
+                errors.append(
+                    f"data/alternatives.json: category {cat_key!r} contains duplicate entry {item!r}."
+                )
+            seen.add(low)
+    return errors
+
+
 def validate_index(index_root: Path) -> list[str]:
     """Validate data registries, per-repo reports, master index, and rendered leaderboard."""
     from boycott_claude.renderer import render_leaderboard
@@ -171,9 +216,12 @@ def validate_index(index_root: Path) -> list[str]:
             errors.append(f"Missing required data file: {rel}")
             continue
         try:
-            json.loads(fpath.read_text(encoding="utf-8"))
+            parsed = json.loads(fpath.read_text(encoding="utf-8"))
         except ValueError as exc:
             errors.append(f"Invalid JSON in {rel}: {exc}")
+            continue
+        if rel.name == ALTERNATIVES_FILE:
+            errors.extend(validate_alternatives_catalog(parsed))
 
     reports: list[RepoReport] = []
     repos_dir = index_root / INDEX_DIR_NAME / REPOS_DIR_NAME

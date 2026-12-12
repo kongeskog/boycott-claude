@@ -104,3 +104,26 @@ def test_find_alternatives_never_matches_unrelated_language_tags() -> None:
         alternatives_catalog={"schema_version": 1, "categories": {}},
     )
     assert alts == []
+
+
+def test_find_alternative_gaps_returns_only_uncurated_low_scoring_repos() -> None:
+    from boycott_claude.auditor import find_alternative_gaps
+
+    clean = _make_report("org/clean-http", "clean-http", claude_ratio=0.0, categories=[])
+    curated_low = _make_report("org/heavy-http", "heavy-http", claude_ratio=0.70, categories=[])
+    uncurated_low = _make_report("org/heavy-orm", "heavy-orm", claude_ratio=0.80, categories=[])
+    uncurated_low.stars = 5000
+
+    catalog = {
+        "schema_version": 1,
+        "categories": {
+            "http-client-python": ["org/heavy-http", "org/clean-http"],
+        },
+    }
+    gaps = find_alternative_gaps(
+        [clean, curated_low, uncurated_low],
+        catalog,
+        max_score=59,
+    )
+    assert [g["repo"] for g in gaps] == ["org/heavy-orm"]
+    assert gaps[0]["score"] < 59
