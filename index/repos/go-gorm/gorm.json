@@ -20,19 +20,19 @@
     }
   ],
   "scores": {
-    "score": 100,
-    "grade": "A",
-    "label": "Clean",
+    "score": 94,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 8,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 0
+      "total": 6
     },
     "reasons": [
-      "No Claude or Anthropic authorship, dependencies, tooling, or references detected"
+      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 2)"
     ]
   },
   "evidence": {
@@ -212,7 +212,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "yetone/magpie",
+          "ecosystem": "go",
+          "package": "gopkg.in/yaml.v3",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 66,
+          "upstream_intrinsic_penalty": 34,
+          "penalty_added": 8.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
