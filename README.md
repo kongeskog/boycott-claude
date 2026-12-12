@@ -124,6 +124,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | npm, pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/automatic1111/stable-diffusion-webui.json) |
 | **100/100** | `A` (Clean) | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/burntsushi/ripgrep.json) |
 | **100/100** | `A` (Clean) | [casey/just](https://github.com/casey/just) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/casey/just.json) |
+| **100/100** | `A` (Clean) | [denisidoro/navi](https://github.com/denisidoro/navi) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/denisidoro/navi.json) |
 | **100/100** | `A` (Clean) | [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/dnshe/dnshe-freedomains.json) |
 | **100/100** | `A` (Clean) | [Dogfalo/materialize](https://github.com/Dogfalo/materialize) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/dogfalo/materialize.json) |
 | **100/100** | `A` (Clean) | [ehang-io/nps](https://github.com/ehang-io/nps) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ehang-io/nps.json) |
@@ -135,9 +136,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [floodsung/Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/floodsung/deep-learning-papers-reading-roadmap.json) |
 | **100/100** | `A` (Clean) | [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/fortawesome/font-awesome.json) |
 | **100/100** | `A` (Clean) | [Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/gar-b-age/cooklikehoc.json) |
-| **100/100** | `A` (Clean) | [goldfire/howler.js](https://github.com/goldfire/howler.js) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/goldfire/howler.js.json) |
 
-See all **824** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **839** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).

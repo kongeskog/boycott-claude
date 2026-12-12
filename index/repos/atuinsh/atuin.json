@@ -70,22 +70,22 @@
     }
   ],
   "scores": {
-    "score": 61,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 56,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 23,
+      "transitive_deps": 32,
       "references": 22,
       "intrinsic_total": 33,
-      "total": 39
+      "total": 44
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
       "9/2524 merged PRs (0.4%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 4, dev): com.github.atuinsh/atuin -> @atuin/modkit-pi -> @earendil-works/pi-coding-agent -> @earendil-works/pi-ai -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo juspay/hyperswitch (score 64/100 via euclid, depth 2)",
+      "Depends on lower-scoring indexed repo gfx-rs/wgpu (score 64/100 via wgpu, depth 1)",
       ".claude/ directory present (5 path(s))",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
@@ -3085,6 +3085,16 @@
       ],
       "upstream_index_hits": [
         {
+          "repo": "gfx-rs/wgpu",
+          "ecosystem": "cargo",
+          "package": "wgpu",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 64,
+          "upstream_intrinsic_penalty": 36,
+          "penalty_added": 18.0
+        },
+        {
           "repo": "juspay/hyperswitch",
           "ecosystem": "cargo",
           "package": "euclid",
@@ -3128,6 +3138,16 @@
           "repo": "tokio-rs/tokio",
           "ecosystem": "cargo",
           "package": "tokio",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "transact-rs/sqlx",
+          "ecosystem": "cargo",
+          "package": "sqlx",
           "depth": 1,
           "scope": "runtime",
           "upstream_score": 97,

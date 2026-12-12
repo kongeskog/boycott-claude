@@ -96,19 +96,19 @@
     }
   ],
   "scores": {
-    "score": 92,
+    "score": 90,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 11,
+      "transitive_deps": 13,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 8
+      "total": 10
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo warpdotdev/warp (score 69/100 via handlebars, depth 2)"
+      "Depends on lower-scoring indexed repo bytecodealliance/wasmtime (score 68/100 via cranelift-assembler-x64, depth 2)"
     ]
   },
   "evidence": {
@@ -3424,6 +3424,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "bytecodealliance/wasmtime",
+          "ecosystem": "cargo",
+          "package": "cranelift-assembler-x64",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 68,
+          "upstream_intrinsic_penalty": 32,
+          "penalty_added": 8.0
+        },
+        {
           "repo": "warpdotdev/warp",
           "ecosystem": "cargo",
           "package": "handlebars",
@@ -3457,6 +3467,16 @@
           "repo": "tokio-rs/tokio",
           "ecosystem": "cargo",
           "package": "tokio",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "transact-rs/sqlx",
+          "ecosystem": "cargo",
+          "package": "sqlx",
           "depth": 1,
           "scope": "runtime",
           "upstream_score": 97,
