@@ -1,0 +1,522 @@
+{
+  "repo": "wshobson/agents",
+  "url": "https://github.com/wshobson/agents",
+  "scored_at": "2026-12-12T14:48:06Z",
+  "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+  "primary_language": "Python",
+  "stars": 43494,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "pypi",
+      "name": "plugin-eval"
+    }
+  ],
+  "scores": {
+    "score": 24,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 22,
+      "direct_deps": 25,
+      "transitive_deps": 35,
+      "references": 44,
+      "intrinsic_total": 67,
+      "total": 76
+    },
+    "reasons": [
+      "6/200 recent commits (3.0%) Claude-authored/co-authored",
+      "11/281 merged PRs (3.9%) cite Claude Code or claude[bot]",
+      "Optional/peer Anthropic dependency: claude-agent-sdk",
+      "Depends on lower-scoring indexed repo pydantic/pydantic (score 41/100 via pydantic, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
+      "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "wshobson",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 6,
+      "recent_claude_commit_ratio": 0.03,
+      "recent_claude_commit_shas": [
+        "3276341fdc23",
+        "01dd4a35b1ed",
+        "64b03f7d6b7e",
+        "51b9ae3ac68d",
+        "12bcec79ec7f",
+        "cdf0eab94fda"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 670,
+      "all_time_claude_commits": 30,
+      "total_merged_prs": 281,
+      "merged_claude_prs": 11,
+      "merged_claude_pr_ratio": 0.0391,
+      "top_contributors_total_commits": 585,
+      "matched_staff_contributors": [
+        {
+          "login": "claude[bot]",
+          "commits": 5,
+          "commit_share": 0.0085,
+          "match_reason": "claude_bot_contributor",
+          "company": null
+        }
+      ],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "plugins/plugin-eval/pyproject.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [
+        {
+          "ecosystem": "pypi",
+          "name": "claude-agent-sdk",
+          "tier": "core_sdk",
+          "scope": "optional",
+          "manifest_path": "plugins/plugin-eval/pyproject.toml",
+          "version": ">=0.2.138"
+        }
+      ],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 101,
+      "direct_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "claude-agent-sdk",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-asyncio",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-cov",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyyaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "rich",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ruff",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ty",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typer",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "annotated-doc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "annotated-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "anyio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "colorama",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "colorthief",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "coverage",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cuda-bindings",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cuda-toolkit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "defusedxml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "easyocr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "filelock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fsspec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "iniconfig",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jinja2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonschema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "markdown-it-py",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mcp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "networkx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ninja",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "numpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nvidia-cudnn-cu13",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nvidia-cusparselt-cu13",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nvidia-nccl-cu13",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nvidia-nvshmem-cu13",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opencv-python-headless",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "packaging",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pillow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pluggy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyclipper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pygments",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytesseract",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "python-bidi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "scikit-image",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "scipy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "setuptools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "shapely",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "shellingham",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sniffio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sympy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tifffile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "torch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "torchvision",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "triton",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typing-extensions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "typing-inspection",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "youtube-transcript-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "yt-design-extractor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "yt-dlp",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "pydantic/pydantic",
+          "ecosystem": "pypi",
+          "package": "pydantic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 41,
+          "upstream_intrinsic_penalty": 59,
+          "penalty_added": 29.5
+        },
+        {
+          "repo": "pytorch/pytorch",
+          "ecosystem": "pypi",
+          "package": "torch",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 29,
+          "upstream_intrinsic_penalty": 71,
+          "penalty_added": 17.75
+        },
+        {
+          "repo": "Textualize/rich",
+          "ecosystem": "pypi",
+          "package": "rich",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "psf/requests",
+          "ecosystem": "pypi",
+          "package": "requests",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/claude-code-review.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code",
+            "CLAUDE_CODE_OAUTH_TOKEN"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/claude.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code",
+            "CLAUDE_CODE_OAUTH_TOKEN"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/validate.yml",
+          "matches": [
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        }
+      ],
+      "sbom_claude_actions": [
+        "anthropics/claude-code-action"
+      ],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "Anthropic",
+            "CLAUDE.md",
+            "Claude Code"
+          ]
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "category": "docs",
+          "matches": [
+            "CLAUDE.md",
+            "Claude Code",
+            "claude-haiku",
+            "claude-opus",
+            "claude-sonnet"
+          ]
+        },
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "ANTHROPIC_API_KEY",
+            "Claude Code",
+            "claude-code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

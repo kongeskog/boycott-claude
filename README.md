@@ -130,14 +130,14 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/hiroi-sora/umi-ocr.json) |
 | **100/100** | `A` (Clean) | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/hmjz100/linkswift.json) |
 | **100/100** | `A` (Clean) | [iawia002/lux](https://github.com/iawia002/lux) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/iawia002/lux.json) |
-| **100/100** | `A` (Clean) | [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/lllyasviel/fooocus.json) |
 | **100/100** | `A` (Clean) | [lodash/lodash](https://github.com/lodash/lodash) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/lodash/lodash.json) |
 | **100/100** | `A` (Clean) | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/maboloshi/github-chinese.json) |
 | **100/100** | `A` (Clean) | [minimaxir/big-list-of-naughty-strings](https://github.com/minimaxir/big-list-of-naughty-strings) | go, npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/minimaxir/big-list-of-naughty-strings.json) |
 | **100/100** | `A` (Clean) | [moment/moment](https://github.com/moment/moment) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/moment/moment.json) |
 | **100/100** | `A` (Clean) | [NARKOZ/hacker-scripts](https://github.com/NARKOZ/hacker-scripts) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/narkoz/hacker-scripts.json) |
+| **100/100** | `A` (Clean) | [nwjs/nw.js](https://github.com/nwjs/nw.js) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/nwjs/nw.js.json) |
 
-See all **524** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **539** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
