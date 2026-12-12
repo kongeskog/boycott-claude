@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 100,
-    "grade": "A",
-    "label": "Clean",
+    "score": 91,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 12,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 0
+      "total": 9
     },
     "reasons": [
-      "No Claude or Anthropic authorship, dependencies, tooling, or references detected"
+      "Depends on lower-scoring indexed repo fyne-io/fyne (score 76/100 via fyne.io/fyne/v2, depth 1)"
     ]
   },
   "evidence": {
@@ -200,7 +200,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "fyne-io/fyne",
+          "ecosystem": "go",
+          "package": "fyne.io/fyne/v2",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 76,
+          "upstream_intrinsic_penalty": 24,
+          "penalty_added": 12.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

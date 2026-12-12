@@ -107,21 +107,21 @@
     }
   ],
   "scores": {
-    "score": 30,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 25,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 35,
       "direct_deps": 0,
-      "transitive_deps": 23,
+      "transitive_deps": 40,
       "references": 44,
       "intrinsic_total": 64,
-      "total": 70
+      "total": 75
     },
     "reasons": [
       "20/200 recent commits (10.0%) Claude-authored/co-authored",
       "1351/75329 merged PRs (1.8%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo gohugoio/hugo (score 28/100 via github.com/gohugoio/hugo, depth 2)",
+      "Depends on lower-scoring indexed repo grafana/loki (score 38/100 via github.com/grafana/loki/pkg/push, depth 1)",
       ".claude/ directory present (10 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (anthropics/claude-code-action)"
@@ -3451,6 +3451,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "grafana/loki",
+          "ecosystem": "go",
+          "package": "github.com/grafana/loki/pkg/push",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 38,
+          "upstream_intrinsic_penalty": 62,
+          "penalty_added": 31.0
+        },
+        {
           "repo": "gohugoio/hugo",
           "ecosystem": "go",
           "package": "github.com/gohugoio/hugo",
@@ -3479,6 +3489,16 @@
           "upstream_score": 66,
           "upstream_intrinsic_penalty": 34,
           "penalty_added": 8.5
+        },
+        {
+          "repo": "hashicorp/consul",
+          "ecosystem": "go",
+          "package": "github.com/hashicorp/consul/api",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 85,
+          "upstream_intrinsic_penalty": 15,
+          "penalty_added": 3.75
         },
         {
           "repo": "spf13/cobra",
