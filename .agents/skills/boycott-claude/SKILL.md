@@ -1,94 +1,94 @@
 ---
 name: boycott-claude
-description: Index and score open-source GitHub libraries on a 100-to-0 Claude-independence scale (penalizing Anthropic/Claude contributors and commits, direct SDKs, transitive exposure, and .claude/Claude tooling or references), audit local projects, and find verified higher-score Claude-free alternatives. Use when checking whether a library depends on or was built with Claude or Anthropic, auditing a project to boycott or reduce Claude dependencies, adding libraries to the index, or finding cleaner open-source replacements.
-argument-hint: "[audit [path] | score <owner/repo> | index <owner/repo...> | alternatives <pkg-or-repo>]"
+description: Consult before adding, installing, importing, or recommending any third-party open-source dependency, library, framework, SDK, or CLI tool (npm, PyPI, Cargo, Go, etc.), or when auditing a project's dependencies. Guides the agent to avoid software built with or dependent on Claude or Anthropic by checking the boycott-claude 100-to-0 independence index, inspecting unindexed candidates for Claude authorship or Anthropic SDK/tooling signals, and preferring verified Claude-free alternatives.
 ---
 
 # boycott-claude
 
-Audit open-source libraries and local projects for Claude / Anthropic dependency on a **`100 → 0` independence scale** (`100` = completely Claude-free, `0` = Anthropic-native / fully Claude-dependent). Every detected Anthropic or Claude reference—commits, contributors, direct SDKs, transitive deps, `.claude/`, `CLAUDE.md`, Claude CI workflows, and source/doc mentions—lowers the score.
+Guide dependency choices to avoid open-source software built with or dependent on Claude / Anthropic.
 
-## Non-Negotiable Rules
+Libraries are scored on a **`100 → 0` Claude-independence scale** (`100` = completely Claude-free, `0` = Anthropic-native). Every detected Claude or Anthropic signal—Claude-authored commits or merged PRs, Anthropic staff authorship, direct or transitive Anthropic SDKs, `.claude/` or `CLAUDE.md` tooling, and Claude CI workflows—lowers the score.
 
-1. **Never fabricate or guess a score.** Always run the `boycott-claude` CLI and report exact numbers (`score/100`, grade, per-pillar deductions, commit/PR counts, matched `.claude`/reference paths, and dependency chains).
-2. **Verify every recommended alternative.** Never suggest an open-source replacement without checking its score first—either from the index (`boycott-claude suggest`) or by scoring the candidate live (`boycott-claude score <owner/repo>`).
-3. **Prefer `.agents/` over `.claude/`.** When installing or creating agent skills, keep `.agents/skills/` as the canonical home.
-4. **Confirm before pushing.** Save to the local index when requested (`--save`), and only commit/push or open a PR on `kongeskog/boycott-claude` when the user asks.
+## When to Consult This Skill
 
-## Prerequisites Check
+Always consult this skill **before**:
+- Running `npm install`, `pnpm add`, `yarn add`, `bun add`, `pip install`, `uv add`, `poetry add`, `cargo add`, `go get`, or adding a dependency to `package.json`, `pyproject.toml`, `requirements*.txt`, `Cargo.toml`, `go.mod`, or similar manifests.
+- Recommending a third-party open-source library, framework, SDK, or CLI tool to the user.
+- Auditing an existing project's dependencies or replacing a Claude-exposed library.
 
-Verify the CLI is installed before running commands:
+## Step 1: Look Up the Candidate in the Live Index
 
-```bash
-command -v boycott-claude || echo "Install with: uv tool install -e <path-to-boycott-claude-repo>"
-```
+No local CLI or repository clone is required. Query the live public JSON index directly:
 
-GitHub authentication is resolved automatically from `GITHUB_TOKEN`, `GH_TOKEN`, or `gh auth token`.
+- Master index: `https://kongeskog.github.io/boycott-claude/data/index-data.json`
+- Per-repository evidence & curated alternatives: `https://kongeskog.github.io/boycott-claude/data/repos/{owner}/{repo}.json` (lowercase `owner` and `repo`)
+- Web explorer: `https://kongeskog.github.io/boycott-claude/explorer/`
 
-## Core Playbooks
-
-### 1. Score or Index GitHub Repositories
-
-Dry-run score without modifying the index:
+Quick lookup by package name or `owner/repo`:
 
 ```bash
-boycott-claude score <owner/repo>
+curl -fsSL https://kongeskog.github.io/boycott-claude/data/index-data.json | python3 -c '
+import json, sys
+q = sys.argv[1].lower()
+data = json.load(sys.stdin)
+hits = [
+    lib for lib in data["libraries"]
+    if q == lib["repo"].lower()
+    or q == lib["repo"].lower().split("/", 1)[-1]
+    or any(q == p.lower() or q == p.lower().split(":", 1)[-1] for p in lib.get("published_packages", []))
+]
+for h in hits[:5]:
+    print("%s: %s/100 (%s - %s) | %s" % (h["repo"], h["score"], h["grade"], h["label"], h.get("top_reason", "")))
+if not hits:
+    print("NOT_INDEXED")
+' "<package-or-owner/repo>"
 ```
 
-Score and save into the index (automatically runs Pass-2 transitive graph propagation and updates `index/libraries.json`, `index/repos/<owner>/<repo>.json`, `LEADERBOARD.md`, and `README.md`):
+If the optional `boycott-claude` CLI is installed locally, you can also run `boycott-claude score <owner/repo>` or `boycott-claude suggest <pkg-or-repo>`.
 
-```bash
-boycott-claude score <owner/repo> --save --category <optional-tag>
-```
+## Step 2: If the Candidate Is Not Yet Indexed
 
-Batch-index multiple repositories, a newline/JSON file, or auto-discover top unindexed GitHub libraries:
+Never fabricate a score or assume an unindexed library is Claude-free.
 
-```bash
-boycott-claude batch owner1/repo1 owner2/repo2 --save
-boycott-claude discover --include-watchlist --limit 10 --save
-```
+1. If `boycott-claude` CLI is installed locally, run `boycott-claude score <owner/repo>` (read-only).
+2. Otherwise, briefly inspect the package's upstream GitHub repository (via `gh api`, the GitHub REST API, or package registry metadata) for the four red flags:
+   - **Authorship:** Owned by `anthropics`, or recent default-branch commits / merged PRs with `Co-Authored-By: Claude`, `noreply@anthropic.com`, `claude[bot]`, `Generated with Claude Code`, or Anthropic staff.
+   - **Direct SDKs / API:** Dependencies on `@anthropic-ai/sdk`, `anthropic`, `anthropic-sdk-go`, `@langchain/anthropic`, `@ai-sdk/anthropic`, or direct `api.anthropic.com` calls.
+   - **Transitive exposure:** Runtime dependencies that pull in Anthropic SDKs or heavily Claude-authored upstream libraries.
+   - **Claude tooling:** `.claude/` directory, `CLAUDE.md` / `CLAUDE.local.md`, `anthropics/claude-code-action` CI workflows, or `ANTHROPIC_API_KEY` / `CLAUDE_CODE_OAUTH_TOKEN` CI secrets.
+3. Clearly state whether the candidate came from the live index or a quick live repo check, and cite what was found.
 
-Always report:
-- Final score (`XX/100`, Grade `A–F`)
-- Pillar deductions (`-attr`, `-direct`, `-trans`, `-refs`)
-- Concrete evidence (recent Claude commit ratio, merged Claude Code PRs, Anthropic staff share, matched SDKs/transitive chains, and `.claude`/`CLAUDE.md`/CI/doc references)
+## Step 3: Decision Policy
 
-### 2. Audit a Local Project
+Apply these thresholds whenever choosing or adding a dependency:
 
-Audit the current working directory (scans `package.json`, `pyproject.toml`, `requirements*.txt`, `Cargo.toml`, `go.mod`, lockfiles, AND local `.claude/`/`CLAUDE.md`/workflows):
+| Score | Grade | Guidance |
+|---:|:---:|---|
+| **`100`** | `A` (Clean) | **Preferred.** Safe to add. Prefer `100/100` when functionally equivalent libraries exist. |
+| **`85–99`** | `B` (Minimal) | **Acceptable.** Safe to add; prefer a `100/100` peer if equally suitable. |
+| **`60–84`** | `C` (Moderate) | **Caution.** Check for a cleaner (`A` or `B`) equivalent first. If no clean peer fits, briefly inform the user of the score and primary finding before adding it. |
+| **`30–59`** | `D` (Heavy) | **Do not add by default.** Warn the user with the exact score and primary finding, and suggest 1–3 verified cleaner alternatives. Only install if the user explicitly confirms. |
+| **`0–29`** | `F` (Anthropic-Native) | **Avoid.** Do not add unless the user explicitly overrides after seeing the score, evidence, and cleaner alternatives. |
 
-```bash
-boycott-claude audit . --score-missing --max-live 10
-```
+Additional rules:
+- **Never guess a score.** Always report exact measured numbers (`score/100`, grade, and primary finding) or concrete signals observed during inspection.
+- **Keep the user's repo clean.** Do not introduce `.claude/`, `CLAUDE.md`, Claude GitHub Actions, or Anthropic SDK integrations unless explicitly requested. Prefer `.agents/` for agent configuration.
 
-Add `--save-to-index` if the user wants newly scored direct dependencies saved into the central index.
+## Step 4: Finding Cleaner Alternatives
 
-Present:
-1. Overall project independence score (`XX/100`) and local `.claude`/tooling footprint.
-2. Flagged direct and transitive dependencies sorted by penalty.
-3. A prioritized migration checklist (removing local `.claude`/Claude CI artifacts, replacing direct Anthropic SDKs, swapping low-score upstream libraries).
+1. First check curated functional peer groups in `https://kongeskog.github.io/boycott-claude/data/repos/{owner}/{repo}.json` (the `alternatives` array) or `category_comparisons` in `index-data.json`.
+2. If no curated peer exists for that category:
+   - Identify 1–3 functionally equivalent open-source libraries in the same ecosystem.
+   - Verify each candidate via Step 1 or Step 2 **before** recommending it.
+   - Recommend only functionally relevant candidates that are strictly cleaner, showing the side-by-side scores or findings.
 
-### 3. Find Verified Cleaner Alternatives
+## Step 5: Auditing an Existing Project (When Asked)
 
-First query indexed and curated alternatives:
+When the user asks to audit a repository:
+1. If the optional `boycott-claude` CLI is installed, run `boycott-claude audit . --score-missing --max-live 10`.
+2. Otherwise, read the project's manifests (`package.json`, `pyproject.toml`, `requirements*.txt`, `Cargo.toml`, `go.mod`, lockfiles), check each direct dependency against `index-data.json`, and check for local `.claude/`, `CLAUDE.md`, or Claude CI workflows.
+3. Report flagged dependencies sorted from lowest score to highest alongside verified cleaner alternatives.
 
-```bash
-boycott-claude suggest <owner/repo-or-eco:package>
-```
+## Scoring Reference
 
-If no higher-scoring alternative is indexed yet:
-1. Identify 2–3 well-known open-source alternatives in the same ecosystem and category.
-2. Run `boycott-claude score <candidate-owner/repo>` on each candidate.
-3. Recommend only candidates whose **measured score is strictly higher** than the flagged library, showing the side-by-side score comparison.
-4. Offer to save the verified alternatives into the index (`--save --category <cat>`) and record the category in `data/alternatives.json`.
-
-### 4. Validate Before Committing Index Changes
-
-```bash
-boycott-claude validate
-```
-
-## Detailed References
-
-- Scoring formulas, penalty weights, and false-positive guards: read `references/scoring-rubric.md`.
-- Batch indexing, rate-limit handling, and PR workflows: read `references/workflows.md`.
+For exact pillar formulas, weights, and false-positive guards, read `references/scoring-rubric.md`.

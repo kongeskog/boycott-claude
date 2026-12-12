@@ -432,4 +432,13 @@ def export_site_data(index_root: Path, output_dir: Path | None = None) -> Path:
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(json.dumps(detail, separators=(",", ":")), encoding="utf-8")
 
+    # Export canonical universal skill files alongside the static site so install.sh and llms.txt
+    # can install the skill directly without cloning the repository or installing Python.
+    skill_src = index_root / ".agents" / "skills" / "boycott-claude"
+    if skill_src.is_dir():
+        skill_dest = target_dir / "skill"
+        if skill_dest.exists():
+            shutil.rmtree(skill_dest)
+        shutil.copytree(skill_src, skill_dest)
+
     return out_file

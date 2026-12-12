@@ -58,7 +58,7 @@
                 <button class="copy-btn" type="button" aria-label="Copy agent prompt" title="Copy" data-copy="Read https://kongeskog.github.io/boycott-claude/llms.txt and install the boycott-claude skill"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
               </div>
               <p class="caption">
-                Installs a skill that helps your coding agent avoid Claude-aided software, audit dependencies, and suggest verified cleaner alternatives. <a href="llms.txt">View llms.txt</a> · <a href="#install">Shell installer</a>.
+                Adds a lightweight skill your coding agent consults before adding dependencies to avoid Claude-built software and prefer cleaner alternatives. No Python or repo clone needed. <a href="llms.txt">View llms.txt</a> · <a href="#install">Shell installer</a>.
               </p>
             </div>
           </div>
@@ -340,38 +340,38 @@
       <div class="container">
         <div class="section-intro">
           <div class="section-intro-head">
-            <p class="section-label">Reproducible CLI and universal Agent Skill</p>
-            <h2 class="h-section">Audit your own repository in thirty seconds.</h2>
+            <p class="section-label">Universal .agents-first Agent Skill</p>
+            <h2 class="h-section">Add the skill once. Your agent checks every dependency.</h2>
           </div>
           <div class="section-intro-copy">
             <p class="prose">
-              Every score in this index is generated deterministically from GitHub GraphQL, Search, SPDX SBOM, and package registry APIs. The skill lives canonically under <span class="mono">.agents/skills/boycott-claude/</span> (no <span class="mono">.claude/</span> folder in this repository) and installs across Antigravity, Codex, OpenCode, and Claude Code.
+              Install the skill into <span class="mono">~/.agents/skills/boycott-claude</span> (zero <span class="mono">.claude/</span> folder in this repository) and your agent will automatically consult the live index before adding packages across Antigravity, Codex, OpenCode, and Claude Code. No Python or repository clone required.
             </p>
           </div>
         </div>
 
         <div class="grid-12">
           <div style="grid-column: 1 / span 6; display: flex; flex-direction: column; gap: 16px;">
-            <h3 class="h-minor">One-line install (CLI and universal skill)</h3>
+            <h3 class="h-minor">One-line skill install</h3>
             <div class="install-bar">
               <code>curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash</code>
               <button class="copy-btn" type="button" aria-label="Copy shell installer command" title="Copy" data-copy="curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
             </div>
             <p class="caption">
-              Installs a skill for your coding agent to avoid Claude-aided software and suggest verified cleaner alternatives, plus the <span class="mono">boycott-claude</span> CLI. Clones to <span class="mono">~/.local/share/boycott-claude</span> and symlinks <span class="mono">~/.agents/skills/boycott-claude</span> canonically (with compatibility links for detected agent directories). <a href="install.sh">Inspect install.sh</a>.
+              Downloads <span class="mono">SKILL.md</span> and the scoring rubric into <span class="mono">~/.agents/skills/boycott-claude</span> (with compatibility links for detected agent directories). Pass <span class="mono">--with-cli</span> if you also want the optional local CLI. <a href="install.sh">Inspect install.sh</a> · <a href="skill/SKILL.md">Read SKILL.md</a>.
             </p>
           </div>
 
           <div style="grid-column: 7 / span 6; display: flex; flex-direction: column; gap: 16px;">
-            <h3 class="h-minor">Audit a project or score any GitHub repo</h3>
+            <h3 class="h-minor">Optional local CLI for offline audits</h3>
             <div class="code-block" style="padding-right: 52px;">
-              <button class="copy-btn" type="button" aria-label="Copy audit commands" title="Copy" data-copy="boycott-claude audit . --score-missing --max-live 10&#10;boycott-claude score owner/repo --save&#10;boycott-claude suggest anthropics/claude-code"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
-              <pre><code>boycott-claude audit . --score-missing --max-live 10
-boycott-claude score owner/repo --save
-boycott-claude suggest anthropics/claude-code</code></pre>
+              <button class="copy-btn" type="button" aria-label="Copy optional CLI commands" title="Copy" data-copy="curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash -s -- --with-cli&#10;boycott-claude audit . --score-missing --max-live 10&#10;boycott-claude score owner/repo"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
+              <pre><code>curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash -s -- --with-cli
+boycott-claude audit . --score-missing --max-live 10
+boycott-claude score owner/repo</code></pre>
             </div>
             <p class="caption">
-              Scans <span class="mono">package.json</span>, <span class="mono">pyproject.toml</span>, <span class="mono">Cargo.toml</span>, <span class="mono">go.mod</span>, lockfiles, and local <span class="mono">.claude/</span> artifacts, then surfaces verified higher-score alternatives.
+              Not required for the skill. Useful if you want full terminal audits of <span class="mono">package.json</span>, <span class="mono">pyproject.toml</span>, <span class="mono">Cargo.toml</span>, and <span class="mono">go.mod</span> or live GitHub API scoring.
             </p>
           </div>
         </div>

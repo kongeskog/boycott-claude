@@ -1,6 +1,6 @@
 # boycott-claude
 
-**Install an agent skill that helps you avoid Claude-aided software, audit project dependencies, and switch to verified cleaner open-source alternatives.**
+**Install an agent skill that guides your coding agent to avoid Claude-built software whenever you add or choose dependencies.**
 
 Works across **Antigravity, Codex, OpenCode, Cursor, Claude Code**, and any Agent Skills-compatible client (canonical in `.agents/skills/boycott-claude/`, zero `.claude/` directory in this repository).
 
@@ -22,22 +22,19 @@ Read https://kongeskog.github.io/boycott-claude/llms.txt and install the boycott
 curl -fsSL https://kongeskog.github.io/boycott-claude/install.sh | bash
 ```
 
-Both methods clone the live index to `~/.local/share/boycott-claude`, install the `boycott-claude` CLI (`uv` / `pipx` / `pip`), and symlink the universal skill canonically at `~/.agents/skills/boycott-claude` (with relative compatibility links for detected `~/.codex`, `~/.claude`, and `~/.opencode` directories).
+Both methods install the lightweight skill directly into `~/.agents/skills/boycott-claude` (with compatibility symlinks for detected `~/.codex`, `~/.claude`, and `~/.opencode` directories) — **no Python, CLI, or repository clone required**. Your agent will consult the live index automatically whenever adding dependencies.
+
+*(Optional: pass `--with-cli` to `install.sh` if you also want the local `boycott-claude` Python CLI.)*
 
 ---
 
-## What Your Agent Can Do Right Away
+## How Your Agent Uses It
 
-Once installed, prompt your coding agent directly in any repository:
+Once installed, you don't need to remember any special commands — your agent consults the skill automatically whenever adding or selecting dependencies:
 
-- **"Audit this project for Claude dependencies and suggest cleaner alternatives."**
-  Scans `package.json`, `pyproject.toml`, `requirements*.txt`, `Cargo.toml`, `go.mod`, lockfiles, and local `.claude/` / `CLAUDE.md` / CI workflows, live-scoring unindexed direct dependencies on the fly.
-- **"Before adding `owner/repo`, check its Claude-independence score."**
-  Pulls real commit attribution, merged Claude Code PRs, Anthropic staff share, direct/transitive SDKs, and `.claude` tooling.
-- **"Find a Claude-free alternative to `prisma/orm` (or `vercel/ai`) and verify its score."**
-  Never guesses — checks verified higher-score replacements in the index or scores candidate alternatives live before recommending them.
-- **"Score `owner/repo` and add it to the index."**
-  Saves the evidence JSON, runs transitive graph propagation, and regenerates the leaderboard.
+- **Adding dependencies automatically checked:** When you ask your agent to add a library (e.g., *"add an HTTP client"*, *"install an ORM"*, *"set up schema validation"*), it checks the live `boycott-claude` index first, avoids heavily Claude-built or Anthropic-dependent packages (`D`/`F`), and prefers verified Claude-free (`100/100`) options.
+- **Unindexed packages inspected on the fly:** If a package isn't indexed yet, the agent checks its GitHub repository for Claude commit/PR authorship, direct Anthropic SDKs, and `.claude` tooling before installing.
+- **On-demand project audits:** Ask *"Audit this project's dependencies for Claude exposure"* to scan your manifests and get verified cleaner alternatives.
 
 ---
 

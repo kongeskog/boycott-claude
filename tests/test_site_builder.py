@@ -22,6 +22,11 @@ def test_build_site_payload_computes_live_summary_and_alternatives(tmp_path: Pat
     (tmp_path / "index" / "repos").mkdir(parents=True)
     (tmp_path / "site").mkdir(parents=True)
     (tmp_path / "site" / "index.html").write_text("<html></html>", encoding="utf-8")
+    (tmp_path / ".agents" / "skills" / "boycott-claude" / "references").mkdir(parents=True)
+    (tmp_path / ".agents" / "skills" / "boycott-claude" / "SKILL.md").write_text("# skill\n", encoding="utf-8")
+    (tmp_path / ".agents" / "skills" / "boycott-claude" / "references" / "scoring-rubric.md").write_text(
+        "# rubric\n", encoding="utf-8"
+    )
 
     (tmp_path / "data" / "anthropic_packages.json").write_text(
         json.dumps({"schema_version": 1, "ecosystems": {"npm": {}, "pypi": {}, "cargo": {}, "go": {}}}),
@@ -97,5 +102,7 @@ def test_build_site_payload_computes_live_summary_and_alternatives(tmp_path: Pat
     assert out_json.exists()
     assert (out_dir / "index.html").exists()
     assert (out_dir / "data" / "repos" / "anthropics" / "cc.json").exists()
+    assert (out_dir / "skill" / "SKILL.md").exists()
+    assert (out_dir / "skill" / "references" / "scoring-rubric.md").exists()
     written = json.loads(out_json.read_text(encoding="utf-8"))
     assert written["summary"]["total_libraries"] == 2
