@@ -18,19 +18,20 @@
     }
   ],
   "scores": {
-    "score": 97,
+    "score": 90,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 10,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 3
+      "total": 10
     },
     "reasons": [
-      "1/200 recent commits (0.5%) Claude-authored/co-authored"
+      "1/200 recent commits (0.5%) Claude-authored/co-authored",
+      "Depends on lower-scoring indexed repo elysiajs/elysia (score 80/100 via elysia, depth 1)"
     ]
   },
   "evidence": {
@@ -191,7 +192,18 @@
       ],
       "depth2_dependencies": [],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "elysiajs/elysia",
+          "ecosystem": "npm",
+          "package": "elysia",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 80,
+          "upstream_intrinsic_penalty": 20,
+          "penalty_added": 10.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
