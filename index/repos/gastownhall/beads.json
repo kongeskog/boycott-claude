@@ -29,7 +29,7 @@
     "penalties": {
       "attribution": 94,
       "direct_deps": 80,
-      "transitive_deps": 19,
+      "transitive_deps": 38,
       "references": 34,
       "intrinsic_total": 99,
       "total": 99
@@ -38,7 +38,7 @@
       "198/200 recent commits (99.0%) Claude-authored/co-authored",
       "1357/3525 merged PRs (38.5%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic SDK dependency: github.com/anthropics/anthropic-sdk-go",
-      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 1)",
+      "Depends on lower-scoring indexed repo dolthub/dolt (score 35/100 via github.com/dolthub/dolt/go, depth 1)",
       ".claude/ directory present (12 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, cmd/bd/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
@@ -1889,6 +1889,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "dolthub/dolt",
+          "ecosystem": "go",
+          "package": "github.com/dolthub/dolt/go",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 35,
+          "upstream_intrinsic_penalty": 65,
+          "penalty_added": 32.5
+        },
+        {
           "repo": "yetone/magpie",
           "ecosystem": "go",
           "package": "gopkg.in/yaml.v3",
@@ -1907,6 +1917,16 @@
           "upstream_score": 82,
           "upstream_intrinsic_penalty": 18,
           "penalty_added": 4.5
+        },
+        {
+          "repo": "uber-go/zap",
+          "ecosystem": "go",
+          "package": "go.uber.org/zap",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 90,
+          "upstream_intrinsic_penalty": 10,
+          "penalty_added": 2.5
         },
         {
           "repo": "spf13/cobra",

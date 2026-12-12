@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 67,
+    "score": 66,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 33,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 33,
-      "total": 33
+      "total": 34
     },
     "reasons": [
       "20/200 recent commits (10.0%) Claude-authored/co-authored",
-      "6/1659 merged PRs (0.4%) cite Claude Code or claude[bot]"
+      "6/1659 merged PRs (0.4%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo gorilla/websocket (score 98/100 via github.com/gorilla/websocket, depth 1)"
     ]
   },
   "evidence": {
@@ -412,7 +413,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "gorilla/websocket",
+          "ecosystem": "go",
+          "package": "github.com/gorilla/websocket",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 1.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 100,
-    "grade": "A",
-    "label": "Clean",
+    "score": 85,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 20,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 0
+      "total": 15
     },
     "reasons": [
-      "No Claude or Anthropic authorship, dependencies, tooling, or references detected"
+      "Depends on lower-scoring indexed repo urfave/cli (score 59/100 via github.com/urfave/cli/v3, depth 1)"
     ]
   },
   "evidence": {
@@ -690,7 +690,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "urfave/cli",
+          "ecosystem": "go",
+          "package": "github.com/urfave/cli/v3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 59,
+          "upstream_intrinsic_penalty": 41,
+          "penalty_added": 20.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

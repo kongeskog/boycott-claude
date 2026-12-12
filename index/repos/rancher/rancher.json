@@ -46,21 +46,21 @@
     }
   ],
   "scores": {
-    "score": 84,
+    "score": 75,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 7,
       "direct_deps": 0,
-      "transitive_deps": 13,
+      "transitive_deps": 26,
       "references": 0,
       "intrinsic_total": 7,
-      "total": 16
+      "total": 25
     },
     "reasons": [
       "2/200 recent commits (1.0%) Claude-authored/co-authored",
       "1/16469 merged PRs (0.0%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo moby/moby (score 82/100 via github.com/moby/moby/client, depth 1)"
+      "Depends on lower-scoring indexed repo urfave/cli (score 59/100 via github.com/urfave/cli/v3, depth 1)"
     ]
   },
   "evidence": {
@@ -2412,6 +2412,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "urfave/cli",
+          "ecosystem": "go",
+          "package": "github.com/urfave/cli/v3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 59,
+          "upstream_intrinsic_penalty": 41,
+          "penalty_added": 20.5
+        },
+        {
           "repo": "moby/moby",
           "ecosystem": "go",
           "package": "github.com/moby/moby/client",
@@ -2442,6 +2452,16 @@
           "penalty_added": 4.5
         },
         {
+          "repo": "uber-go/zap",
+          "ecosystem": "go",
+          "package": "go.uber.org/zap",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 90,
+          "upstream_intrinsic_penalty": 10,
+          "penalty_added": 2.5
+        },
+        {
           "repo": "kubernetes/kubernetes",
           "ecosystem": "go",
           "package": "k8s.io/kubernetes",
@@ -2460,6 +2480,16 @@
           "upstream_score": 97,
           "upstream_intrinsic_penalty": 3,
           "penalty_added": 1.5
+        },
+        {
+          "repo": "gorilla/websocket",
+          "ecosystem": "go",
+          "package": "github.com/gorilla/websocket",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 1.0
         },
         {
           "repo": "spf13/cobra",
