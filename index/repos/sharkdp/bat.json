@@ -20,20 +20,21 @@
     }
   ],
   "scores": {
-    "score": 74,
+    "score": 73,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 26,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 26,
-      "total": 26
+      "total": 27
     },
     "reasons": [
       "15/200 recent commits (7.5%) Claude-authored/co-authored",
-      "5/1760 merged PRs (0.3%) cite Claude Code or claude[bot]"
+      "5/1760 merged PRs (0.3%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo moghtech/komodo (score 96/100 via encoding, depth 2)"
     ]
   },
   "evidence": {
@@ -1669,7 +1670,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "moghtech/komodo",
+          "ecosystem": "cargo",
+          "package": "encoding",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 1.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
