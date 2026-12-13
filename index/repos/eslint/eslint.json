@@ -26,20 +26,21 @@
     }
   ],
   "scores": {
-    "score": 88,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 75,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 12,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 19,
       "references": 0,
       "intrinsic_total": 12,
-      "total": 12
+      "total": 25
     },
     "reasons": [
       "5/200 recent commits (2.5%) Claude-authored/co-authored",
-      "2/7375 merged PRs (0.0%) cite Claude Code or claude[bot]"
+      "2/7375 merged PRs (0.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo PrismJS/prism (score 24/100 via prismjs, depth 2)"
     ]
   },
   "evidence": {
@@ -692,7 +693,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "PrismJS/prism",
+          "ecosystem": "npm",
+          "package": "prismjs",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 24,
+          "upstream_intrinsic_penalty": 76,
+          "penalty_added": 19.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
