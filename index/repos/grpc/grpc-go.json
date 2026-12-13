@@ -42,21 +42,22 @@
     }
   ],
   "scores": {
-    "score": 88,
+    "score": 87,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 12,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 12,
-      "total": 12
+      "total": 13
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
       "2/5278 merged PRs (0.0%) cite Claude Code or claude[bot]",
-      "Anthropic staff contributor(s) (jeanbza; 0.8% commit share)"
+      "Anthropic staff contributor(s) (jeanbza; 0.8% commit share)",
+      "Depends on lower-scoring indexed repo spf13/afero (score 96/100 via github.com/spf13/afero, depth 2)"
     ]
   },
   "evidence": {
@@ -730,7 +731,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "spf13/afero",
+          "ecosystem": "go",
+          "package": "github.com/spf13/afero",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 1.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

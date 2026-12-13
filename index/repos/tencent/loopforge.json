@@ -1,0 +1,775 @@
+{
+  "repo": "Tencent/LoopForge",
+  "url": "https://github.com/Tencent/LoopForge",
+  "scored_at": "2026-12-13T06:35:34Z",
+  "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+  "primary_language": "Go",
+  "stars": 6665,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "go",
+    "npm",
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "go",
+      "name": "agentflow"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "loopforge-cli"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "devflow-workflow"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@tencent/loopforge-dsh"
+    }
+  ],
+  "scores": {
+    "score": 7,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 77,
+      "direct_deps": 0,
+      "transitive_deps": 61,
+      "references": 45,
+      "intrinsic_total": 87,
+      "total": 93
+    },
+    "reasons": [
+      "63/200 recent commits (31.5%) Claude-authored/co-authored",
+      "74/477 merged PRs (15.5%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo THU-MAIC/OpenMAIC (score 5/100 via pptxgenjs, depth 1)",
+      ".claude/ directory present (50 path(s))",
+      "CLAUDE.md instruction file present (local/CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/platform.yml)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "Tencent",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 63,
+      "recent_claude_commit_ratio": 0.315,
+      "recent_claude_commit_shas": [
+        "d648d89a9722",
+        "bb9003109b50",
+        "abfe1a3661e7",
+        "51b28ca1e681",
+        "a5f00e59f1b9",
+        "af754f467eb9",
+        "afe968c62339",
+        "137696addf66",
+        "e277782a0310",
+        "72239cabf5d8"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 668,
+      "all_time_claude_commits": 295,
+      "total_merged_prs": 477,
+      "merged_claude_prs": 74,
+      "merged_claude_pr_ratio": 0.1551,
+      "top_contributors_total_commits": 470,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "go.mod",
+        "chatbot/package.json",
+        "e2e/package.json",
+        "local/package.json",
+        "local/pyproject.toml",
+        "webtest/package.json",
+        "local/dsh-plugin/package.json",
+        "web/vscode-web/package.json"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "none",
+      "total_dependencies_seen": 96,
+      "direct_dependencies": [
+        {
+          "ecosystem": "go",
+          "name": "github.com/creack/pty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/disintegration/imaging",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gin-gonic/gin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/glebarez/sqlite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-sql-driver/mysql",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/goccy/go-yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gorilla/websocket",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/klauspost/compress",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/larksuite/oapi-sdk-go/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/open-dingtalk/dingtalk-stream-sdk-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/pelletier/go-toml/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/zalando/go-keyring",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/crypto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/image",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/net",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/text",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "gorm.io/driver/mysql",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "gorm.io/gorm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "mvdan.cc/sh/v3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@microsoft/1ds-core-js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@microsoft/1ds-post-js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@playwright/test",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/jest-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@testing-library/user-event",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitejs/plugin-react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitest/coverage-v8",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vscode/iconv-lite-umd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vscode/vscode-languagedetection",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@xterm/addon-clipboard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@xterm/addon-image",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@xterm/addon-search",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@xterm/addon-serialize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@xterm/addon-unicode11",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@xterm/addon-webgl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@xterm/xterm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "c8",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "dompurify",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "istanbul-lib-coverage",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "istanbul-lib-report",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "istanbul-reports",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jschardet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsdom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lowlight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mermaid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "pptxgenjs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "prettier",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-markdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "remark-gfm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tas-client-umd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "v8-to-istanbul",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vscode-oniguruma",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vscode-textmate",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "go",
+          "name": "filippo.io/edwards25519",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/bytedance/gopkg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/bytedance/sonic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/bytedance/sonic/loader",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/cloudwego/base64x",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/danieljoos/wincred",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/dustin/go-humanize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gabriel-vasile/mimetype",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gin-contrib/sse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/glebarez/go-sqlite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-playground/locales",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-playground/universal-translator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/go-playground/validator/v10",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/goccy/go-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/godbus/dbus/v5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/gogo/protobuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/google/uuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/jinzhu/inflection",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/jinzhu/now",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/json-iterator/go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/klauspost/cpuid/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/leodido/go-urn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/mattn/go-isatty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/modern-go/concurrent",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/modern-go/reflect2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/quic-go/qpack",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/quic-go/quic-go",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/remyoudompheng/bigfft",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/twitchyliquid64/golang-asm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/ugorji/go/codec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "go.mongodb.org/mongo-driver/v2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/arch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "google.golang.org/protobuf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "modernc.org/libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "modernc.org/mathutil",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "modernc.org/memory",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "modernc.org/sqlite",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "THU-MAIC/OpenMAIC",
+          "ecosystem": "npm",
+          "package": "pptxgenjs",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 5,
+          "upstream_intrinsic_penalty": 95,
+          "penalty_added": 47.5
+        },
+        {
+          "repo": "react/react",
+          "ecosystem": "npm",
+          "package": "react-dom",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 34,
+          "upstream_intrinsic_penalty": 66,
+          "penalty_added": 33.0
+        },
+        {
+          "repo": "mongodb/mongo-go-driver",
+          "ecosystem": "go",
+          "package": "go.mongodb.org/mongo-driver/v2",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 54,
+          "upstream_intrinsic_penalty": 46,
+          "penalty_added": 11.5
+        },
+        {
+          "repo": "gin-gonic/gin",
+          "ecosystem": "go",
+          "package": "github.com/gin-gonic/gin",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 10.5
+        },
+        {
+          "repo": "mvdan/sh",
+          "ecosystem": "go",
+          "package": "mvdan.cc/sh/v3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 85,
+          "upstream_intrinsic_penalty": 15,
+          "penalty_added": 7.5
+        },
+        {
+          "repo": "go-playground/validator",
+          "ecosystem": "go",
+          "package": "github.com/go-playground/validator/v10",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 72,
+          "upstream_intrinsic_penalty": 28,
+          "penalty_added": 7.0
+        },
+        {
+          "repo": "xtermjs/xterm.js",
+          "ecosystem": "npm",
+          "package": "@xterm/addon-clipboard",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "cure53/DOMPurify",
+          "ecosystem": "npm",
+          "package": "dompurify",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "go-sql-driver/mysql",
+          "ecosystem": "go",
+          "package": "github.com/go-sql-driver/mysql",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "gorilla/websocket",
+          "ecosystem": "go",
+          "package": "github.com/gorilla/websocket",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 1.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        "local/.claude",
+        "local/.claude/.devflow-generated.json",
+        "local/.claude/README.md",
+        "local/.claude/agents",
+        "local/.claude/agents/devflow-architect.md",
+        "local/.claude/agents/devflow-code-reviewer.md",
+        "local/.claude/agents/devflow-developer.md",
+        "local/.claude/agents/devflow-knowledge-engineer.md",
+        "local/.claude/agents/devflow-leader.md",
+        "local/.claude/agents/devflow-solo-developer.md",
+        "local/.claude/agents/devflow-test-engineer.md",
+        "local/.claude/assets",
+        "local/.claude/assets/devflow.defaults.yaml",
+        "local/.claude/assets/sub-developer-prompt.md",
+        "local/.claude/assets/workflow-state-template.json",
+        "local/.claude/checklists",
+        "local/.claude/checklists/gate-code-review.md",
+        "local/.claude/checklists/gate-task-03.md",
+        "local/.claude/commands",
+        "local/.claude/commands/abort-devflow.md",
+        "local/.claude/commands/analyze-requirement.md",
+        "local/.claude/commands/design-solution.md",
+        "local/.claude/commands/develop-code.md",
+        "local/.claude/commands/distill-knowledge.md",
+        "local/.claude/commands/git-commit.md",
+        "local/.claude/commands/git-prepare.md",
+        "local/.claude/commands/resume-devflow.md",
+        "local/.claude/commands/review-code.md",
+        "local/.claude/commands/run-tests.md",
+        "local/.claude/commands/start-devflow.md",
+        "local/.claude/commands/status-devflow.md",
+        "local/.claude/rules",
+        "local/.claude/rules/architect.md",
+        "local/.claude/rules/code-review.md",
+        "local/.claude/rules/developer.md",
+        "local/.claude/rules/global.md",
+        "local/.claude/rules/knowledge-engineer.md",
+        "local/.claude/rules/lang-golang.md",
+        "local/.claude/rules/leader.md",
+        "local/.claude/rules/sql-standard.md",
+        "local/.claude/rules/tester.md",
+        "local/.claude/runtime",
+        "local/.claude/runtime/start-workflow.md",
+        "local/.claude/runtime/workflow-state-spec.md",
+        "local/.claude/skills",
+        "local/.claude/skills/agent-observability",
+        "local/.claude/skills/agent-observability/SKILL.md",
+        "local/.claude/skills/agent-observability/config",
+        "local/.claude/skills/agent-observability/config/pricing.json",
+        "local/.claude/skills/agent-observability/logs"
+      ],
+      "claude_md_paths": [
+        "local/CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/platform.yml",
+          "matches": [
+            "@anthropic-ai/claude-code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        }
+      ],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Claude Code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}

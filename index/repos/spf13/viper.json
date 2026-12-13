@@ -22,19 +22,19 @@
     }
   ],
   "scores": {
-    "score": 92,
+    "score": 89,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 11,
+      "transitive_deps": 15,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 8
+      "total": 11
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 2)"
+      "Depends on lower-scoring indexed repo nats-io/nats.go (score 58/100 via github.com/nats-io/nats.go, depth 2)"
     ]
   },
   "evidence": {
@@ -542,6 +542,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "nats-io/nats.go",
+          "ecosystem": "go",
+          "package": "github.com/nats-io/nats.go",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
+        {
           "repo": "yetone/magpie",
           "ecosystem": "go",
           "package": "gopkg.in/yaml.v3",
@@ -590,6 +600,16 @@
           "upstream_score": 90,
           "upstream_intrinsic_penalty": 10,
           "penalty_added": 2.5
+        },
+        {
+          "repo": "spf13/afero",
+          "ecosystem": "go",
+          "package": "github.com/spf13/afero",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 2.0
         },
         {
           "repo": "etcd-io/etcd",
