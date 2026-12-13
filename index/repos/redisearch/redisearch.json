@@ -23,21 +23,21 @@
     }
   ],
   "scores": {
-    "score": 14,
+    "score": 13,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 69,
       "direct_deps": 0,
-      "transitive_deps": 27,
+      "transitive_deps": 33,
       "references": 45,
       "intrinsic_total": 83,
-      "total": 86
+      "total": 87
     },
     "reasons": [
       "59/200 recent commits (29.5%) Claude-authored/co-authored",
       "615/9256 merged PRs (6.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo pandas-dev/pandas (score 18/100 via pandas, depth 2)",
+      "Depends on lower-scoring indexed repo redis/redis-py (score 55/100 via redis, depth 1)",
       ".claude/ directory present (6 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/event-review-tier.yml, .github/workflows/event-thermos-review.yml)",
@@ -2393,6 +2393,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "redis/redis-py",
+          "ecosystem": "pypi",
+          "package": "redis",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 55,
+          "upstream_intrinsic_penalty": 45,
+          "penalty_added": 22.5
+        },
         {
           "repo": "pandas-dev/pandas",
           "ecosystem": "pypi",
