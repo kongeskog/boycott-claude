@@ -156,7 +156,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [bbfamily/abu](https://github.com/bbfamily/abu) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bbfamily/abu.json) |
 | **100/100** | `A` (Clean) | [be5invis/Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/be5invis/sarasa-gothic.json) |
 
-See all **2508** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **2523** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
