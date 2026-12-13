@@ -91,22 +91,22 @@
     }
   ],
   "scores": {
-    "score": 17,
+    "score": 16,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 56,
       "direct_deps": 0,
-      "transitive_deps": 57,
+      "transitive_deps": 59,
       "references": 34,
       "intrinsic_total": 82,
-      "total": 83
+      "total": 84
     },
     "reasons": [
       "39/200 recent commits (19.5%) Claude-authored/co-authored",
       "41/911 merged PRs (4.5%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@ai-sdk/anthropic, depth 3, runtime): com.github.rivet-dev/agentos -> @browserbasehq/browse-cli -> @browserbasehq/stagehand -> @ai-sdk/anthropic",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
+      "Depends on lower-scoring indexed repo agentclientprotocol/agent-client-protocol (score 75/100 via agent-client-protocol-schema, depth 1)",
       ".claude/ directory present (12 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, archive/browser/crates/native-sidecar-browser/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
@@ -2768,6 +2768,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "agentclientprotocol/agent-client-protocol",
+          "ecosystem": "cargo",
+          "package": "agent-client-protocol-schema",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 75,
+          "upstream_intrinsic_penalty": 25,
+          "penalty_added": 12.5
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",

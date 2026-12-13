@@ -156,7 +156,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/baidu/unlimited-ocr.json) |
 | **100/100** | `A` (Clean) | [basarat/typescript-book](https://github.com/basarat/typescript-book) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/basarat/typescript-book.json) |
 
-See all **2793** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **2808** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
