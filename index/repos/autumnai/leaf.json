@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 100,
-    "grade": "A",
-    "label": "Clean",
+    "score": 99,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 0
+      "total": 1
     },
     "reasons": [
-      "No Claude or Anthropic authorship, dependencies, tooling, or references detected"
+      "Depends on lower-scoring indexed repo Rust-GPU/rust-cuda (score 79/100 via cudnn, depth 2)"
     ]
   },
   "evidence": {
@@ -255,7 +255,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "Rust-GPU/rust-cuda",
+          "ecosystem": "cargo",
+          "package": "cudnn",
+          "depth": 2,
+          "scope": "optional",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 1.31
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
