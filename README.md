@@ -146,6 +146,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [akavel/up](https://github.com/akavel/up) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/akavel/up.json) |
 | **100/100** | `A` (Clean) | [alyssaxuu/flowy](https://github.com/alyssaxuu/flowy) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alyssaxuu/flowy.json) |
 | **100/100** | `A` (Clean) | [amfe/lib-flexible](https://github.com/amfe/lib-flexible) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/amfe/lib-flexible.json) |
+| **100/100** | `A` (Clean) | [andkret/Cookbook](https://github.com/andkret/Cookbook) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andkret/cookbook.json) |
 | **100/100** | `A` (Clean) | [andlabs/ui](https://github.com/andlabs/ui) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andlabs/ui.json) |
 | **100/100** | `A` (Clean) | [answershuto/learnVue](https://github.com/answershuto/learnVue) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/answershuto/learnvue.json) |
 | **100/100** | `A` (Clean) | [aria2/aria2](https://github.com/aria2/aria2) | C++ | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aria2/aria2.json) |
@@ -154,9 +155,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-python.json) |
 | **100/100** | `A` (Clean) | [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/astaxie/build-web-application-with-golang.json) |
 | **100/100** | `A` (Clean) | [auchenberg/volkswagen](https://github.com/auchenberg/volkswagen) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/auchenberg/volkswagen.json) |
-| **100/100** | `A` (Clean) | [auth0/node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/auth0/node-jsonwebtoken.json) |
 
-See all **2898** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **2913** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
