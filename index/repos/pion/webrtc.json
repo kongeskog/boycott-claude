@@ -19,20 +19,21 @@
     }
   ],
   "scores": {
-    "score": 91,
+    "score": 90,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 9,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 9,
-      "total": 9
+      "total": 10
     },
     "reasons": [
       "3/200 recent commits (1.5%) Claude-authored/co-authored",
-      "3/1818 merged PRs (0.2%) cite Claude Code or claude[bot]"
+      "3/1818 merged PRs (0.2%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo uuidjs/uuid (score 97/100 via uuid, depth 2)"
     ]
   },
   "evidence": {
@@ -347,7 +348,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "uuidjs/uuid",
+          "ecosystem": "npm",
+          "package": "uuid",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

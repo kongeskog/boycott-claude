@@ -13,19 +13,19 @@
   "categories": [],
   "published_packages": [],
   "scores": {
-    "score": 100,
-    "grade": "A",
-    "label": "Clean",
+    "score": 99,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 0
+      "total": 1
     },
     "reasons": [
-      "No Claude or Anthropic authorship, dependencies, tooling, or references detected"
+      "Depends on lower-scoring indexed repo uuidjs/uuid (score 97/100 via uuid, depth 2)"
     ]
   },
   "evidence": {
@@ -760,7 +760,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "uuidjs/uuid",
+          "ecosystem": "npm",
+          "package": "uuid",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
