@@ -156,7 +156,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [bradtraversy/vanillawebprojects](https://github.com/bradtraversy/vanillawebprojects) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bradtraversy/vanillawebprojects.json) |
 | **100/100** | `A` (Clean) | [brix/crypto-js](https://github.com/brix/crypto-js) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/brix/crypto-js.json) |
 
-See all **2373** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **2388** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
