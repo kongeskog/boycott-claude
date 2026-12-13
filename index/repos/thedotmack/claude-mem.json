@@ -18,22 +18,22 @@
     }
   ],
   "scores": {
-    "score": 3,
+    "score": 4,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 88,
       "direct_deps": 10,
-      "transitive_deps": 68,
+      "transitive_deps": 50,
       "references": 45,
       "intrinsic_total": 94,
-      "total": 97
+      "total": 96
     },
     "reasons": [
       "105/200 recent commits (52.5%) Claude-authored/co-authored",
       "724/2961 merged PRs (24.4%) cite Claude Code or claude[bot]",
       "Dev/test Anthropic dependency: @anthropic-ai/claude-agent-sdk",
-      "Depends on lower-scoring indexed repo oven-sh/bun (score 5/100 via postgres, depth 1)",
+      "Depends on lower-scoring indexed repo better-auth/better-auth (score 37/100 via @better-auth/api-key, depth 1)",
       ".claude/ directory present (15 path(s))",
       "CLAUDE.md instruction file present (.claude/CLAUDE.md, CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/ci.yml, .github/workflows/claude.yml)",
@@ -2272,16 +2272,6 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
-          "repo": "oven-sh/bun",
-          "ecosystem": "npm",
-          "package": "postgres",
-          "depth": 1,
-          "scope": "runtime",
-          "upstream_score": 5,
-          "upstream_intrinsic_penalty": 95,
-          "penalty_added": 47.5
-        },
-        {
           "repo": "better-auth/better-auth",
           "ecosystem": "npm",
           "package": "@better-auth/api-key",
@@ -2350,6 +2340,16 @@
           "upstream_score": 57,
           "upstream_intrinsic_penalty": 43,
           "penalty_added": 10.75
+        },
+        {
+          "repo": "porsager/postgres",
+          "ecosystem": "npm",
+          "package": "postgres",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 85,
+          "upstream_intrinsic_penalty": 15,
+          "penalty_added": 7.5
         },
         {
           "repo": "kysely-org/kysely",

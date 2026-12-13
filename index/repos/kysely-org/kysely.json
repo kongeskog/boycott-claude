@@ -18,20 +18,20 @@
     }
   ],
   "scores": {
-    "score": 53,
+    "score": 55,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 37,
+      "transitive_deps": 32,
       "references": 25,
       "intrinsic_total": 27,
-      "total": 47
+      "total": 45
     },
     "reasons": [
       "8/869 merged PRs (0.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo oven-sh/bun (score 5/100 via postgres, depth 2)",
+      "Depends on lower-scoring indexed repo meta/docusaurus (score 11/100 via @docusaurus/logger, depth 2)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/pullfrog.yml)"
     ]
@@ -1575,16 +1575,6 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
-          "repo": "oven-sh/bun",
-          "ecosystem": "npm",
-          "package": "postgres",
-          "depth": 2,
-          "scope": "runtime",
-          "upstream_score": 5,
-          "upstream_intrinsic_penalty": 95,
-          "penalty_added": 23.75
-        },
-        {
           "repo": "meta/docusaurus",
           "ecosystem": "npm",
           "package": "@docusaurus/logger",
@@ -1643,6 +1633,16 @@
           "upstream_score": 81,
           "upstream_intrinsic_penalty": 19,
           "penalty_added": 4.75
+        },
+        {
+          "repo": "porsager/postgres",
+          "ecosystem": "npm",
+          "package": "postgres",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 85,
+          "upstream_intrinsic_penalty": 15,
+          "penalty_added": 3.75
         },
         {
           "repo": "honojs/hono",
