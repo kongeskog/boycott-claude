@@ -39,23 +39,23 @@
     }
   ],
   "scores": {
-    "score": 6,
+    "score": 5,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 74,
       "direct_deps": 25,
-      "transitive_deps": 60,
+      "transitive_deps": 70,
       "references": 45,
       "intrinsic_total": 89,
-      "total": 94
+      "total": 95
     },
     "reasons": [
       "55/200 recent commits (27.5%) Claude-authored/co-authored",
       "468/3382 merged PRs (13.8%) cite Claude Code or claude[bot]",
       "Optional/peer Anthropic dependency: @anthropic-ai/sdk, anthropic",
       "Dev/test Anthropic dependency: @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo modelcontextprotocol/python-sdk (score 14/100 via mcp-types, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/typescript-sdk (score 6/100 via @modelcontextprotocol/client, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/marvin-dedupe-issues.yml, .github/workflows/marvin-label-triage.yml)",
@@ -2279,6 +2279,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/typescript-sdk",
+          "ecosystem": "npm",
+          "package": "@modelcontextprotocol/client",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 6,
+          "upstream_intrinsic_penalty": 94,
+          "penalty_added": 47.0
+        },
         {
           "repo": "modelcontextprotocol/python-sdk",
           "ecosystem": "pypi",

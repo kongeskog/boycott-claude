@@ -38,22 +38,22 @@
     }
   ],
   "scores": {
-    "score": 35,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 27,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 16,
       "direct_deps": 0,
-      "transitive_deps": 59,
+      "transitive_deps": 75,
       "references": 26,
       "intrinsic_total": 52,
-      "total": 65
+      "total": 73
     },
     "reasons": [
       "6/200 recent commits (3.0%) Claude-authored/co-authored",
       "19/915 merged PRs (2.1%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 3, runtime): com.github.upstash/context7 -> @earendil-works/pi-coding-agent -> @earendil-works/pi-ai -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo colinhacks/zod (score 46/100 via zod, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/typescript-sdk (score 6/100 via @modelcontextprotocol/server, depth 1)",
       "CLAUDE.md instruction file present (examples/eve-docs-agent/CLAUDE.md)",
       "MCP config references Claude/Anthropic (plugins/claude/context7/.mcp.json)",
       "Claude/Anthropic references in docs/README (README.md)"
@@ -1480,6 +1480,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/typescript-sdk",
+          "ecosystem": "npm",
+          "package": "@modelcontextprotocol/server",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 6,
+          "upstream_intrinsic_penalty": 94,
+          "penalty_added": 47.0
+        },
         {
           "repo": "colinhacks/zod",
           "ecosystem": "npm",

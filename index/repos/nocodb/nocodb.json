@@ -30,22 +30,22 @@
     }
   ],
   "scores": {
-    "score": 16,
+    "score": 14,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 6,
       "direct_deps": 65,
-      "transitive_deps": 68,
+      "transitive_deps": 75,
       "references": 0,
       "intrinsic_total": 67,
-      "total": 84
+      "total": 86
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
       "22/7035 merged PRs (0.3%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic wrapper dependency: @ai-sdk/anthropic",
-      "Depends on lower-scoring indexed repo vercel/ai (score 10/100 via @ai-sdk/amazon-bedrock, depth 1)"
+      "Depends on lower-scoring indexed repo modelcontextprotocol/typescript-sdk (score 6/100 via @modelcontextprotocol/server, depth 1)"
     ]
   },
   "evidence": {
@@ -3362,6 +3362,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/typescript-sdk",
+          "ecosystem": "npm",
+          "package": "@modelcontextprotocol/server",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 6,
+          "upstream_intrinsic_penalty": 94,
+          "penalty_added": 47.0
+        },
         {
           "repo": "vercel/ai",
           "ecosystem": "npm",

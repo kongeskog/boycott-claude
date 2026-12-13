@@ -75,23 +75,23 @@
     }
   ],
   "scores": {
-    "score": 12,
+    "score": 10,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 64,
       "direct_deps": 20,
-      "transitive_deps": 60,
+      "transitive_deps": 72,
       "references": 24,
       "intrinsic_total": 78,
-      "total": 88
+      "total": 90
     },
     "reasons": [
       "38/200 recent commits (19.0%) Claude-authored/co-authored",
       "213/1928 merged PRs (11.1%) cite Claude Code or claude[bot]",
       "Optional/peer Anthropic dependency: @ai-sdk/anthropic",
       "Dev/test Anthropic dependency: @ai-sdk/anthropic",
-      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via napi, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/typescript-sdk (score 6/100 via @modelcontextprotocol/server, depth 1)",
       ".claude/ directory present (13 path(s))",
       "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
     ]
@@ -2612,6 +2612,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "modelcontextprotocol/typescript-sdk",
+          "ecosystem": "npm",
+          "package": "@modelcontextprotocol/server",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 6,
+          "upstream_intrinsic_penalty": 94,
+          "penalty_added": 47.0
+        },
         {
           "repo": "napi-rs/napi-rs",
           "ecosystem": "cargo",
