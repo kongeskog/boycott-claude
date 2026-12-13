@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 85,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 84,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 15,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 2,
       "references": 0,
       "intrinsic_total": 15,
-      "total": 15
+      "total": 16
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
-      "9/312 merged PRs (2.9%) cite Claude Code or claude[bot]"
+      "9/312 merged PRs (2.9%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo serde-rs/json (score 94/100 via serde-json, depth 2)"
     ]
   },
   "evidence": {
@@ -556,7 +557,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "serde-rs/json",
+          "ecosystem": "cargo",
+          "package": "serde-json",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 1.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

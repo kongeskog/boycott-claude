@@ -110,20 +110,21 @@
     }
   ],
   "scores": {
-    "score": 82,
+    "score": 80,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 14,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 2,
       "references": 5,
       "intrinsic_total": 18,
-      "total": 18
+      "total": 20
     },
     "reasons": [
       "6/200 recent commits (3.0%) Claude-authored/co-authored",
       "2/3931 merged PRs (0.1%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo serde-rs/json (score 94/100 via serde-json, depth 2)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
     ]
   },
@@ -785,7 +786,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "serde-rs/json",
+          "ecosystem": "cargo",
+          "package": "serde-json",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 1.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

@@ -116,14 +116,15 @@
     "penalties": {
       "attribution": 84,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 3,
       "references": 0,
       "intrinsic_total": 84,
       "total": 84
     },
     "reasons": [
       "145/200 recent commits (72.5%) Claude-authored/co-authored",
-      "14/403 merged PRs (3.5%) cite Claude Code or claude[bot]"
+      "14/403 merged PRs (3.5%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo serde-rs/json (score 94/100 via serde-json, depth 1)"
     ]
   },
   "evidence": {
@@ -442,7 +443,18 @@
       ],
       "depth2_dependencies": [],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "serde-rs/json",
+          "ecosystem": "cargo",
+          "package": "serde-json",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

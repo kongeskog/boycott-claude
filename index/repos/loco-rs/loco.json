@@ -30,21 +30,21 @@
     }
   ],
   "scores": {
-    "score": 47,
+    "score": 45,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 32,
       "direct_deps": 0,
-      "transitive_deps": 14,
+      "transitive_deps": 20,
       "references": 22,
       "intrinsic_total": 47,
-      "total": 53
+      "total": 55
     },
     "reasons": [
       "19/200 recent commits (9.5%) Claude-authored/co-authored",
       "4/750 merged PRs (0.5%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
+      "Depends on lower-scoring indexed repo rhaiscript/rhai (score 70/100 via rhai, depth 1)",
       ".claude/ directory present (21 path(s))",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
     ]
@@ -2492,6 +2492,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "rhaiscript/rhai",
+          "ecosystem": "cargo",
+          "package": "rhai",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 70,
+          "upstream_intrinsic_penalty": 30,
+          "penalty_added": 15.0
+        },
+        {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
           "package": "js-sys",
@@ -2520,6 +2530,16 @@
           "upstream_score": 80,
           "upstream_intrinsic_penalty": 20,
           "penalty_added": 5.0
+        },
+        {
+          "repo": "serde-rs/json",
+          "ecosystem": "cargo",
+          "package": "serde-json",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
         },
         {
           "repo": "stalwartlabs/stalwart",
