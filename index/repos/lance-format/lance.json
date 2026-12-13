@@ -103,21 +103,21 @@
     }
   ],
   "scores": {
-    "score": 59,
+    "score": 55,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 32,
       "direct_deps": 0,
-      "transitive_deps": 18,
+      "transitive_deps": 26,
       "references": 0,
       "intrinsic_total": 32,
-      "total": 41
+      "total": 45
     },
     "reasons": [
       "10/200 recent commits (5.0%) Claude-authored/co-authored",
       "462/7047 merged PRs (6.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)"
+      "Depends on lower-scoring indexed repo GreptimeTeam/greptimedb (score 64/100 via object-store, depth 1)"
     ]
   },
   "evidence": {
@@ -3244,6 +3244,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "GreptimeTeam/greptimedb",
+          "ecosystem": "cargo",
+          "package": "object-store",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 64,
+          "upstream_intrinsic_penalty": 36,
+          "penalty_added": 18.0
+        },
+        {
           "repo": "foundry-rs/foundry",
           "ecosystem": "cargo",
           "package": "cast",
@@ -3361,6 +3371,16 @@
           "scope": "optional",
           "upstream_score": 94,
           "upstream_intrinsic_penalty": 6,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "tokio-rs/mio",
+          "ecosystem": "cargo",
+          "package": "mio",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
           "penalty_added": 0.75
         }
       ]

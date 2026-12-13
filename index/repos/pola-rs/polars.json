@@ -83,21 +83,21 @@
     }
   ],
   "scores": {
-    "score": 51,
+    "score": 47,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 42,
       "direct_deps": 0,
-      "transitive_deps": 17,
+      "transitive_deps": 25,
       "references": 0,
       "intrinsic_total": 42,
-      "total": 49
+      "total": 53
     },
     "reasons": [
       "28/200 recent commits (14.0%) Claude-authored/co-authored",
       "118/15114 merged PRs (0.8%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
+      "Depends on lower-scoring indexed repo GreptimeTeam/greptimedb (score 64/100 via object-store, depth 1)"
     ]
   },
   "evidence": {
@@ -3209,6 +3209,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "GreptimeTeam/greptimedb",
+          "ecosystem": "cargo",
+          "package": "object-store",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 64,
+          "upstream_intrinsic_penalty": 36,
+          "penalty_added": 18.0
+        },
+        {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
           "package": "js-sys",
@@ -3322,6 +3332,16 @@
           "repo": "rustls/rustls",
           "ecosystem": "cargo",
           "package": "rustls",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "tokio-rs/mio",
+          "ecosystem": "cargo",
+          "package": "mio",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

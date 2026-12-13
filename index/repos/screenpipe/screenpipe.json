@@ -95,22 +95,22 @@
     }
   ],
   "scores": {
-    "score": 20,
+    "score": 19,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 45,
       "direct_deps": 0,
-      "transitive_deps": 61,
+      "transitive_deps": 64,
       "references": 34,
       "intrinsic_total": 77,
-      "total": 80
+      "total": 81
     },
     "reasons": [
       "7/200 recent commits (3.5%) Claude-authored/co-authored",
       "618/3942 merged PRs (15.7%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 2, runtime): com.github.screenpipe/screenpipe -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo meilisearch/meilisearch (score 45/100 via async-openai, depth 2)",
+      "Depends on lower-scoring indexed repo GreptimeTeam/greptimedb (score 64/100 via object-store, depth 1)",
       ".claude/ directory present (18 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
@@ -3459,6 +3459,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "GreptimeTeam/greptimedb",
+          "ecosystem": "cargo",
+          "package": "object-store",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 64,
+          "upstream_intrinsic_penalty": 36,
+          "penalty_added": 18.0
+        },
         {
           "repo": "meilisearch/meilisearch",
           "ecosystem": "cargo",
