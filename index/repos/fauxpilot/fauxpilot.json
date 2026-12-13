@@ -1,0 +1,176 @@
+{
+  "repo": "fauxpilot/fauxpilot",
+  "url": "https://github.com/fauxpilot/fauxpilot",
+  "scored_at": "2026-12-13T04:39:38Z",
+  "description": "FauxPilot - an open-source alternative to GitHub Copilot server",
+  "primary_language": "Python",
+  "stars": 14632,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [],
+  "scores": {
+    "score": 89,
+    "grade": "B",
+    "label": "Minimal",
+    "penalties": {
+      "attribution": 2,
+      "direct_deps": 0,
+      "transitive_deps": 12,
+      "references": 0,
+      "intrinsic_total": 2,
+      "total": 11
+    },
+    "reasons": [
+      "Anthropic staff contributor(s) (arturhoo; 0.7% commit share)",
+      "Depends on lower-scoring indexed repo huggingface/tokenizers (score 78/100 via tokenizers, depth 1)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "fauxpilot",
+      "recent_commits_sampled": 154,
+      "recent_claude_commits": 0,
+      "recent_claude_commit_ratio": 0.0,
+      "recent_claude_commit_shas": [],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 154,
+      "all_time_claude_commits": 0,
+      "total_merged_prs": 54,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 141,
+      "matched_staff_contributors": [
+        {
+          "login": "arturhoo",
+          "commits": 1,
+          "commit_share": 0.0071,
+          "match_reason": "profile_bio_anthropic",
+          "company": "@anthropics"
+        }
+      ],
+      "staff_contributor_share": 0.0071
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "copilot_proxy/requirements.txt"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 9,
+      "direct_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "fastapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "numpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sse-starlette",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tokenizers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tritonclient",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "uvicorn",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "pexpect",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "huggingface/tokenizers",
+          "ecosystem": "pypi",
+          "package": "tokenizers",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 78,
+          "upstream_intrinsic_penalty": 22,
+          "penalty_added": 11.0
+        },
+        {
+          "repo": "numpy/numpy",
+          "ecosystem": "pypi",
+          "package": "numpy",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "fastapi/fastapi",
+          "ecosystem": "pypi",
+          "package": "fastapi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "psf/requests",
+          "ecosystem": "pypi",
+          "package": "requests",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": []
+    }
+  },
+  "schema_version": 1
+}
