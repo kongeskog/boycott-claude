@@ -139,6 +139,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [adobe-webplatform/Snap.svg](https://github.com/adobe-webplatform/Snap.svg) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adobe-webplatform/snap.svg.json) |
 | **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
 | **100/100** | `A` (Clean) | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/airbnb/lottie-web.json) |
+| **100/100** | `A` (Clean) | [ajv-validator/ajv](https://github.com/ajv-validator/ajv) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ajv-validator/ajv.json) |
 | **100/100** | `A` (Clean) | [alyssaxuu/flowy](https://github.com/alyssaxuu/flowy) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alyssaxuu/flowy.json) |
 | **100/100** | `A` (Clean) | [amfe/lib-flexible](https://github.com/amfe/lib-flexible) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/amfe/lib-flexible.json) |
 | **100/100** | `A` (Clean) | [answershuto/learnVue](https://github.com/answershuto/learnVue) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/answershuto/learnvue.json) |
@@ -154,9 +155,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/baidu/unlimited-ocr.json) |
 | **100/100** | `A` (Clean) | [basarat/typescript-book](https://github.com/basarat/typescript-book) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/basarat/typescript-book.json) |
 | **100/100** | `A` (Clean) | [bbfamily/abu](https://github.com/bbfamily/abu) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bbfamily/abu.json) |
-| **100/100** | `A` (Clean) | [be5invis/Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/be5invis/sarasa-gothic.json) |
 
-See all **2553** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **2568** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
