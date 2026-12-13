@@ -156,7 +156,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [auchenberg/volkswagen](https://github.com/auchenberg/volkswagen) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/auchenberg/volkswagen.json) |
 | **100/100** | `A` (Clean) | [auth0/node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/auth0/node-jsonwebtoken.json) |
 
-See all **2883** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **2898** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
