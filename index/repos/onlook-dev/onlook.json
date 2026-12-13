@@ -13,23 +13,23 @@
   "categories": [],
   "published_packages": [],
   "scores": {
-    "score": 7,
+    "score": 5,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 56,
       "direct_deps": 80,
-      "transitive_deps": 8,
+      "transitive_deps": 43,
       "references": 20,
       "intrinsic_total": 93,
-      "total": 93
+      "total": 95
     },
     "reasons": [
       "43/200 recent commits (21.5%) Claude-authored/co-authored",
       "39/1769 merged PRs (2.2%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic SDK dependency: @anthropic-ai/claude-agent-sdk",
       "Dev/test Anthropic dependency: @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo react/react (score 34/100 via react-dom, depth 1)",
+      "Depends on lower-scoring indexed repo electron-userland/electron-builder (score 18/100 via electron-updater, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
     ]
@@ -436,6 +436,16 @@
       "depth2_dependencies": [],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "electron-userland/electron-builder",
+          "ecosystem": "npm",
+          "package": "electron-updater",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 41.0
+        },
         {
           "repo": "react/react",
           "ecosystem": "npm",

@@ -13,20 +13,21 @@
   "categories": [],
   "published_packages": [],
   "scores": {
-    "score": 83,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 57,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 17,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 41,
       "references": 0,
       "intrinsic_total": 17,
-      "total": 17
+      "total": 43
     },
     "reasons": [
       "6/200 recent commits (3.0%) Claude-authored/co-authored",
-      "11/471 merged PRs (2.3%) cite Claude Code or claude[bot]"
+      "11/471 merged PRs (2.3%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo electron-userland/electron-builder (score 18/100 via electron-updater, depth 1)"
     ]
   },
   "evidence": {
@@ -357,7 +358,18 @@
       ],
       "depth2_dependencies": [],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "electron-userland/electron-builder",
+          "ecosystem": "npm",
+          "package": "electron-updater",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 41.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

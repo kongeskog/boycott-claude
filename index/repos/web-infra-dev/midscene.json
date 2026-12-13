@@ -78,21 +78,21 @@
     }
   ],
   "scores": {
-    "score": 46,
+    "score": 40,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 22,
       "direct_deps": 0,
-      "transitive_deps": 50,
+      "transitive_deps": 62,
       "references": 5,
       "intrinsic_total": 26,
-      "total": 54
+      "total": 60
     },
     "reasons": [
       "3/200 recent commits (1.5%) Claude-authored/co-authored",
       "134/2235 merged PRs (6.0%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo react/react (score 34/100 via react-dom, depth 1)",
+      "Depends on lower-scoring indexed repo electron-userland/electron-builder (score 18/100 via electron-updater, depth 1)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
     ]
   },
@@ -2918,6 +2918,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "electron-userland/electron-builder",
+          "ecosystem": "npm",
+          "package": "electron-updater",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 41.0
+        },
+        {
           "repo": "react/react",
           "ecosystem": "npm",
           "package": "react-dom",
@@ -2936,6 +2946,16 @@
           "upstream_score": 46,
           "upstream_intrinsic_penalty": 54,
           "penalty_added": 27.0
+        },
+        {
+          "repo": "jimp-dev/jimp",
+          "ecosystem": "npm",
+          "package": "@jimp/core",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 22.5
         },
         {
           "repo": "swagger-api/swagger-ui",
