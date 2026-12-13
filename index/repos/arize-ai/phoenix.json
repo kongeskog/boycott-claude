@@ -1,0 +1,4080 @@
+{
+  "repo": "Arize-ai/phoenix",
+  "url": "https://github.com/Arize-ai/phoenix",
+  "scored_at": "2026-12-13T06:53:04Z",
+  "description": "AI Observability & Evaluation",
+  "primary_language": "Python",
+  "stars": 12639,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "npm",
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "pypi",
+      "name": "arize-phoenix"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "arize-phoenix-client"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "arize-phoenix-evals"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "arize-phoenix-otel"
+    }
+  ],
+  "scores": {
+    "score": 2,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 60,
+      "direct_deps": 80,
+      "transitive_deps": 75,
+      "references": 45,
+      "intrinsic_total": 97,
+      "total": 98
+    },
+    "reasons": [
+      "44/200 recent commits (22.0%) Claude-authored/co-authored",
+      "441/9346 merged PRs (4.7%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: anthropic",
+      "Optional/peer Anthropic dependency: anthropic",
+      "Dev/test Anthropic dependency: @ai-sdk/anthropic, anthropic",
+      "Transitive Anthropic SDK (langchain-anthropic, depth 2, runtime): com.github.Arize-ai/phoenix -> langchain-anthropic",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-python (score 0/100 via anthropic, depth 1)",
+      ".claude/ directory present (10 path(s))",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/check-dependabot-uv-version.yml, .github/workflows/claude-docs-gap-audit.yml)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "Arize-ai",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 44,
+      "recent_claude_commit_ratio": 0.22,
+      "recent_claude_commit_shas": [
+        "92b15872e2b7",
+        "0b0b1f586dd1",
+        "173df785b38b",
+        "56191967167d",
+        "a1655490c53d",
+        "20e9aecb140b",
+        "28d3d9fdc765",
+        "e64ff2bb372a",
+        "b5b62c0065a4",
+        "b3aa60589bc6"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 11033,
+      "all_time_claude_commits": 563,
+      "total_merged_prs": 9346,
+      "merged_claude_prs": 441,
+      "merged_claude_pr_ratio": 0.0472,
+      "top_contributors_total_commits": 10113,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "pyproject.toml",
+        "api_reference/requirements.txt",
+        "js/package.json",
+        "js/app/package.json",
+        "packages/phoenix-client/pyproject.toml",
+        "packages/phoenix-evals/pyproject.toml",
+        "packages/phoenix-otel/pyproject.toml"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "pyproject.toml",
+          "version": "<2,>=1"
+        }
+      ],
+      "optional_packages": [
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "tier": "core_sdk",
+          "scope": "optional",
+          "manifest_path": "pyproject.toml",
+          "version": "<2,>=1"
+        }
+      ],
+      "dev_packages": [
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "tier": "core_sdk",
+          "scope": "dev",
+          "manifest_path": "pyproject.toml",
+          "version": "<2,>=1"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "tier": "integration_wrapper",
+          "scope": "dev",
+          "manifest_path": "js/app/package.json",
+          "version": "4.0.96"
+        }
+      ],
+      "api_reference_hits": [],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 2065,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/anthropic",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/google",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/mcp",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/openai",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/openai-compatible",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/otel",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@apollo/client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/openinference-semantic-conventions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/phoenix-client",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/phoenix-evals",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@browser-ai/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/cli",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/autocomplete",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/commands",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/lang-javascript",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/lang-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/lang-python",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/language",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/legacy-modes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/lint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/state",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/view",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dnd-kit/abstract",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dnd-kit/helpers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dnd-kit/react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@emotion/react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@eslint/js",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@figma/code-connect",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@hookform/resolvers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@internationalized/date",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@json-render/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@json-render/react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/generator",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/highlight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/lr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/api",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@paper-design/shaders",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@paper-design/shaders-react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@pierre/diffs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@pierre/theme",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@playwright/test",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@react-aria/utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/addon-designs",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/addon-docs",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/addon-vitest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/react-vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@streamdown/code",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tanstack/react-table",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tanstack/react-virtual",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/d3-format",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/d3-scale-chromatic",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/d3-time-format",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/json-schema",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/lodash",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/mustache",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react-dom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/react-relay",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/relay-runtime",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/relay-test-utils",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@uiw/codemirror-themes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@uiw/react-codemirror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitejs/plugin-react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitest/browser-playwright",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitest/coverage-v8",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "babel-plugin-relay",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "clsx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "codemirror-json-schema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "copy-to-clipboard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cpy-cli",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cron-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cronstrue",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "d3-format",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "d3-scale-chromatic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "date-fns",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "graphql",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsdom",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lodash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "motion",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mustache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "normalize.css",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "only-allow",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openapi-fetch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openapi-typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "oxc-transform-react",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "oxfmt",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "oxlint",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "oxlint-tsgolint",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "pkg-pr-new",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "playwright",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "polished",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-aria",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-aria-components",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-devtools-cdt-mcp",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-error-boundary",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-hook-form",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-hotkeys-hook",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-relay",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-resizable",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-resizable-panels",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-router",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-stately",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "recharts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "relay-compiler",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "relay-runtime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "relay-test-utils",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "rimraf",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "rollup-plugin-visualizer",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "shade",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sharp",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "storybook",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "streamdown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tiny-invariant",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ts-plugin-sort-import-suggestions",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tsc-alias",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tsx",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typedoc",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "use-deep-compare-effect",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "use-stick-to-bottom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "use-zustand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite-plugin-react-fallback-throttle",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vite-plugin-relay",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vitest-canvas-mock",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zustand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aioboto3",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiobotocore",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiohttp",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aioitertools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aiosqlite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "alembic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "anthropic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "arize-phoenix-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "arize-phoenix-evals",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "arize-phoenix-otel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "arize-phoenix-sqlean",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "asgi-lifespan",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "asyncpg",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "authlib",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "azure-identity",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "bashkit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "beautifulsoup4",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "boto3",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "cachetools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "certifi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "check-wheel-contents",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "datamodel-code-generator",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "daytona-sdk",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "debugpy",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "deepdiff",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "e2b-code-interpreter",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "email-validator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "faker",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastmcp-slim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "freezegun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "google-genai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "graphql-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "grpc-interceptor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "grpcio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "grpcio-tools",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "harbor",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jinja2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jmespath",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "joserfc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonpath-ng",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonschema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jupyter",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ldap3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "libcst",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "linkify-it-py",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "litellm",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mcp",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "modal",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy-boto3-bedrock-runtime",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy-protobuf",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "myst-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nest-asyncio",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "numpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openinference-instrumentation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openinference-instrumentation-openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openinference-semantic-conventions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-exporter-otlp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-exporter-otlp-proto-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-instrumentation-aiohttp-client",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-proto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "opentelemetry-semantic-conventions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "orjson",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "packages",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pandas",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pandas-stubs",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "prometheus-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "psutil",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "psycopg",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "py-grpc-prometheus",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyarrow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyarrow-stubs",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic-ai-slim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic-monty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydata-sphinx-theme",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyjwt",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pypistats",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyright",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pystache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-asyncio",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-postgresql",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-randomly",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-rerunfailures",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-smtpd",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-timeout",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-xdist",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "python-dateutil",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "python-multipart",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyyaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "requests",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "responses",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "respx",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ruff",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "scikit-learn",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "snowballstemmer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sphinx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sphinx-design",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sqlalchemy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sqlglot",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "starlette",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "strawberry-graphql",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "syrupy",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tenacity",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tiktoken",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tqdm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "twine",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ty",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "types-aiobotocore-bedrock-runtime",
+          "scope": "optional"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@a2a-js/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/gateway",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/provider",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/provider-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@ai-sdk/typesafe-ai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@alcalzone/ansi-tokenize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/openinference-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/openinference-genai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/openinference-instrumentation-langchain",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/openinference-instrumentation-openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/openinference-vercel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/phoenix-config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@arizeai/phoenix-otel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@babel/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@babel/parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@babel/runtime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@babel/types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/apply-release-plan",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/assemble-release-plan",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/changelog-git",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/errors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/get-dependents-graph",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/git",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/pre",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/read",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/should-skip-package",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@changesets/write",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@clack/prompts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/lang-yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/streamparser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@codemirror/theme-one-dark",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dnd-kit/dom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@dnd-kit/state",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@electric-sql/pglite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@emotion/babel-plugin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@emotion/cache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@emotion/serialize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@emotion/use-insertion-effect-with-fallbacks",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@emotion/utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@emotion/weak-memoize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/aix-ppc64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/android-arm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/android-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/android-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/darwin-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/darwin-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/freebsd-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/freebsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-arm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-ia32",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-loong64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-mips64el",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-ppc64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-riscv64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-s390x",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/linux-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/netbsd-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/netbsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/openbsd-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/openbsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/openharmony-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/sunos-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/win32-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/win32-ia32",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@esbuild/win32-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@expo/devcert",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@faker-js/faker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@fastify/cors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@fastify/formbody",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@fastify/static",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@figspec/react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@gerrit0/mini-shiki",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@google/genai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@graphql-typed-document-node/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@hono/node-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/colour",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-darwin-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-darwin-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-freebsd-wasm32",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-darwin-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-darwin-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linux-arm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linux-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linux-ppc64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linux-riscv64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linux-s390x",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linux-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linuxmusl-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-libvips-linuxmusl-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linux-arm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linux-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linux-ppc64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linux-riscv64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linux-s390x",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linux-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linuxmusl-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-linuxmusl-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-webcontainers-wasm32",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-win32-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-win32-ia32",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@img/sharp-win32-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@internationalized/string",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@jest/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@jest/types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@joshwooding/vite-plugin-react-docgen-typescript",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@jsep-plugin/assignment",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@jsep-plugin/regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@langchain/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@langchain/langgraph",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@langchain/langgraph-checkpoint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@langchain/openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/common",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/javascript",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lezer/python",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@libsql/client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@lukeed/uuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@manypkg/get-packages",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/arize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/client-js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/deployer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/evals",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/libsql",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/loggers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/memory",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/observability",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/otel-exporter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mastra/schema-compat",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mediapipe/tasks-text",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mswjs/interceptors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@mswjs/source",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/context-async-hooks",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-trace-otlp-proto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/instrumentation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/otlp-exporter-base",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/otlp-transformer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/resources",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-trace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-trace-base",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-trace-node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/semantic-conventions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-android-arm-eabi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-android-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-darwin-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-darwin-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-freebsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-arm-gnueabihf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-arm-musleabihf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-arm64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-arm64-musl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-ppc64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-riscv64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-riscv64-musl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-s390x-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-x64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-linux-x64-musl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-openharmony-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-win32-arm64-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-win32-ia32-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxfmt/binding-win32-x64-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint-tsgolint/darwin-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint-tsgolint/darwin-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint-tsgolint/linux-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint-tsgolint/linux-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint-tsgolint/win32-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint-tsgolint/win32-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-android-arm-eabi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-android-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-darwin-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-darwin-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-freebsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-arm-gnueabihf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-arm-musleabihf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-arm64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-arm64-musl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-ppc64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-riscv64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-riscv64-musl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-s390x-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-x64-gnu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-linux-x64-musl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-openharmony-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-win32-arm64-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-win32-ia32-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@oxlint/binding-win32-x64-msvc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@pierre/highlights",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@pierre/theming",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@pnpm/deps.graph-sequencer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@react-types/shared",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@redocly/openapi-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@reduxjs/toolkit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@remix-run/route-pattern",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@rolldown/pluginutils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@rollup/pluginutils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@sagold/json-pointer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@shikijs/markdown-it",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@sinclair/typebox",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@standard-schema/spec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@standard-schema/utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@stoplight/json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/builder-vite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/global",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@storybook/icons",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@swc/helpers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tailwindcss/postcss",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tailwindcss/typography",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tailwindcss/vite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tanstack/react-store",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tanstack/table-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@tanstack/virtual-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/async",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/better-sqlite3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/chai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/cross-spawn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/express",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/har-format",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/mailparser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/pg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/smtp-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/ws",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typesafe-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-aix-ppc64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-darwin-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-darwin-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-freebsd-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-freebsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-arm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-loong64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-mips64el",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-ppc64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-riscv64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-s390x",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-linux-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-netbsd-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-netbsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-openbsd-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-openbsd-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-sunos-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-win32-arm64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript-win32-x64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@typescript/typescript6",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@uiw/codemirror-extensions-basic-setup",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitest/mocker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@vitest/ui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@workflow/serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@wry/caches",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@wry/equality",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@wry/trie",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@yellow-ticket/seed-json-schema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ajv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ansi-colors",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ansi-escapes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ansi-regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ansi-styles",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "archiver",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "async",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "async-mutex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "auto-bind",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "autoevals",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "autoprefixer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "best-effort-json-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "better-sqlite3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "boxen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cac",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "canonicalize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chalk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "change-case",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chokidar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cli-boxes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cli-cursor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cli-highlight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cli-table3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cli-truncate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "client-only",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "code-excerpt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "codemirror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "codemirror-json5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "commander",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "compare-versions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "compromise",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "compute-cosine-similarity",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cookie-es",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cross-spawn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cssfontparser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "d3-color",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "d3-interpolate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "d3-scale",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "decimal.js-light",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "dequal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "detect-libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "diff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "dotenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "drizzle-kit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "drizzle-orm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "empathic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "es-module-lexer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "es-toolkit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "esbuild",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "esbuild-wasm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eslint-plugin-react-hooks",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eve",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eventemitter3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "eventsource-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "execa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "expect-type",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "express",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fast-fuzzy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fast-string-width",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fastify",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fbjs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "find-up",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "framer-motion",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fs-extra",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fsevents",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "get-port",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "get-tsconfig",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "glob",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "globals",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "globby",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "graphql-tag",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "hast-util-to-html",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "hast-util-to-jsx-runtime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "hoist-non-react-statics",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "hono",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "html-url-attributes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ignore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "immer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "import-in-the-middle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "import-local",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "import-meta-resolve",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "indent-string",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ink",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ink-testing-library",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "invariant",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "is-in-ci",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jest-cli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jose",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "js-levenshtein",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "js-tiktoken",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "js-yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsep",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json-schema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json-schema-faker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json-schema-library",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json-schema-to-ts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json-stringify-safe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "json5",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsonpath-plus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "keyword-extractor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "langchain",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "langsmith",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "launch-editor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lightningcss",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "linear-sum-assignment",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "local-pkg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "loglevel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lru-cache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lru_map",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lucide-react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lunr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "luxon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "magic-string",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mailparser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "markdown-it",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "marked",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "marked-terminal",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mastra",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "meow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "minimatch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mkdirp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "moo-color",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "msw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "mylas",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "nitro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "nock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "node-emoji",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "normalize-path",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "nullthrows",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "obug",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "open",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openai",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openapi-msw",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openapi-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "optimism",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ora",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "outvariant",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "package-json-from-dist",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "package-manager-detector",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "parse-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "parse5",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [
+        {
+          "ecosystem": "pypi",
+          "package": "langchain-anthropic",
+          "tier": "integration_wrapper",
+          "depth": 2,
+          "scope": "runtime",
+          "chain": [
+            "com.github.Arize-ai/phoenix",
+            "langchain-anthropic"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "tier": "core_sdk",
+          "depth": 2,
+          "scope": "runtime",
+          "chain": [
+            "com.github.Arize-ai/phoenix",
+            "@anthropic-ai/sdk"
+          ]
+        }
+      ],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-python",
+          "ecosystem": "pypi",
+          "package": "anthropic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 50.0
+        },
+        {
+          "repo": "motiondivision/motion",
+          "ecosystem": "npm",
+          "package": "motion",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 7,
+          "upstream_intrinsic_penalty": 93,
+          "penalty_added": 46.5
+        },
+        {
+          "repo": "vercel/ai",
+          "ecosystem": "npm",
+          "package": "ai",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 45.0
+        },
+        {
+          "repo": "PrefectHQ/fastmcp",
+          "ecosystem": "pypi",
+          "package": "fastmcp-slim",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 11,
+          "upstream_intrinsic_penalty": 89,
+          "penalty_added": 44.5
+        },
+        {
+          "repo": "pydantic/monty",
+          "ecosystem": "pypi",
+          "package": "pydantic-monty",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 16,
+          "upstream_intrinsic_penalty": 84,
+          "penalty_added": 42.0
+        },
+        {
+          "repo": "pydantic/pydantic-ai",
+          "ecosystem": "pypi",
+          "package": "pydantic-ai-slim",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 17,
+          "upstream_intrinsic_penalty": 83,
+          "penalty_added": 41.5
+        },
+        {
+          "repo": "pandas-dev/pandas",
+          "ecosystem": "pypi",
+          "package": "pandas",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 41.0
+        },
+        {
+          "repo": "recharts/recharts",
+          "ecosystem": "npm",
+          "package": "recharts",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 28,
+          "upstream_intrinsic_penalty": 72,
+          "penalty_added": 36.0
+        },
+        {
+          "repo": "react/react",
+          "ecosystem": "npm",
+          "package": "react-dom",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 34,
+          "upstream_intrinsic_penalty": 66,
+          "penalty_added": 33.0
+        },
+        {
+          "repo": "clauderic/dnd-kit",
+          "ecosystem": "npm",
+          "package": "@dnd-kit/abstract",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 41,
+          "upstream_intrinsic_penalty": 59,
+          "penalty_added": 29.5
+        },
+        {
+          "repo": "pydantic/pydantic",
+          "ecosystem": "pypi",
+          "package": "pydantic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 41,
+          "upstream_intrinsic_penalty": 59,
+          "penalty_added": 29.5
+        },
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        },
+        {
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 25.0
+        },
+        {
+          "repo": "vercel-labs/json-render",
+          "ecosystem": "npm",
+          "package": "@json-render/core",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 55,
+          "upstream_intrinsic_penalty": 45,
+          "penalty_added": 22.5
+        },
+        {
+          "repo": "voideditor/void",
+          "ecosystem": "npm",
+          "package": "diff",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 20,
+          "upstream_intrinsic_penalty": 80,
+          "penalty_added": 20.0
+        },
+        {
+          "repo": "adobe/react-spectrum",
+          "ecosystem": "npm",
+          "package": "react-aria",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 65,
+          "upstream_intrinsic_penalty": 35,
+          "penalty_added": 17.5
+        },
+        {
+          "repo": "vitest-dev/vitest",
+          "ecosystem": "npm",
+          "package": "@vitest/mocker",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 37,
+          "upstream_intrinsic_penalty": 63,
+          "penalty_added": 15.75
+        },
+        {
+          "repo": "remix-run/react-router",
+          "ecosystem": "npm",
+          "package": "react-router",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 69,
+          "upstream_intrinsic_penalty": 31,
+          "penalty_added": 15.5
+        },
+        {
+          "repo": "TanStack/table",
+          "ecosystem": "npm",
+          "package": "@tanstack/react-table",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 70,
+          "upstream_intrinsic_penalty": 30,
+          "penalty_added": 15.0
+        },
+        {
+          "repo": "langchain-ai/langchainjs",
+          "ecosystem": "npm",
+          "package": "@langchain/core",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 42,
+          "upstream_intrinsic_penalty": 58,
+          "penalty_added": 14.5
+        },
+        {
+          "repo": "lucide-icons/lucide",
+          "ecosystem": "npm",
+          "package": "lucide-react",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 57,
+          "upstream_intrinsic_penalty": 43,
+          "penalty_added": 10.75
+        },
+        {
+          "repo": "meta/relay",
+          "ecosystem": "npm",
+          "package": "react-relay",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 82,
+          "upstream_intrinsic_penalty": 18,
+          "penalty_added": 9.0
+        },
+        {
+          "repo": "react-hook-form/react-hook-form",
+          "ecosystem": "npm",
+          "package": "react-hook-form",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
+          "repo": "pytest-dev/pytest",
+          "ecosystem": "pypi",
+          "package": "pytest",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 33,
+          "upstream_intrinsic_penalty": 67,
+          "penalty_added": 8.38
+        },
+        {
+          "repo": "e2b-dev/E2B",
+          "ecosystem": "pypi",
+          "package": "e2b-code-interpreter",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 37,
+          "upstream_intrinsic_penalty": 63,
+          "penalty_added": 7.88
+        },
+        {
+          "repo": "faker-js/faker",
+          "ecosystem": "npm",
+          "package": "@faker-js/faker",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 72,
+          "upstream_intrinsic_penalty": 28,
+          "penalty_added": 7.0
+        },
+        {
+          "repo": "spencermountain/compromise",
+          "ecosystem": "npm",
+          "package": "compromise",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 74,
+          "upstream_intrinsic_penalty": 26,
+          "penalty_added": 6.5
+        },
+        {
+          "repo": "electric-sql/pglite",
+          "ecosystem": "npm",
+          "package": "@electric-sql/pglite",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 76,
+          "upstream_intrinsic_penalty": 24,
+          "penalty_added": 6.0
+        },
+        {
+          "repo": "markedjs/marked",
+          "ecosystem": "npm",
+          "package": "marked",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 5.25
+        },
+        {
+          "repo": "tailwindlabs/tailwindcss",
+          "ecosystem": "npm",
+          "package": "@tailwindcss/postcss",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 81,
+          "upstream_intrinsic_penalty": 19,
+          "penalty_added": 4.75
+        },
+        {
+          "repo": "tqdm/tqdm",
+          "ecosystem": "pypi",
+          "package": "tqdm",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "aio-libs/aiohttp",
+          "ecosystem": "pypi",
+          "package": "aiohttp",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 68,
+          "upstream_intrinsic_penalty": 32,
+          "penalty_added": 4.0
+        },
+        {
+          "repo": "babel/babel",
+          "ecosystem": "npm",
+          "package": "@babel/core",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 85,
+          "upstream_intrinsic_penalty": 15,
+          "penalty_added": 3.75
+        },
+        {
+          "repo": "eslint/eslint",
+          "ecosystem": "npm",
+          "package": "eslint",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "fastify/fastify",
+          "ecosystem": "npm",
+          "package": "fastify",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "numpy/numpy",
+          "ecosystem": "pypi",
+          "package": "numpy",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "googleapis/python-genai",
+          "ecosystem": "pypi",
+          "package": "google-genai",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 2.5
+        },
+        {
+          "repo": "expressjs/express",
+          "ecosystem": "npm",
+          "package": "express",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
+        },
+        {
+          "repo": "honojs/hono",
+          "ecosystem": "npm",
+          "package": "hono",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
+        },
+        {
+          "repo": "parcel-bundler/lightningcss",
+          "ecosystem": "npm",
+          "package": "lightningcss",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
+        },
+        {
+          "repo": "vadimdemedes/ink",
+          "ecosystem": "npm",
+          "package": "ink",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
+        },
+        {
+          "repo": "jprichardson/node-fs-extra",
+          "ecosystem": "npm",
+          "package": "fs-extra",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 1.75
+        },
+        {
+          "repo": "motdotla/dotenv",
+          "ecosystem": "npm",
+          "package": "dotenv",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 1.75
+        },
+        {
+          "repo": "fastapi/fastapi",
+          "ecosystem": "pypi",
+          "package": "fastapi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "immerjs/immer",
+          "ecosystem": "npm",
+          "package": "immer",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "Kludex/starlette",
+          "ecosystem": "pypi",
+          "package": "starlette",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "sqlalchemy/sqlalchemy",
+          "ecosystem": "pypi",
+          "package": "sqlalchemy",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "changesets/changesets",
+          "ecosystem": "npm",
+          "package": "@changesets/apply-release-plan",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "drizzle-team/drizzle-orm",
+          "ecosystem": "npm",
+          "package": "drizzle-kit",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "nock/nock",
+          "ecosystem": "npm",
+          "package": "nock",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "openai/openai-node",
+          "ecosystem": "npm",
+          "package": "openai",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "shikijs/shiki",
+          "ecosystem": "npm",
+          "package": "@shikijs/markdown-it",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "openai/openai-python",
+          "ecosystem": "pypi",
+          "package": "openai",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.38
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        ".claude",
+        ".claude/settings.json",
+        ".claude/skills",
+        "js/packages/phoenix-cli/.claude",
+        "js/packages/phoenix-cli/.claude/skills",
+        "js/packages/phoenix-cli/.claude/skills/phoenix-cli-development",
+        "js/packages/phoenix-client/.claude",
+        "js/packages/phoenix-client/.claude/skills",
+        "js/packages/phoenix-otel/.claude",
+        "js/packages/phoenix-otel/.claude/skills"
+      ],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/check-dependabot-uv-version.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude-docs-gap-audit.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude-implement-issue.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude-issue-triage.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude-llms-txt.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude-readme-translations.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude-release-notes.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude-skills-audit.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/claude.yml",
+          "matches": [
+            "anthropics/claude-code-action",
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        },
+        {
+          "path": ".github/workflows/cost-sync.yml",
+          "matches": [
+            "anthropics/claude-code-action"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        }
+      ],
+      "sbom_claude_actions": [
+        "anthropics/claude-code-action"
+      ],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code",
+            "anthropic"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
