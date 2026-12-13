@@ -156,7 +156,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [aria2/aria2](https://github.com/aria2/aria2) | C++ | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aria2/aria2.json) |
 | **100/100** | `A` (Clean) | [arkenfox/user.js](https://github.com/arkenfox/user.js) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/arkenfox/user.js.json) |
 
-See all **3238** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **3253** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
