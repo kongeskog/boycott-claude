@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=5">
+  <link rel="stylesheet" href="assets/styles.css?v=6">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -75,13 +75,13 @@
         <div class="proof-strip" aria-label="Live index and public record summary">
           <div class="proof-cell">
             <span class="proof-label">Libraries indexed live</span>
-            <span class="proof-value num" id="kpi-total">61</span>
-            <span class="proof-detail" id="kpi-clean-detail">5 of 61 (8.2%) score a clean 100/100</span>
+            <span class="proof-value num" id="kpi-total">...</span>
+            <span class="proof-detail" id="kpi-clean-detail">Loading live index summary...</span>
           </div>
           <div class="proof-cell">
             <span class="proof-label">Repos with Claude commits</span>
-            <span class="proof-value num" id="kpi-commits-repos">49</span>
-            <span class="proof-detail" id="kpi-commits-detail">9,351 all-time commits and 5,894 merged PRs</span>
+            <span class="proof-value num" id="kpi-commits-repos">...</span>
+            <span class="proof-detail" id="kpi-commits-detail">Loading live commit telemetry...</span>
           </div>
           <div class="proof-cell">
             <span class="proof-label">Public First Action funding</span>
@@ -107,7 +107,7 @@
           </div>
           <div class="section-intro-copy">
             <p class="prose">
-              Every figure below is computed directly from this repository's scored evidence files, updated daily by GitHub Actions. Scores start at 100 and deduct via probabilistic Noisy-OR across four pillars: attribution, direct SDKs, transitive dependencies, and repo tooling or code references.
+              Every figure below is computed directly from this repository's scored evidence files, updated continuously by GitHub Actions. Scores start at 100 and deduct via probabilistic Noisy-OR across four pillars: attribution, direct SDKs, transitive dependencies, and repo tooling or code references.
             </p>
             <p class="caption" style="margin-top: 12px;" id="index-updated-note">Loading latest index timestamp...</p>
           </div>
@@ -118,7 +118,7 @@
           <div class="viz-header">
             <div>
               <h3 class="h-sub">Score distribution by ecosystem</h3>
-              <p class="caption" id="eco-subtitle">61 indexed libraries · mean score 62.2/100 · median 72/100</p>
+              <p class="caption" id="eco-subtitle">Loading live ecosystem distribution...</p>
             </div>
             <div class="tab-bar" role="group" aria-label="Filter distribution by ecosystem" id="eco-tabs" style="margin-bottom: 0;">
               <button class="tab-btn is-active" type="button" data-eco="all" aria-pressed="true">All ecosystems</button>
@@ -163,10 +163,13 @@
               <h3 class="h-sub">Side-by-side category comparisons</h3>
               <p class="caption">Same 0 to 100 independence scale across peer tools in <span class="mono">data/alternatives.json</span></p>
             </div>
-            <a class="btn-pill btn-secondary" href="explorer/">Inspect all 61 libraries</a>
+            <a class="btn-pill btn-secondary" id="inspect-all-btn" href="explorer/">Inspect all libraries</a>
           </div>
 
-          <div class="tab-bar" role="group" aria-label="Select library category" id="category-tabs"></div>
+          <div class="category-controls">
+            <div class="tab-bar" role="group" aria-label="Featured library categories" id="category-tabs"></div>
+            <select class="cat-select" id="category-select" aria-label="Select any curated category"></select>
+          </div>
           <div class="bar-grid" id="category-bars"></div>
           <p class="caption" id="category-caption"></p>
         </div>
@@ -489,6 +492,6 @@ boycott-claude score owner/repo</code></pre>
     </div>
   </footer>
 
-  <script src="assets/app.js?v=4"></script>
+  <script src="assets/app.js?v=5"></script>
 </body>
 </html>

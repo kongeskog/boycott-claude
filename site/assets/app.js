@@ -276,8 +276,12 @@
     const elComRepos = document.getElementById("kpi-commits-repos");
     const elComDetail = document.getElementById("kpi-commits-detail");
     const elUpdated = document.getElementById("index-updated-note");
+    const elInspectAll = document.getElementById("inspect-all-btn");
 
     if (elTotal) elTotal.textContent = formatInt(total);
+    if (elInspectAll && total > 0) {
+      elInspectAll.textContent = `Inspect all ${formatInt(total)} libraries`;
+    }
     if (elClean) {
       const pct = total ? ((sig.clean_100 / total) * 100).toFixed(1) : "0.0";
       elClean.textContent = `${formatInt(sig.clean_100)} of ${formatInt(total)} (${pct}%) score a clean 100/100`;
@@ -384,7 +388,7 @@
           return `
             <div class="bar-label">${escapeHtml(r.label)}</div>
             <div class="bar-track"><div class="bar-fill ${r.tone}" data-width="${pct}%"></div></div>
-            <div class="bar-value num">${r.count}/${total}</div>
+            <div class="bar-value num">${formatInt(r.count)}/${formatInt(total)}</div>
           `;
         })
         .join("");
@@ -418,15 +422,54 @@
       });
     }
 
-    // Category comparisons switcher
+    // Category comparisons switcher (top featured tabs + full dropdown for all curated categories)
     const catTabs = document.getElementById("category-tabs");
+    const catSelect = document.getElementById("category-select");
     const catBars = document.getElementById("category-bars");
     const catCaption = document.getElementById("category-caption");
     const comparisons = data.category_comparisons || [];
 
+    const FEATURED_KEYS = [
+      "coding-agent",
+      "ui-framework-js",
+      "fullstack-framework-js",
+      "css-framework-js",
+      "data-validation-python",
+      "vector-db",
+      "code-editor",
+      "web-framework-python",
+    ];
+    const byKey = new Map(comparisons.map((c) => [c.key, c]));
+    const featured = FEATURED_KEYS.map((k) => byKey.get(k)).filter(Boolean);
+    if (featured.length < 8) {
+      const seen = new Set(featured.map((c) => c.key));
+      [...comparisons]
+        .sort((a, b) => b.spread - a.spread || b.items.length - a.items.length)
+        .forEach((c) => {
+          if (featured.length < 8 && !seen.has(c.key)) {
+            featured.push(c);
+            seen.add(c.key);
+          }
+        });
+    }
+
+    function syncActiveCategoryUI(activeKey) {
+      if (catTabs) {
+        catTabs.querySelectorAll(".tab-btn").forEach((b) => {
+          const isMatch = b.getAttribute("data-cat") === activeKey;
+          b.classList.toggle("is-active", isMatch);
+          b.setAttribute("aria-pressed", isMatch ? "true" : "false");
+        });
+      }
+      if (catSelect) {
+        catSelect.value = activeKey;
+      }
+    }
+
     function renderCategory(key) {
-      const cat = comparisons.find((c) => c.key === key) || comparisons[0];
+      const cat = byKey.get(key) || featured[0] || comparisons[0];
       if (!cat || !catBars) return;
+      syncActiveCategoryUI(cat.key);
 
       catBars.innerHTML = cat.items
         .map((item) => {
@@ -450,30 +493,38 @@
       if (catCaption && cat.items.length >= 2) {
         const best = cat.items[0];
         const worst = cat.items[cat.items.length - 1];
-        catCaption.textContent = `${cat.label}: ${cat.spread}-point independence spread between ${best.repo} (${best.score}/100) and ${worst.repo} (${worst.score}/100). Click any repository to inspect its full evidence record.`;
+        catCaption.textContent = `${cat.label}: ${cat.spread}-point independence spread between ${best.repo} (${best.score}/100) and ${worst.repo} (${worst.score}/100). Showing 1 of ${formatInt(comparisons.length)} curated categories. Click any repository to inspect its full evidence record.`;
       }
     }
 
-    if (catTabs && comparisons.length > 0) {
-      catTabs.innerHTML = comparisons
-        .map(
-          (c, i) =>
-            `<button class="tab-btn ${i === 0 ? "is-active" : ""}" type="button" data-cat="${escapeHtml(c.key)}" aria-pressed="${i === 0 ? "true" : "false"}">${escapeHtml(c.label)}</button>`
-        )
-        .join("");
+    if (comparisons.length > 0) {
+      if (catTabs) {
+        catTabs.innerHTML = featured
+          .map(
+            (c, i) =>
+              `<button class="tab-btn ${i === 0 ? "is-active" : ""}" type="button" data-cat="${escapeHtml(c.key)}" aria-pressed="${i === 0 ? "true" : "false"}">${escapeHtml(c.label)}</button>`
+          )
+          .join("");
 
-      catTabs.querySelectorAll(".tab-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          catTabs.querySelectorAll(".tab-btn").forEach((b) => {
-            b.classList.remove("is-active");
-            b.setAttribute("aria-pressed", "false");
+        catTabs.querySelectorAll(".tab-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            renderCategory(btn.getAttribute("data-cat"));
           });
-          btn.classList.add("is-active");
-          btn.setAttribute("aria-pressed", "true");
-          renderCategory(btn.getAttribute("data-cat"));
         });
-      });
-      renderCategory(comparisons[0].key);
+      }
+      if (catSelect) {
+        const sortedCats = [...comparisons].sort((a, b) => a.label.localeCompare(b.label));
+        catSelect.innerHTML = sortedCats
+          .map(
+            (c) =>
+              `<option value="${escapeHtml(c.key)}">${escapeHtml(c.label)} (${c.items.length})</option>`
+          )
+          .join("");
+        catSelect.addEventListener("change", () => {
+          renderCategory(catSelect.value);
+        });
+      }
+      renderCategory((featured[0] || comparisons[0]).key);
     }
   }
 
