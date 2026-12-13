@@ -107,5 +107,11 @@ def test_build_site_payload_computes_live_summary_and_alternatives(tmp_path: Pat
     assert (out_dir / "data" / "repos" / "anthropics" / "cc.json").exists()
     assert (out_dir / "skill" / "SKILL.md").exists()
     assert (out_dir / "skill" / "references" / "scoring-rubric.md").exists()
+    assert (out_dir / "badges" / "no-claude.svg").exists()
+    assert (out_dir / "badges" / "open-weights-endorsed.svg").exists()
+    assert (out_dir / "badges" / "clean" / "agent.svg").exists()
+    assert (out_dir / "badges" / "clean" / "agent.json").exists()
+    assert "certified 100/100" in (out_dir / "badges" / "clean" / "agent.svg").read_text(encoding="utf-8")
+    assert "0/100" in (out_dir / "badges" / "anthropics" / "cc.svg").read_text(encoding="utf-8")
     written = json.loads(out_json.read_text(encoding="utf-8"))
     assert written["summary"]["total_libraries"] == 2

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=6">
+  <link rel="stylesheet" href="assets/styles.css?v=7">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,6 +28,7 @@
         <a href="#reasoning">Why it matters</a>
         <a href="#lobbying">Lobbying and Congress</a>
         <a href="#install">Install skill</a>
+        <a href="#badges">Badges</a>
         <a href="explorer/">Search index</a>
       </nav>
 
@@ -389,7 +390,98 @@ boycott-claude score owner/repo</code></pre>
       </div>
     </section>
 
-    <!-- Section 5: Primary Sources Ledger -->
+    <!-- Section 5: GitHub README Badges -->
+    <section class="page-section" id="badges">
+      <div class="container">
+        <div class="section-intro">
+          <div class="section-intro-head">
+            <p class="section-label">GitHub README badges</p>
+            <h2 class="h-section">Show your project is Claude-free and open-weights endorsed.</h2>
+          </div>
+          <div class="section-intro-copy">
+            <p class="prose">
+              Every indexed repository gets a self-updating SVG badge and Shields.io JSON endpoint hosted directly on GitHub Pages. Clean <span class="mono">100/100</span> projects unlock the verified <strong>No Claude Certified</strong> badge; any maintainer can also add an <strong>Open Weights Endorsed</strong> or <strong>Built Without Claude</strong> pledge badge right away.
+            </p>
+          </div>
+        </div>
+
+        <!-- Live per-repository verified badge lookup -->
+        <div class="badge-card" style="margin-bottom: 24px;">
+          <div class="viz-header">
+            <div>
+              <h3 class="h-sub">Verified repository score badge (auto-updates)</h3>
+              <p class="caption">Enter any indexed GitHub <span class="mono">owner/repo</span> to preview its live badge and copy README Markdown.</p>
+            </div>
+            <div class="tab-bar" role="group" aria-label="Badge snippet format" id="badge-format-tabs" style="margin-bottom: 0;">
+              <button class="tab-btn is-active" type="button" data-fmt="svg" aria-pressed="true">Direct SVG</button>
+              <button class="tab-btn" type="button" data-fmt="shields" aria-pressed="false">Shields.io endpoint</button>
+            </div>
+          </div>
+
+          <div class="badge-input-row">
+            <input class="badge-input" id="badge-repo-input" type="text" list="badge-repo-list" value="BurntSushi/ripgrep" placeholder="owner/repo (e.g. BurntSushi/ripgrep)" aria-label="GitHub repository slug">
+            <datalist id="badge-repo-list"></datalist>
+            <a class="btn-pill btn-secondary" id="badge-repo-inspect" href="explorer/?q=BurntSushi%2Fripgrep">Inspect evidence</a>
+          </div>
+
+          <div class="badge-preview-box">
+            <img id="badge-live-img" src="badges/burntsushi/ripgrep.svg" alt="No Claude Certified 100/100 badge preview" height="20">
+            <span class="caption" id="badge-live-status">Verified 100/100 (Grade A). Unlocks the No Claude Certified badge.</span>
+          </div>
+
+          <div class="install-bar">
+            <code id="badge-live-code">[![No Claude Certified](https://kongeskog.github.io/boycott-claude/badges/burntsushi/ripgrep.svg)](https://kongeskog.github.io/boycott-claude/explorer/?q=BurntSushi/ripgrep)</code>
+            <button class="copy-btn" id="badge-live-copy" type="button" aria-label="Copy repository badge Markdown" title="Copy" data-copy="[![No Claude Certified](https://kongeskog.github.io/boycott-claude/badges/burntsushi/ripgrep.svg)](https://kongeskog.github.io/boycott-claude/explorer/?q=BurntSushi/ripgrep)"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Static opt-in pledge badges -->
+        <div class="badge-grid-2">
+          <div class="badge-card">
+            <div class="viz-header">
+              <div>
+                <h3 class="h-minor">Open Weights Endorsed</h3>
+                <p class="caption">Signal support for open-weight models and open AI research.</p>
+              </div>
+              <div class="tab-bar" role="group" aria-label="Open Weights badge style" data-pledge-tabs="ow" style="margin-bottom: 0;">
+                <button class="tab-btn is-active" type="button" data-file="open-weights-endorsed.svg" data-alt="Open Weights Endorsed" aria-pressed="true">Standard</button>
+                <button class="tab-btn" type="button" data-file="open-weights-endorsed-lg.svg" data-alt="Open Weights Endorsed" aria-pressed="false">Large</button>
+              </div>
+            </div>
+            <div class="badge-preview-box">
+              <img id="pledge-img-ow" src="badges/open-weights-endorsed.svg" alt="Open Weights Endorsed badge">
+            </div>
+            <div class="install-bar">
+              <code id="pledge-code-ow">[![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/)</code>
+              <button class="copy-btn" id="pledge-copy-ow" type="button" aria-label="Copy Open Weights Endorsed badge Markdown" title="Copy" data-copy="[![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/)"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
+            </div>
+          </div>
+
+          <div class="badge-card">
+            <div class="viz-header">
+              <div>
+                <h3 class="h-minor">Built Without Claude</h3>
+                <p class="caption">Use on any project README, even before your repo is indexed.</p>
+              </div>
+              <div class="tab-bar" role="group" aria-label="No Claude badge style" data-pledge-tabs="nc" style="margin-bottom: 0;">
+                <button class="tab-btn is-active" type="button" data-file="no-claude.svg" data-alt="Built Without Claude" aria-pressed="true">Standard</button>
+                <button class="tab-btn" type="button" data-file="no-claude-lg.svg" data-alt="Built Without Claude" aria-pressed="false">Large</button>
+                <button class="tab-btn" type="button" data-file="no-claude-mono.svg" data-alt="No Claude 0% Anthropic" aria-pressed="false">Mono</button>
+              </div>
+            </div>
+            <div class="badge-preview-box">
+              <img id="pledge-img-nc" src="badges/no-claude.svg" alt="Built Without Claude badge">
+            </div>
+            <div class="install-bar">
+              <code id="pledge-code-nc">[![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)</code>
+              <button class="copy-btn" id="pledge-copy-nc" type="button" aria-label="Copy Built Without Claude badge Markdown" title="Copy" data-copy="[![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Primary Sources Ledger -->
     <section class="page-section" id="sources">
       <div class="container">
         <div class="section-intro" style="margin-bottom: 32px;">
@@ -481,6 +573,7 @@ boycott-claude score owner/repo</code></pre>
       </span>
       <div class="footer-links">
         <a href="explorer/">Search index</a>
+        <a href="#badges">Badges</a>
         <a href="llms.txt">llms.txt</a>
         <a href="install.sh">install.sh</a>
         <a href="https://github.com/kongeskog/boycott-claude/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute ↗</a>
@@ -492,6 +585,6 @@ boycott-claude score owner/repo</code></pre>
     </div>
   </footer>
 
-  <script src="assets/app.js?v=5"></script>
+  <script src="assets/app.js?v=6"></script>
 </body>
 </html>

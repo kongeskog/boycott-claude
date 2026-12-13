@@ -1141,6 +1141,71 @@ table.data-table tbody tr.is-selected {
   outline: none;
 }
 
+/* GitHub README badge showcase & generator */
+.badge-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.badge-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-surface);
+  background: var(--bg);
+}
+
+.badge-preview-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--bg-subtle);
+  min-height: 68px;
+}
+
+.badge-preview-box img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.badge-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.badge-input {
+  flex: 1 1 240px;
+  height: 36px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.badge-input:focus {
+  border-color: var(--fg);
+  outline: none;
+}
+
+@media (max-width: 860px) {
+  .badge-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
 .explorer-status {
   display: flex;
   flex-wrap: wrap;

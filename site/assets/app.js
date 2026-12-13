@@ -526,12 +526,145 @@
       }
       renderCategory((featured[0] || comparisons[0]).key);
     }
+
+    initBadgePicker(data);
+  }
+
+  /* 5. Interactive GitHub README Badge Generator */
+  let badgePickerInitialized = false;
+  let badgeLibsBySlug = new Map();
+  let badgeUpdateFn = null;
+
+  function initBadgePicker(data) {
+    const SITE_ORIGIN = "https://kongeskog.github.io/boycott-claude";
+    const libs = (data && data.libraries) || [];
+    if (libs.length > 0) {
+      badgeLibsBySlug = new Map(libs.map((l) => [l.repo.toLowerCase(), l]));
+      const datalist = document.getElementById("badge-repo-list");
+      if (datalist) {
+        const featured = libs
+          .slice()
+          .sort((a, b) => (b.score === 100 ? 1 : 0) - (a.score === 100 ? 1 : 0) || b.stars - a.stars)
+          .slice(0, 120);
+        datalist.innerHTML = featured.map((l) => `<option value="${escapeHtml(l.repo)}"></option>`).join("");
+      }
+    }
+
+    if (badgePickerInitialized) {
+      if (badgeUpdateFn) badgeUpdateFn();
+      return;
+    }
+    badgePickerInitialized = true;
+
+    // Pledge badge style switchers (Standard / Large / Mono)
+    document.querySelectorAll("[data-pledge-tabs]").forEach((bar) => {
+      const key = bar.getAttribute("data-pledge-tabs");
+      const img = document.getElementById(`pledge-img-${key}`);
+      const code = document.getElementById(`pledge-code-${key}`);
+      const copyBtn = document.getElementById(`pledge-copy-${key}`);
+      bar.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          bar.querySelectorAll(".tab-btn").forEach((b) => {
+            b.classList.remove("is-active");
+            b.setAttribute("aria-pressed", "false");
+          });
+          btn.classList.add("is-active");
+          btn.setAttribute("aria-pressed", "true");
+          const file = btn.getAttribute("data-file");
+          const alt = btn.getAttribute("data-alt") || "boycott-claude";
+          const md = `[![${alt}](${SITE_ORIGIN}/badges/${file})](${SITE_ORIGIN}/)`;
+          if (img) img.src = `badges/${file}`;
+          if (code) code.textContent = md;
+          if (copyBtn) copyBtn.setAttribute("data-copy", md);
+        });
+      });
+    });
+
+    // Per-repo verified badge picker
+    const input = document.getElementById("badge-repo-input");
+    const liveImg = document.getElementById("badge-live-img");
+    const liveStatus = document.getElementById("badge-live-status");
+    const liveCode = document.getElementById("badge-live-code");
+    const liveCopy = document.getElementById("badge-live-copy");
+    const inspectLink = document.getElementById("badge-repo-inspect");
+    const fmtTabs = document.getElementById("badge-format-tabs");
+    if (!input || !liveImg || !liveCode) return;
+
+    let badgeFmt = "svg";
+    function updateLiveBadge() {
+      const raw = (input.value || "").trim().replace(/^https?:\/\/github\.com\//i, "").replace(/\/+$/, "");
+      const match = badgeLibsBySlug.get(raw.toLowerCase());
+      if (!match) {
+        if (badgeLibsBySlug.size === 0) return;
+        liveImg.src = "badges/no-claude.svg";
+        liveImg.alt = "Built Without Claude badge";
+        const fallbackMd = `[![Built Without Claude](${SITE_ORIGIN}/badges/no-claude.svg)](${SITE_ORIGIN}/)`;
+        liveCode.textContent = fallbackMd;
+        if (liveCopy) liveCopy.setAttribute("data-copy", fallbackMd);
+        if (liveStatus) {
+          liveStatus.textContent = raw
+            ? `"${raw}" is not indexed yet. Use a pledge badge below or add it via data/watchlist.json to get a verified score badge.`
+            : "Enter an indexed GitHub owner/repo to preview its verified badge.";
+        }
+        if (inspectLink) inspectLink.href = raw ? `explorer/?q=${encodeURIComponent(raw)}` : "explorer/";
+        return;
+      }
+
+      const [owner, repoName] = match.repo.split("/");
+      const slugLower = `${owner.toLowerCase()}/${repoName.toLowerCase()}`;
+      const localSvg = `badges/${slugLower}.svg`;
+      const svgUrl = `${SITE_ORIGIN}/badges/${slugLower}.svg`;
+      const jsonUrl = `${SITE_ORIGIN}/badges/${slugLower}.json`;
+      const targetUrl = `${SITE_ORIGIN}/explorer/?q=${encodeURIComponent(match.repo)}`;
+      const altText = match.score >= 100 ? "No Claude Certified" : `Claude Independence ${match.score}/100`;
+      const imgUrl =
+        badgeFmt === "shields"
+          ? `https://img.shields.io/endpoint?url=${encodeURIComponent(jsonUrl)}`
+          : svgUrl;
+      const md = `[![${altText}](${imgUrl})](${targetUrl})`;
+
+      liveImg.src = localSvg;
+      liveImg.alt = altText;
+      liveCode.textContent = md;
+      if (liveCopy) liveCopy.setAttribute("data-copy", md);
+      if (inspectLink) inspectLink.href = `explorer/?q=${encodeURIComponent(match.repo)}`;
+      if (liveStatus) {
+        if (match.score >= 100) {
+          liveStatus.textContent = `${match.repo}: Verified 100/100 (Grade A). Unlocks the No Claude Certified badge.`;
+        } else if (match.score >= 85) {
+          liveStatus.textContent = `${match.repo}: ${match.score}/100 (Grade ${match.grade}). Clean up remaining findings to unlock No Claude Certified 100/100.`;
+        } else {
+          liveStatus.textContent = `${match.repo}: ${match.score}/100 (Grade ${match.grade} - ${match.label}). Auto-updating score badge.`;
+        }
+      }
+    }
+
+    if (fmtTabs) {
+      fmtTabs.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          fmtTabs.querySelectorAll(".tab-btn").forEach((b) => {
+            b.classList.remove("is-active");
+            b.setAttribute("aria-pressed", "false");
+          });
+          btn.classList.add("is-active");
+          btn.setAttribute("aria-pressed", "true");
+          badgeFmt = btn.getAttribute("data-fmt") || "svg";
+          updateLiveBadge();
+        });
+      });
+    }
+
+    input.addEventListener("input", updateLiveBadge);
+    input.addEventListener("change", updateLiveBadge);
+    badgeUpdateFn = updateLiveBadge;
+    updateLiveBadge();
   }
 
   async function boot() {
     initCopyButtons();
     initSeatMatrix();
     initLobbyChart();
+    initBadgePicker(null);
 
     try {
       const resp = await fetch("data/index-data.json", { cache: "no-cache" });

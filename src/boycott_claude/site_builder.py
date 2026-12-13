@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from boycott_claude.auditor import find_alternatives, load_alternatives_catalog
+from boycott_claude.badges import export_badges
 from boycott_claude.config import CRAWL_STATE_FILE, DATA_DIR_NAME
 from boycott_claude.index_store import load_all_reports
 
@@ -37,7 +38,11 @@ def _load_crawl_state_summary(index_root: Path) -> dict[str, Any] | None:
     }
 
 
-def build_site_payload(index_root: Path) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
+def build_site_payload(
+    index_root: Path,
+    *,
+    reports: list[Any] | None = None,
+) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
     """
     Compile scalable JSON payloads for GitHub Pages from `index/` and `data/`.
 
@@ -45,7 +50,7 @@ def build_site_payload(index_root: Path) -> tuple[dict[str, Any], dict[str, dict
       - `master_payload` stays compact for instant client-side search & pagination even at 10,000+ repos.
       - `per_repo_details_by_relpath` holds detailed drawer evidence lazily fetched on row click.
     """
-    reports = load_all_reports(index_root)
+    reports = load_all_reports(index_root) if reports is None else reports
     reports_by_slug = {r.repo.lower(): r for r in reports}
     alternatives_catalog = load_alternatives_catalog(index_root)
 
@@ -430,7 +435,8 @@ def export_site_data(index_root: Path, output_dir: Path | None = None) -> Path:
 
     data_dir = target_dir / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
-    master, details = build_site_payload(index_root)
+    reports = load_all_reports(index_root)
+    master, details = build_site_payload(index_root, reports=reports)
 
     out_file = data_dir / "index-data.json"
     out_file.write_text(json.dumps(master, separators=(",", ":")), encoding="utf-8")
@@ -442,6 +448,12 @@ def export_site_data(index_root: Path, output_dir: Path | None = None) -> Path:
         dest = data_dir / rel_path
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(json.dumps(detail, separators=(",", ":")), encoding="utf-8")
+
+    # Export live SVG + Shields.io JSON badges for every indexed repo plus opt-in pledge badges
+    badges_dest = target_dir / "badges"
+    if badges_dest.exists():
+        shutil.rmtree(badges_dest)
+    export_badges(reports, badges_dest)
 
     # Export canonical universal skill files alongside the static site so install.sh and llms.txt
     # can install the skill directly without cloning the repository or installing Python.

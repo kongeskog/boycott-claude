@@ -301,6 +301,33 @@
           .join("")}</div>`
       : `<p class="caption">No curated alternatives yet. Contribute a verified replacement via <a href="https://github.com/kongeskog/boycott-claude/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md ↗</a> and <a href="https://github.com/kongeskog/boycott-claude/blob/main/data/alternatives.json" target="_blank" rel="noopener noreferrer">data/alternatives.json ↗</a>.</p>`;
 
+    const SITE_ORIGIN = "https://kongeskog.github.io/boycott-claude";
+    const [badgeOwner, badgeRepo] = lib.repo.split("/");
+    const badgeSlugLower = `${badgeOwner.toLowerCase()}/${badgeRepo.toLowerCase()}`;
+    const badgeLocalSvg = `../badges/${badgeSlugLower}.svg`;
+    const badgeSvgUrl = `${SITE_ORIGIN}/badges/${badgeSlugLower}.svg`;
+    const badgeJsonUrl = `${SITE_ORIGIN}/badges/${badgeSlugLower}.json`;
+    const badgeTargetUrl = `${SITE_ORIGIN}/explorer/?q=${encodeURIComponent(lib.repo)}`;
+    const badgeAlt = lib.score >= 100 ? "No Claude Certified" : `Claude Independence ${lib.score}/100`;
+    const badgeMd = `[![${badgeAlt}](${badgeSvgUrl})](${badgeTargetUrl})`;
+    const shieldsMd = `[![${badgeAlt}](https://img.shields.io/endpoint?url=${encodeURIComponent(badgeJsonUrl)})](${badgeTargetUrl})`;
+    const badgeNote =
+      lib.score >= 100
+        ? "Verified 100/100 Claude-Free. Add this No Claude Certified badge to your GitHub README."
+        : lib.score >= 85
+          ? `Score ${lib.score}/100 (Grade B). Add your live score badge, or clean up the findings below to unlock No Claude Certified 100/100.`
+          : `Auto-updating independence score badge for ${lib.repo}.`;
+
+    const ICON_COPY =
+      '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
+      '<rect x="5" y="5" width="9" height="9" rx="1" stroke="currentColor" stroke-width="1.4"/>' +
+      '<path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2" stroke="currentColor" stroke-width="1.4"/>' +
+      "</svg>";
+    const ICON_CHECK =
+      '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">' +
+      '<path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/>' +
+      "</svg>";
+
     body.innerHTML = `
       <div class="drawer-section" style="padding-top: 0;">
         <p class="prose">${escapeHtml(lib.description || "No repository description provided.")}</p>
@@ -308,6 +335,19 @@
           <a class="btn-pill btn-primary" href="${escapeHtml(lib.url)}" target="_blank" rel="noopener noreferrer">Open on GitHub ↗</a>
           <a class="btn-pill btn-secondary" href="${escapeHtml(lib.report_github_url)}" target="_blank" rel="noopener noreferrer">Raw evidence JSON ↗</a>
         </div>
+      </div>
+
+      <div class="drawer-section">
+        <h3 class="h-minor">GitHub README badge</h3>
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+          <img src="${escapeHtml(badgeLocalSvg)}" alt="${escapeHtml(badgeAlt)}" height="20">
+          <span class="caption">${escapeHtml(badgeNote)}</span>
+        </div>
+        <div class="install-bar">
+          <code>${escapeHtml(badgeMd)}</code>
+          <button class="copy-btn drawer-copy" type="button" aria-label="Copy README badge Markdown" title="Copy" data-copy="${escapeHtml(badgeMd)}">${ICON_COPY}</button>
+        </div>
+        <p class="caption">Prefer custom Shields.io styles (<span class="mono">for-the-badge</span>, <span class="mono">flat-square</span>)? <button type="button" class="tab-btn drawer-copy" style="height:24px;padding:0 8px;font-size:12px;margin-left:4px;" data-copy="${escapeHtml(shieldsMd)}" data-text-btn="1">Copy Shields.io Markdown</button></p>
       </div>
 
       <div class="drawer-section">
@@ -378,6 +418,34 @@
 
     body.querySelectorAll(".alt-jump").forEach((btn) => {
       btn.addEventListener("click", () => openDrawer(btn.getAttribute("data-repo")));
+    });
+    body.querySelectorAll(".drawer-copy").forEach((btn) => {
+      let timer = null;
+      btn.addEventListener("click", async () => {
+        const text = btn.getAttribute("data-copy") || "";
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (_) {
+          return;
+        }
+        if (timer) clearTimeout(timer);
+        if (btn.getAttribute("data-text-btn")) {
+          const orig = btn.textContent;
+          btn.textContent = "Copied";
+          timer = setTimeout(() => {
+            btn.textContent = orig;
+          }, 1400);
+        } else {
+          btn.innerHTML = ICON_CHECK;
+          btn.classList.add("is-copied");
+          btn.title = "Copied";
+          timer = setTimeout(() => {
+            btn.innerHTML = ICON_COPY;
+            btn.classList.remove("is-copied");
+            btn.title = "Copy";
+          }, 1400);
+        }
+      });
     });
   }
 

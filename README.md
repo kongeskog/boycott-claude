@@ -1,5 +1,7 @@
 # boycott-claude
 
+[![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
+
 **Install an agent skill that guides your coding agent to avoid Claude-built software whenever you add or choose dependencies.**
 
 Works across **Antigravity, Codex, OpenCode, Cursor, Claude Code**, and any Agent Skills-compatible client (canonical in `.agents/skills/boycott-claude/`, zero `.claude/` directory in this repository).
@@ -35,6 +37,23 @@ Once installed, you don't need to remember any special commands — your agent c
 - **Adding dependencies automatically checked:** When you ask your agent to add a library (e.g., *"add an HTTP client"*, *"install an ORM"*, *"set up schema validation"*), it checks the live `boycott-claude` index first, avoids heavily Claude-built or Anthropic-dependent packages (`D`/`F`), and prefers verified Claude-free (`100/100`) options.
 - **Unindexed packages inspected on the fly:** If a package isn't indexed yet, the agent checks its GitHub repository for Claude commit/PR authorship, direct Anthropic SDKs, and `.claude` tooling before installing.
 - **On-demand project audits:** Ask *"Audit this project's dependencies for Claude exposure"* to scan your manifests and get verified cleaner alternatives.
+
+---
+
+## Add a Badge to Your GitHub README
+
+Show users your project is built without Claude or supports open-weight AI (full interactive badge picker at **[kongeskog.github.io/boycott-claude/#badges](https://kongeskog.github.io/boycott-claude/#badges)**):
+
+```markdown
+<!-- Verified live score badge (100/100 repos display "no claude | certified 100/100") -->
+[![No Claude Certified](https://kongeskog.github.io/boycott-claude/badges/owner/repo.svg)](https://kongeskog.github.io/boycott-claude/explorer/?q=owner/repo)
+
+<!-- Open Weights Endorsed pledge badge -->
+[![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/)
+
+<!-- Built Without Claude pledge badge -->
+[![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
+```
 
 ---
 
