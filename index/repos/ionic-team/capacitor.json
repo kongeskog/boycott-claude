@@ -30,20 +30,21 @@
     }
   ],
   "scores": {
-    "score": 80,
+    "score": 78,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 4,
       "references": 15,
       "intrinsic_total": 20,
-      "total": 20
+      "total": 22
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
       "2/2729 merged PRs (0.1%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo jprichardson/node-fs-extra (score 93/100 via fs-extra, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
   },
@@ -515,7 +516,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "jprichardson/node-fs-extra",
+          "ecosystem": "npm",
+          "package": "fs-extra",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
