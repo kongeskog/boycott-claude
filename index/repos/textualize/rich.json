@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 94,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 83,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 16,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 6
+      "total": 17
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
-      "1/873 merged PRs (0.1%) cite Claude Code or claude[bot]"
+      "1/873 merged PRs (0.1%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo ipython/ipython (score 37/100 via ipython, depth 2)"
     ]
   },
   "evidence": {
@@ -313,7 +314,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "ipython/ipython",
+          "ecosystem": "pypi",
+          "package": "ipython",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 37,
+          "upstream_intrinsic_penalty": 63,
+          "penalty_added": 15.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

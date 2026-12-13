@@ -30,21 +30,22 @@
     }
   ],
   "scores": {
-    "score": 31,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 27,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 58,
       "direct_deps": 10,
-      "transitive_deps": 0,
+      "transitive_deps": 16,
       "references": 18,
       "intrinsic_total": 69,
-      "total": 69
+      "total": 73
     },
     "reasons": [
       "46/200 recent commits (23.0%) Claude-authored/co-authored",
       "1914/102304 merged PRs (1.9%) cite Claude Code or claude[bot]",
       "Dev/test Anthropic dependency: anthropic",
+      "Depends on lower-scoring indexed repo aio-libs/aiohttp (score 68/100 via aiohttp, depth 1)",
       ".claude/ directory present (30 path(s))"
     ]
   },
@@ -1377,7 +1378,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "aio-libs/aiohttp",
+          "ecosystem": "pypi",
+          "package": "aiohttp",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 68,
+          "upstream_intrinsic_penalty": 32,
+          "penalty_added": 16.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [

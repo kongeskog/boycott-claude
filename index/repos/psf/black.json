@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 62,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 58,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 38,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 9,
       "references": 0,
       "intrinsic_total": 38,
-      "total": 38
+      "total": 42
     },
     "reasons": [
       "24/200 recent commits (12.0%) Claude-authored/co-authored",
-      "32/2153 merged PRs (1.5%) cite Claude Code or claude[bot]"
+      "32/2153 merged PRs (1.5%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo ipython/ipython (score 37/100 via ipython, depth 1)"
     ]
   },
   "evidence": {
@@ -287,7 +288,28 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "ipython/ipython",
+          "ecosystem": "pypi",
+          "package": "ipython",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 37,
+          "upstream_intrinsic_penalty": 63,
+          "penalty_added": 7.88
+        },
+        {
+          "repo": "aio-libs/aiohttp",
+          "ecosystem": "pypi",
+          "package": "aiohttp",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 68,
+          "upstream_intrinsic_penalty": 32,
+          "penalty_added": 4.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

@@ -34,16 +34,16 @@
     }
   ],
   "scores": {
-    "score": 25,
+    "score": 24,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 13,
       "direct_deps": 25,
-      "transitive_deps": 56,
+      "transitive_deps": 59,
       "references": 34,
       "intrinsic_total": 71,
-      "total": 75
+      "total": 76
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
@@ -52,7 +52,7 @@
       "Dev/test Anthropic dependency: anthropic, claude-agent-sdk",
       "Direct api.anthropic.com reference (multi-provider) in 9 source file(s)",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 2, runtime): com.github.BerriAI/litellm -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-python (score 0/100 via anthropic, depth 1)",
+      "Depends on lower-scoring indexed repo aio-libs/aiohttp (score 68/100 via aiohttp, depth 1)",
       "CI workflow uses Claude action/CLI (.github/workflows/compat-matrix-image.yml, .github/workflows/issue_label_claude_code.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/e2e_record_replay.yml)",
       "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
@@ -3444,6 +3444,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "aio-libs/aiohttp",
+          "ecosystem": "pypi",
+          "package": "aiohttp",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 68,
+          "upstream_intrinsic_penalty": 32,
+          "penalty_added": 16.0
+        },
         {
           "repo": "anthropics/anthropic-sdk-python",
           "ecosystem": "pypi",
