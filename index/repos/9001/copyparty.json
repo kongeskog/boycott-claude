@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 100,
-    "grade": "A",
-    "label": "Clean",
+    "score": 97,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 4,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 0
+      "total": 3
     },
     "reasons": [
-      "No Claude or Anthropic authorship, dependencies, tooling, or references detected"
+      "Depends on lower-scoring indexed repo python-pillow/Pillow (score 72/100 via pillow, depth 1)"
     ]
   },
   "evidence": {
@@ -130,7 +130,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "python-pillow/Pillow",
+          "ecosystem": "pypi",
+          "package": "pillow",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 72,
+          "upstream_intrinsic_penalty": 28,
+          "penalty_added": 3.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

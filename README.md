@@ -133,7 +133,6 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [0voice/Introduction-to-Golang](https://github.com/0voice/Introduction-to-Golang) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/0voice/introduction-to-golang.json) |
 | **100/100** | `A` (Clean) | [1c7/Crash-Course-Computer-Science-Chinese](https://github.com/1c7/Crash-Course-Computer-Science-Chinese) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/1c7/crash-course-computer-science-chinese.json) |
 | **100/100** | `A` (Clean) | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/521xueweihan/github520.json) |
-| **100/100** | `A` (Clean) | [9001/copyparty](https://github.com/9001/copyparty) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/9001/copyparty.json) |
 | **100/100** | `A` (Clean) | [99designs/aws-vault](https://github.com/99designs/aws-vault) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/99designs/aws-vault.json) |
 | **100/100** | `A` (Clean) | [adam-golab/react-developer-roadmap](https://github.com/adam-golab/react-developer-roadmap) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-golab/react-developer-roadmap.json) |
 | **100/100** | `A` (Clean) | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-p/markdown-here.json) |
@@ -155,8 +154,9 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [apprenticeharper/DeDRM_tools](https://github.com/apprenticeharper/DeDRM_tools) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/apprenticeharper/dedrm_tools.json) |
 | **100/100** | `A` (Clean) | [aria2/aria2](https://github.com/aria2/aria2) | C++ | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aria2/aria2.json) |
 | **100/100** | `A` (Clean) | [arkenfox/user.js](https://github.com/arkenfox/user.js) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/arkenfox/user.js.json) |
+| **100/100** | `A` (Clean) | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/asabeneh/30-days-of-javascript.json) |
 
-See all **3388** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **3403** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).

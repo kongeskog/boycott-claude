@@ -11,20 +11,21 @@
   "categories": [],
   "published_packages": [],
   "scores": {
-    "score": 79,
+    "score": 71,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 21,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 14,
       "references": 0,
       "intrinsic_total": 21,
-      "total": 21
+      "total": 29
     },
     "reasons": [
       "11/200 recent commits (5.5%) Claude-authored/co-authored",
-      "4/1356 merged PRs (0.3%) cite Claude Code or claude[bot]"
+      "4/1356 merged PRs (0.3%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo python-pillow/Pillow (score 72/100 via pillow, depth 1)"
     ]
   },
   "evidence": {
@@ -202,7 +203,18 @@
       ],
       "depth2_dependencies": [],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "python-pillow/Pillow",
+          "ecosystem": "pypi",
+          "package": "pillow",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 72,
+          "upstream_intrinsic_penalty": 28,
+          "penalty_added": 14.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

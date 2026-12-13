@@ -18,19 +18,20 @@
     }
   ],
   "scores": {
-    "score": 97,
+    "score": 87,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 14,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 3
+      "total": 13
     },
     "reasons": [
-      "30/3008 merged PRs (1.0%) cite Claude Code or claude[bot]"
+      "30/3008 merged PRs (1.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo python-pillow/Pillow (score 72/100 via pillow, depth 1)"
     ]
   },
   "evidence": {
@@ -435,7 +436,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "python-pillow/Pillow",
+          "ecosystem": "pypi",
+          "package": "pillow",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 72,
+          "upstream_intrinsic_penalty": 28,
+          "penalty_added": 14.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
