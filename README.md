@@ -130,6 +130,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 <!-- LEADERBOARD:START -->
 | Score | Grade | Library | Ecosystems | Deductions (`attr` / `direct` / `trans` / `refs`) | Primary Finding | Evidence |
 |---:|:---:|---|---|---|---|:---:|
+| **100/100** | `A` (Clean) | [1c7/Crash-Course-Computer-Science-Chinese](https://github.com/1c7/Crash-Course-Computer-Science-Chinese) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/1c7/crash-course-computer-science-chinese.json) |
 | **100/100** | `A` (Clean) | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/521xueweihan/github520.json) |
 | **100/100** | `A` (Clean) | [9001/copyparty](https://github.com/9001/copyparty) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/9001/copyparty.json) |
 | **100/100** | `A` (Clean) | [99designs/aws-vault](https://github.com/99designs/aws-vault) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/99designs/aws-vault.json) |
@@ -154,9 +155,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [aws/aws-cli](https://github.com/aws/aws-cli) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aws/aws-cli.json) |
 | **100/100** | `A` (Clean) | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/baidu/unlimited-ocr.json) |
 | **100/100** | `A` (Clean) | [basarat/typescript-book](https://github.com/basarat/typescript-book) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/basarat/typescript-book.json) |
-| **100/100** | `A` (Clean) | [bbfamily/abu](https://github.com/bbfamily/abu) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/bbfamily/abu.json) |
 
-See all **2673** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **2688** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
