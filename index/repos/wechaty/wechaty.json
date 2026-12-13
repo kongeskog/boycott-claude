@@ -46,21 +46,21 @@
     }
   ],
   "scores": {
-    "score": 21,
+    "score": 23,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 62,
       "direct_deps": 0,
-      "transitive_deps": 27,
+      "transitive_deps": 19,
       "references": 30,
       "intrinsic_total": 73,
-      "total": 79
+      "total": 77
     },
     "reasons": [
       "43/200 recent commits (21.5%) Claude-authored/co-authored",
       "77/1075 merged PRs (7.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo voideditor/void (score 20/100 via diff, depth 2)",
+      "Depends on lower-scoring indexed repo faker-js/faker (score 72/100 via @faker-js/faker, depth 1)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/claude.yml)"
     ]
@@ -1413,16 +1413,6 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
-          "repo": "voideditor/void",
-          "ecosystem": "npm",
-          "package": "diff",
-          "depth": 2,
-          "scope": "runtime",
-          "upstream_score": 20,
-          "upstream_intrinsic_penalty": 80,
-          "penalty_added": 20.0
-        },
-        {
           "repo": "faker-js/faker",
           "ecosystem": "npm",
           "package": "@faker-js/faker",
@@ -1501,6 +1491,16 @@
           "upstream_score": 93,
           "upstream_intrinsic_penalty": 7,
           "penalty_added": 1.75
+        },
+        {
+          "repo": "kpdecker/jsdiff",
+          "ecosystem": "npm",
+          "package": "diff",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 1.0
         },
         {
           "repo": "shelljs/shelljs",

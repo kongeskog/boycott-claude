@@ -94,22 +94,22 @@
     }
   ],
   "scores": {
-    "score": 25,
+    "score": 29,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 47,
       "direct_deps": 0,
-      "transitive_deps": 71,
+      "transitive_deps": 61,
       "references": 0,
       "intrinsic_total": 59,
-      "total": 75
+      "total": 71
     },
     "reasons": [
       "27/200 recent commits (13.5%) Claude-authored/co-authored",
       "30/658 merged PRs (4.6%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 3, runtime): com.github.cloudflare/cloudflare-os -> @earendil-works/pi-agent-core -> @earendil-works/pi-ai -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo voideditor/void (score 20/100 via diff, depth 1)"
+      "Depends on lower-scoring indexed repo colinhacks/zod (score 46/100 via zod, depth 1)"
     ]
   },
   "evidence": {
@@ -1570,16 +1570,6 @@
       ],
       "upstream_index_hits": [
         {
-          "repo": "voideditor/void",
-          "ecosystem": "npm",
-          "package": "diff",
-          "depth": 1,
-          "scope": "runtime",
-          "upstream_score": 20,
-          "upstream_intrinsic_penalty": 80,
-          "penalty_added": 40.0
-        },
-        {
           "repo": "colinhacks/zod",
           "ecosystem": "npm",
           "package": "zod",
@@ -1698,6 +1688,16 @@
           "upstream_score": 91,
           "upstream_intrinsic_penalty": 9,
           "penalty_added": 2.25
+        },
+        {
+          "repo": "kpdecker/jsdiff",
+          "ecosystem": "npm",
+          "package": "diff",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 2.0
         },
         {
           "repo": "postcss/postcss",
