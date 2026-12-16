@@ -1,0 +1,1106 @@
+{
+  "repo": "NVIDIA-NeMo/Switchyard",
+  "url": "https://github.com/NVIDIA-NeMo/Switchyard",
+  "scored_at": "2026-12-16T14:34:47Z",
+  "description": "Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.",
+  "primary_language": "Rust",
+  "stars": 3899,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo",
+    "go",
+    "npm",
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "pypi",
+      "name": "nemo-switchyard"
+    },
+    {
+      "ecosystem": "go",
+      "name": "github.com/NVIDIA-NeMo/Switchyard/bindings/go"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-llm-client"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-libsy"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "prefill-router"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "prefill-router-tests"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-protocol"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-costs"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-observability"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-py"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-runner"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-server"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-soak"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "switchyard-translation"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "craft-taskgen"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "embedding-router"
+    }
+  ],
+  "scores": {
+    "score": 29,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 15,
+      "direct_deps": 0,
+      "transitive_deps": 62,
+      "references": 36,
+      "intrinsic_total": 46,
+      "total": 71
+    },
+    "reasons": [
+      "1/200 recent commits (0.5%) Claude-authored/co-authored",
+      "36/899 merged PRs (4.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via napi, depth 1)",
+      ".claude/ directory present (8 path(s))",
+      "CLAUDE.md instruction file present (CLAUDE.md, experimental/craft-taskgen/CLAUDE.md)",
+      "Claude/Anthropic references in docs/README (AGENTS.md, CONTRIBUTING.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "NVIDIA-NeMo",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 1,
+      "recent_claude_commit_ratio": 0.005,
+      "recent_claude_commit_shas": [
+        "f469e36b116a"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 873,
+      "all_time_claude_commits": 13,
+      "total_merged_prs": 899,
+      "merged_claude_prs": 36,
+      "merged_claude_pr_ratio": 0.04,
+      "top_contributors_total_commits": 818,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "Cargo.toml",
+        "pyproject.toml",
+        "bindings/go/go.mod",
+        "bindings/typescript/package.json",
+        "crates/libsy-llm-client/Cargo.toml",
+        "crates/libsy/Cargo.toml",
+        "crates/prefill-router/Cargo.toml",
+        "crates/prefill-router/pyproject.toml",
+        "crates/protocol/Cargo.toml",
+        "crates/switchyard-costs/Cargo.toml",
+        "crates/switchyard-ffi/Cargo.toml",
+        "crates/switchyard-nemo-relay-plugin/Cargo.toml",
+        "crates/switchyard-node/Cargo.toml",
+        "crates/switchyard-observability/Cargo.toml",
+        "crates/switchyard-py/Cargo.toml",
+        "crates/switchyard-runner/Cargo.toml",
+        "crates/switchyard-server/Cargo.toml",
+        "crates/switchyard-soak/Cargo.toml",
+        "crates/switchyard-translation/Cargo.toml",
+        "experimental/craft-taskgen/pyproject.toml",
+        "experimental/embedding-router/pyproject.toml",
+        "experimental/switchyard-desktop/Cargo.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "none",
+      "total_dependencies_seen": 133,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "async-stream",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "async-trait",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "aws-smithy-eventstream",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "aws-smithy-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "axum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "axum-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "base64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "blake3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "chrono",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dbus-secret-service",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dispatch2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dynamo-multimodal",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http-body-util",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "httpdate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "humantime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "image",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jsonptr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jsonschema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mslnk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "napi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "napi-build",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "napi-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nemo-relay-plugin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-app-kit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-foundation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-quartz-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "opentelemetry",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "opentelemetry-otlp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "opentelemetry-prometheus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "opentelemetry-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "parking-lot",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "plist",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prefill-router",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pretty-assertions",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prometheus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3-async-runtimes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3-build-config",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pythonize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ratatui",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "reqwest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rfd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ruff-python-ast",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ruff-python-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "security-framework",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "self-replace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "shlex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "strum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "strum-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-costs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-libsy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-llm-client",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-observability",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-protocol",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-runner",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-server",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "switchyard-translation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tauri",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tempfile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-stream",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-edit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-opentelemetry",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-subscriber",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "url",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "uuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-args",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wiremock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "go",
+          "name": "github.com/tetratelabs/wazero",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "accelerate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "datasets",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "diskcache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "fastapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "gepa",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "grep-ast",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "harbor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "httpx",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "jsonschema",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "litellm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "markdown",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "matplotlib",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "maturin",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mkdocs",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mkdocs-material",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "mypy",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "nemo-switchyard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "networkx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "numpy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "openai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pandas",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pydantic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-asyncio",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-markdown-docs",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest-timeout",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "python-dotenv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pyyaml",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "ruff",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "scipy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "seaborn",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "sentence-transformers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tomli",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tomlkit",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "torch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tqdm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "transformers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tree-sitter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tree-sitter-language-pack",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tree-sitter-python",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "unidiff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "uvicorn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "watchdog",
+          "scope": "dev"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "go",
+          "name": "golang.org/x/sys",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "napi-rs/napi-rs",
+          "ecosystem": "cargo",
+          "package": "napi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 26,
+          "upstream_intrinsic_penalty": 74,
+          "penalty_added": 37.0
+        },
+        {
+          "repo": "BerriAI/litellm",
+          "ecosystem": "pypi",
+          "package": "litellm",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 29,
+          "upstream_intrinsic_penalty": 71,
+          "penalty_added": 35.5
+        },
+        {
+          "repo": "pytorch/pytorch",
+          "ecosystem": "pypi",
+          "package": "torch",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 29,
+          "upstream_intrinsic_penalty": 71,
+          "penalty_added": 35.5
+        },
+        {
+          "repo": "pydantic/pydantic",
+          "ecosystem": "pypi",
+          "package": "pydantic",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 41,
+          "upstream_intrinsic_penalty": 59,
+          "penalty_added": 29.5
+        },
+        {
+          "repo": "huggingface/sentence-transformers",
+          "ecosystem": "pypi",
+          "package": "sentence-transformers",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 59,
+          "upstream_intrinsic_penalty": 41,
+          "penalty_added": 20.5
+        },
+        {
+          "repo": "astral-sh/ruff",
+          "ecosystem": "cargo",
+          "package": "ruff-python-ast",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 64,
+          "upstream_intrinsic_penalty": 36,
+          "penalty_added": 18.0
+        },
+        {
+          "repo": "tauri-apps/tauri",
+          "ecosystem": "cargo",
+          "package": "tauri",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 10.5
+        },
+        {
+          "repo": "PyO3/pyo3",
+          "ecosystem": "cargo",
+          "package": "pyo3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
+          "repo": "tokio-rs/axum",
+          "ecosystem": "cargo",
+          "package": "axum",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 6.0
+        },
+        {
+          "repo": "scipy/scipy",
+          "ecosystem": "pypi",
+          "package": "scipy",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 90,
+          "upstream_intrinsic_penalty": 10,
+          "penalty_added": 5.0
+        },
+        {
+          "repo": "tqdm/tqdm",
+          "ecosystem": "pypi",
+          "package": "tqdm",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "wazero/wazero",
+          "ecosystem": "go",
+          "package": "github.com/tetratelabs/wazero",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        },
+        {
+          "repo": "numpy/numpy",
+          "ecosystem": "pypi",
+          "package": "numpy",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "ratatui/ratatui",
+          "ecosystem": "cargo",
+          "package": "ratatui",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "serde-rs/json",
+          "ecosystem": "cargo",
+          "package": "serde-json",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "stalwartlabs/stalwart",
+          "ecosystem": "cargo",
+          "package": "http",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 2.5
+        },
+        {
+          "repo": "fastapi/fastapi",
+          "ecosystem": "pypi",
+          "package": "fastapi",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "networkx/networkx",
+          "ecosystem": "pypi",
+          "package": "networkx",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "rustls/rustls",
+          "ecosystem": "cargo",
+          "package": "rustls",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "tokio-rs/tokio",
+          "ecosystem": "cargo",
+          "package": "tokio",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "seanmonstar/reqwest",
+          "ecosystem": "cargo",
+          "package": "reqwest",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 1.0
+        },
+        {
+          "repo": "openai/openai-python",
+          "ecosystem": "pypi",
+          "package": "openai",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.38
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        ".claude",
+        ".claude/skills",
+        "experimental/craft-taskgen/.claude",
+        "experimental/craft-taskgen/.claude/skills",
+        "experimental/craft-taskgen/.claude/skills/harbor-f2p-p2p-deep-dive",
+        "experimental/craft-taskgen/.claude/skills/harbor-f2p-p2p-deep-dive/SKILL.md",
+        "experimental/craft-taskgen/.claude/skills/harbor-f2p-p2p-deep-dive/references",
+        "experimental/craft-taskgen/.claude/skills/harbor-f2p-p2p-deep-dive/references/verifier-validation.md"
+      ],
+      "claude_md_paths": [
+        "CLAUDE.md",
+        "experimental/craft-taskgen/CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "AGENTS.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code"
+          ]
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "category": "docs",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ]
+        },
+        {
+          "path": "DEVELOPMENT.md",
+          "category": "docs",
+          "matches": [
+            "ANTHROPIC_API_KEY"
+          ]
+        },
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "Anthropic",
+            "Claude Code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
