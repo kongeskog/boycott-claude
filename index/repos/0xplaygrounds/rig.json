@@ -42,21 +42,21 @@
     }
   ],
   "scores": {
-    "score": 67,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 50,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 7,
       "direct_deps": 0,
-      "transitive_deps": 31,
+      "transitive_deps": 57,
       "references": 6,
       "intrinsic_total": 13,
-      "total": 33
+      "total": 50
     },
     "reasons": [
       "2/200 recent commits (1.0%) Claude-authored/co-authored",
       "7/1945 merged PRs (0.4%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 1)",
+      "Depends on lower-scoring indexed repo safetensors/safetensors (score 12/100 via safetensors, depth 1)",
       "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
     ]
   },
@@ -3041,6 +3041,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "safetensors/safetensors",
+          "ecosystem": "cargo",
+          "package": "safetensors",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 12,
+          "upstream_intrinsic_penalty": 88,
+          "penalty_added": 44.0
+        },
+        {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
           "package": "js-sys",
@@ -3249,6 +3259,16 @@
           "upstream_score": 97,
           "upstream_intrinsic_penalty": 3,
           "penalty_added": 1.5
+        },
+        {
+          "repo": "RustAudio/cpal",
+          "ecosystem": "cargo",
+          "package": "cpal",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 1.0
         },
         {
           "repo": "seanmonstar/reqwest",

@@ -95,22 +95,22 @@
     }
   ],
   "scores": {
-    "score": 19,
+    "score": 16,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 45,
       "direct_deps": 0,
-      "transitive_deps": 64,
+      "transitive_deps": 75,
       "references": 34,
       "intrinsic_total": 77,
-      "total": 81
+      "total": 84
     },
     "reasons": [
       "7/200 recent commits (3.5%) Claude-authored/co-authored",
       "618/3942 merged PRs (15.7%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 2, runtime): com.github.screenpipe/screenpipe -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo GreptimeTeam/greptimedb (score 64/100 via object-store, depth 1)",
+      "Depends on lower-scoring indexed repo safetensors/safetensors (score 12/100 via safetensors, depth 1)",
       ".claude/ directory present (18 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
@@ -3460,6 +3460,16 @@
       ],
       "upstream_index_hits": [
         {
+          "repo": "safetensors/safetensors",
+          "ecosystem": "cargo",
+          "package": "safetensors",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 12,
+          "upstream_intrinsic_penalty": 88,
+          "penalty_added": 44.0
+        },
+        {
           "repo": "GreptimeTeam/greptimedb",
           "ecosystem": "cargo",
           "package": "object-store",
@@ -3588,6 +3598,16 @@
           "upstream_score": 91,
           "upstream_intrinsic_penalty": 9,
           "penalty_added": 2.25
+        },
+        {
+          "repo": "RustAudio/cpal",
+          "ecosystem": "cargo",
+          "package": "cpal",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 2.0
         },
         {
           "repo": "actix/actix-web",
