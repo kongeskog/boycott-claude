@@ -18,19 +18,20 @@
     }
   ],
   "scores": {
-    "score": 95,
+    "score": 90,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 5,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 7,
       "references": 0,
       "intrinsic_total": 5,
-      "total": 5
+      "total": 10
     },
     "reasons": [
-      "2 historical commit(s) with Claude attribution"
+      "2 historical commit(s) with Claude attribution",
+      "Depends on lower-scoring indexed repo prometheus/client_golang (score 86/100 via github.com/prometheus/client_golang, depth 1)"
     ]
   },
   "evidence": {
@@ -245,7 +246,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "prometheus/client_golang",
+          "ecosystem": "go",
+          "package": "github.com/prometheus/client_golang",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 86,
+          "upstream_intrinsic_penalty": 14,
+          "penalty_added": 7.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
