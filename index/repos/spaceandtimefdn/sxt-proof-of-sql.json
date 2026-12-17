@@ -39,21 +39,21 @@
     }
   ],
   "scores": {
-    "score": 62,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 56,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 25,
       "direct_deps": 0,
-      "transitive_deps": 23,
+      "transitive_deps": 34,
       "references": 0,
       "intrinsic_total": 25,
-      "total": 38
+      "total": 44
     },
     "reasons": [
       "14/200 recent commits (7.0%) Claude-authored/co-authored",
       "6/848 merged PRs (0.7%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via wasm-bindgen, depth 1)"
+      "Depends on lower-scoring indexed repo apache/arrow-rs (score 45/100 via arrow, depth 1)"
     ]
   },
   "evidence": {
@@ -445,6 +445,16 @@
       "depth2_dependencies": [],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "apache/arrow-rs",
+          "ecosystem": "cargo",
+          "package": "arrow",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 45,
+          "upstream_intrinsic_penalty": 55,
+          "penalty_added": 27.5
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",

@@ -31,21 +31,21 @@
     }
   ],
   "scores": {
-    "score": 40,
+    "score": 36,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 14,
       "direct_deps": 0,
-      "transitive_deps": 26,
+      "transitive_deps": 38,
       "references": 42,
       "intrinsic_total": 50,
-      "total": 60
+      "total": 64
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
       "132/4903 merged PRs (2.7%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo napi-rs/napi-rs (score 26/100 via @napi-rs/wasm-runtime, depth 2)",
+      "Depends on lower-scoring indexed repo apache/arrow-rs (score 45/100 via arrow, depth 1)",
       ".claude/ directory present (4 path(s))",
       "CI workflow uses Claude action/CLI (max-sixty/tend/claude)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/tend-mention.yaml, .github/workflows/tend-nightly.yaml)"
@@ -2485,6 +2485,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "apache/arrow-rs",
+          "ecosystem": "cargo",
+          "package": "arrow",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 45,
+          "upstream_intrinsic_penalty": 55,
+          "penalty_added": 27.5
+        },
         {
           "repo": "napi-rs/napi-rs",
           "ecosystem": "npm",
