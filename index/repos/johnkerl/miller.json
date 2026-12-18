@@ -24,7 +24,7 @@
     "penalties": {
       "attribution": 59,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 19,
       "intrinsic_total": 67,
       "total": 67
@@ -32,6 +32,7 @@
     "reasons": [
       "40/200 recent commits (20.0%) Claude-authored/co-authored",
       "85/1369 merged PRs (6.2%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo golang/oauth2 (score 98/100 via golang.org/x/oauth2, depth 2)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (CONTRIBUTING.md)"
     ]
@@ -279,7 +280,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "golang/oauth2",
+          "ecosystem": "go",
+          "package": "golang.org/x/oauth2",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 0.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

@@ -18,19 +18,20 @@
     }
   ],
   "scores": {
-    "score": 95,
+    "score": 94,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 5,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 1,
       "references": 0,
       "intrinsic_total": 5,
-      "total": 5
+      "total": 6
     },
     "reasons": [
-      "2/138 recent commits (1.5%) Claude-authored/co-authored"
+      "2/138 recent commits (1.5%) Claude-authored/co-authored",
+      "Depends on lower-scoring indexed repo golang/oauth2 (score 98/100 via golang.org/x/oauth2, depth 2)"
     ]
   },
   "evidence": {
@@ -113,7 +114,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "golang/oauth2",
+          "ecosystem": "go",
+          "package": "golang.org/x/oauth2",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 0.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
