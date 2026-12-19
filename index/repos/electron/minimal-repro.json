@@ -18,19 +18,20 @@
     }
   ],
   "scores": {
-    "score": 95,
+    "score": 91,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 5,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 5,
       "references": 0,
       "intrinsic_total": 5,
-      "total": 5
+      "total": 9
     },
     "reasons": [
-      "Anthropic staff contributor(s) (codebytere, MarshallOfSound; 1.5% commit share)"
+      "Anthropic staff contributor(s) (codebytere, MarshallOfSound; 1.5% commit share)",
+      "Depends on lower-scoring indexed repo nodejs/undici (score 80/100 via undici, depth 2)"
     ]
   },
   "evidence": {
@@ -110,7 +111,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "nodejs/undici",
+          "ecosystem": "npm",
+          "package": "undici",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 80,
+          "upstream_intrinsic_penalty": 20,
+          "penalty_added": 5.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
