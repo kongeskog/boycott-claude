@@ -156,7 +156,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [apprenticeharper/DeDRM_tools](https://github.com/apprenticeharper/DeDRM_tools) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/apprenticeharper/dedrm_tools.json) |
 | **100/100** | `A` (Clean) | [arasatasaygin/is.js](https://github.com/arasatasaygin/is.js) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/arasatasaygin/is.js.json) |
 
-See all **3988** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **4013** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
