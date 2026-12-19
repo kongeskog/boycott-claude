@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 94,
+    "score": 87,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 10,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 6
+      "total": 13
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
-      "4/4129 merged PRs (0.1%) cite Claude Code or claude[bot]"
+      "4/4129 merged PRs (0.1%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo mongodb/node-mongodb-native (score 79/100 via mongodb, depth 1)"
     ]
   },
   "evidence": {
@@ -303,7 +304,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "mongodb/node-mongodb-native",
+          "ecosystem": "npm",
+          "package": "mongodb",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 10.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

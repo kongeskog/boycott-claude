@@ -1,0 +1,235 @@
+{
+  "repo": "diet103/claude-code-infrastructure-showcase",
+  "url": "https://github.com/diet103/claude-code-infrastructure-showcase",
+  "scored_at": "2026-12-19T08:03:11Z",
+  "description": "Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents",
+  "primary_language": "TypeScript",
+  "stars": 10056,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [],
+  "scores": {
+    "score": 17,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 68,
+      "direct_deps": 25,
+      "transitive_deps": 13,
+      "references": 22,
+      "intrinsic_total": 81,
+      "total": 83
+    },
+    "reasons": [
+      "5/14 recent commits (35.7%) Claude-authored/co-authored",
+      "Optional/peer Anthropic dependency: @anthropic-ai/sdk",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-typescript (score 0/100 via @anthropic-ai/sdk, depth 1)",
+      ".claude/ directory present (50 path(s))",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "diet103",
+      "recent_commits_sampled": 14,
+      "recent_claude_commits": 5,
+      "recent_claude_commit_ratio": 0.3571,
+      "recent_claude_commit_shas": [
+        "1d979566fe11",
+        "dced2c2ba5eb",
+        "f6ec1ef786ef",
+        "0aa530b54bbf",
+        "3ef16a99842c"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 14,
+      "all_time_claude_commits": 5,
+      "total_merged_prs": 0,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 14,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        ".claude/hooks/package.json"
+      ],
+      "required_packages": [],
+      "optional_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "tier": "core_sdk",
+          "scope": "optional",
+          "manifest_path": ".claude/hooks/package.json",
+          "version": "^0.30.0"
+        }
+      ],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": true
+    },
+    "transitive_deps": {
+      "source": "none",
+      "total_dependencies_seen": 10,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@google/genai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/better-sqlite3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/minimatch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "better-sqlite3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "minimatch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "openai",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tsx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 12.5
+        },
+        {
+          "repo": "openai/openai-node",
+          "ecosystem": "npm",
+          "package": "openai",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.38
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [
+        ".claude",
+        ".claude/agents",
+        ".claude/agents/README.md",
+        ".claude/agents/auto-error-resolver.md",
+        ".claude/agents/code-architecture-reviewer.md",
+        ".claude/agents/code-refactor-master.md",
+        ".claude/agents/documentation-architect.md",
+        ".claude/agents/frontend-error-fixer.md",
+        ".claude/agents/plan-reviewer.md",
+        ".claude/agents/refactor-planner.md",
+        ".claude/agents/web-research-specialist.md",
+        ".claude/commands",
+        ".claude/commands/dev-docs-update.md",
+        ".claude/commands/dev-docs.md",
+        ".claude/commands/route-research-for-testing.md",
+        ".claude/commands/verify-setup.md",
+        ".claude/hooks",
+        ".claude/hooks/.env.example",
+        ".claude/hooks/CONFIG.md",
+        ".claude/hooks/README.md",
+        ".claude/hooks/_run-node-hook.sh",
+        ".claude/hooks/error-handling-reminder.sh",
+        ".claude/hooks/error-handling-reminder.ts",
+        ".claude/hooks/lib",
+        ".claude/hooks/lib/embeddings.ts",
+        ".claude/hooks/lib/gemini-client.ts",
+        ".claude/hooks/lib/metrics.ts",
+        ".claude/hooks/lib/session-parser.ts",
+        ".claude/hooks/lib/session-state.ts",
+        ".claude/hooks/lib/types.ts",
+        ".claude/hooks/lib/vector-store.ts",
+        ".claude/hooks/package-lock.json",
+        ".claude/hooks/package.json",
+        ".claude/hooks/post-tool-use-tracker.sh",
+        ".claude/hooks/providers",
+        ".claude/hooks/providers/README.md",
+        ".claude/hooks/providers/ai-provider.ts",
+        ".claude/hooks/providers/anthropic-provider.ts",
+        ".claude/hooks/providers/gemini-provider.ts",
+        ".claude/hooks/providers/ollama-provider.ts",
+        ".claude/hooks/providers/openai-provider.ts",
+        ".claude/hooks/providers/parse-llm-json.ts",
+        ".claude/hooks/providers/provider-factory.ts",
+        ".claude/hooks/session-doc-updater.sh",
+        ".claude/hooks/session-doc-updater.ts",
+        ".claude/hooks/session-doc-worker.ts",
+        ".claude/hooks/skill-activation-prompt.sh",
+        ".claude/hooks/skill-activation-prompt.ts",
+        ".claude/hooks/skill-activation-tracker.sh",
+        ".claude/hooks/skill-activation-tracker.ts"
+      ],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "ANTHROPIC_API_KEY",
+            "Anthropic",
+            "Claude Code",
+            "anthropic",
+            "claude-code",
+            "claude-haiku"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
