@@ -83,21 +83,21 @@
     }
   ],
   "scores": {
-    "score": 47,
+    "score": 45,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 42,
       "direct_deps": 0,
-      "transitive_deps": 25,
+      "transitive_deps": 30,
       "references": 0,
       "intrinsic_total": 42,
-      "total": 53
+      "total": 55
     },
     "reasons": [
       "28/200 recent commits (14.0%) Claude-authored/co-authored",
       "118/15114 merged PRs (0.8%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo GreptimeTeam/greptimedb (score 64/100 via object-store, depth 1)"
+      "Depends on lower-scoring indexed repo apache/datafusion-sqlparser-rs (score 60/100 via sqlparser, depth 1)"
     ]
   },
   "evidence": {
@@ -3209,6 +3209,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "apache/datafusion-sqlparser-rs",
+          "ecosystem": "cargo",
+          "package": "sqlparser",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 60,
+          "upstream_intrinsic_penalty": 40,
+          "penalty_added": 20.0
+        },
+        {
           "repo": "GreptimeTeam/greptimedb",
           "ecosystem": "cargo",
           "package": "object-store",
@@ -3267,6 +3277,16 @@
           "upstream_score": 79,
           "upstream_intrinsic_penalty": 21,
           "penalty_added": 5.25
+        },
+        {
+          "repo": "Amanieu/parking_lot",
+          "ecosystem": "cargo",
+          "package": "parking-lot",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
         },
         {
           "repo": "crossbeam-rs/crossbeam",

@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 83,
+    "score": 78,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 22,
+      "transitive_deps": 29,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 17
+      "total": 22
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo apache/arrow-rs (score 45/100 via arrow, depth 2)"
+      "Depends on lower-scoring indexed repo apache/datafusion-sqlparser-rs (score 60/100 via sqlparser, depth 1)"
     ]
   },
   "evidence": {
@@ -2307,6 +2307,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "apache/datafusion-sqlparser-rs",
+          "ecosystem": "cargo",
+          "package": "sqlparser",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 60,
+          "upstream_intrinsic_penalty": 40,
+          "penalty_added": 20.0
+        },
+        {
           "repo": "apache/arrow-rs",
           "ecosystem": "cargo",
           "package": "arrow",
@@ -2385,6 +2395,16 @@
           "upstream_score": 94,
           "upstream_intrinsic_penalty": 6,
           "penalty_added": 3.0
+        },
+        {
+          "repo": "Amanieu/parking_lot",
+          "ecosystem": "cargo",
+          "package": "lock-api",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
         },
         {
           "repo": "crossbeam-rs/crossbeam",

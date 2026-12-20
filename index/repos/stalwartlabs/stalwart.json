@@ -90,19 +90,19 @@
     }
   ],
   "scores": {
-    "score": 85,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 77,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 14,
+      "transitive_deps": 25,
       "references": 5,
       "intrinsic_total": 5,
-      "total": 15
+      "total": 23
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
+      "Depends on lower-scoring indexed repo sigp/lighthouse (score 60/100 via store, depth 1)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
   },
@@ -2974,6 +2974,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "sigp/lighthouse",
+          "ecosystem": "cargo",
+          "package": "store",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 60,
+          "upstream_intrinsic_penalty": 40,
+          "penalty_added": 20.0
+        },
+        {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
           "package": "js-sys",
@@ -2992,6 +3002,16 @@
           "upstream_score": 79,
           "upstream_intrinsic_penalty": 21,
           "penalty_added": 5.25
+        },
+        {
+          "repo": "Amanieu/parking_lot",
+          "ecosystem": "cargo",
+          "package": "parking-lot",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
         },
         {
           "repo": "crossbeam-rs/crossbeam",

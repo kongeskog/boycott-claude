@@ -74,21 +74,21 @@
     }
   ],
   "scores": {
-    "score": 69,
+    "score": 62,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 24,
       "direct_deps": 0,
-      "transitive_deps": 12,
+      "transitive_deps": 24,
       "references": 0,
       "intrinsic_total": 24,
-      "total": 31
+      "total": 38
     },
     "reasons": [
       "13/200 recent commits (6.5%) Claude-authored/co-authored",
       "1/2277 merged PRs (0.0%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)"
+      "Depends on lower-scoring indexed repo apache/datafusion-sqlparser-rs (score 60/100 via sqlparser, depth 1)"
     ]
   },
   "evidence": {
@@ -1198,6 +1198,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "apache/datafusion-sqlparser-rs",
+          "ecosystem": "cargo",
+          "package": "sqlparser",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 60,
+          "upstream_intrinsic_penalty": 40,
+          "penalty_added": 20.0
+        },
         {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
