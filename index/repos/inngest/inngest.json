@@ -23,22 +23,22 @@
     }
   ],
   "scores": {
-    "score": 31,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 29,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 25,
       "direct_deps": 0,
-      "transitive_deps": 68,
+      "transitive_deps": 72,
       "references": 15,
       "intrinsic_total": 58,
-      "total": 69
+      "total": 71
     },
     "reasons": [
       "14/200 recent commits (7.0%) Claude-authored/co-authored",
       "32/4213 merged PRs (0.8%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 2, runtime): com.github.inngest/inngest -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-typescript (score 0/100 via @anthropic-ai/sdk, depth 2)",
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md, pkg/api/v2/CLAUDE.md)"
     ]
   },
@@ -2811,6 +2811,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 32.0
+        },
         {
           "repo": "anthropics/anthropic-sdk-typescript",
           "ecosystem": "npm",

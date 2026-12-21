@@ -27,21 +27,21 @@
     }
   ],
   "scores": {
-    "score": 19,
+    "score": 17,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 54,
       "direct_deps": 0,
-      "transitive_deps": 35,
+      "transitive_deps": 47,
       "references": 43,
       "intrinsic_total": 74,
-      "total": 81
+      "total": 83
     },
     "reasons": [
       "40/200 recent commits (20.0%) Claude-authored/co-authored",
       "741/28972 merged PRs (2.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo dagger/dagger (score 16/100 via go.etcd.io/bbolt, depth 2)",
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/claude-code-review.yml, .github/workflows/claude.yml)",
@@ -2275,6 +2275,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 32.0
+        },
         {
           "repo": "dagger/dagger",
           "ecosystem": "go",

@@ -47,20 +47,21 @@
     }
   ],
   "scores": {
-    "score": 5,
+    "score": 4,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 94,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 16,
       "references": 18,
       "intrinsic_total": 95,
-      "total": 95
+      "total": 96
     },
     "reasons": [
       "143/200 recent commits (71.5%) Claude-authored/co-authored",
       "885/2233 merged PRs (39.6%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 2)",
       ".claude/ directory present (2 path(s))"
     ]
   },
@@ -266,7 +267,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 16.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [

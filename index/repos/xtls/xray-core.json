@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 64,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 58,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 33,
       "direct_deps": 0,
-      "transitive_deps": 6,
+      "transitive_deps": 18,
       "references": 0,
       "intrinsic_total": 33,
-      "total": 36
+      "total": 42
     },
     "reasons": [
       "20/200 recent commits (10.0%) Claude-authored/co-authored",
       "6/1659 merged PRs (0.4%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo grpc/grpc-go (score 88/100 via google.golang.org/grpc, depth 1)"
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 2)"
     ]
   },
   "evidence": {
@@ -414,6 +414,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 16.0
+        },
         {
           "repo": "grpc/grpc-go",
           "ecosystem": "go",

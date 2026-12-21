@@ -22,21 +22,21 @@
     }
   ],
   "scores": {
-    "score": 63,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 54,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 19,
       "direct_deps": 0,
-      "transitive_deps": 30,
+      "transitive_deps": 45,
       "references": 0,
       "intrinsic_total": 19,
-      "total": 37
+      "total": 46
     },
     "reasons": [
       "9/200 recent commits (4.5%) Claude-authored/co-authored",
       "7/2245 merged PRs (0.3%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo dagger/dagger (score 16/100 via go.etcd.io/bbolt, depth 2)"
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 1)"
     ]
   },
   "evidence": {
@@ -1949,6 +1949,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 32.0
+        },
+        {
           "repo": "dagger/dagger",
           "ecosystem": "go",
           "package": "go.etcd.io/bbolt",
@@ -1967,6 +1977,16 @@
           "upstream_score": 66,
           "upstream_intrinsic_penalty": 34,
           "penalty_added": 17.0
+        },
+        {
+          "repo": "buger/jsonparser",
+          "ecosystem": "go",
+          "package": "github.com/buger/jsonparser",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 50,
+          "upstream_intrinsic_penalty": 50,
+          "penalty_added": 12.5
         },
         {
           "repo": "ArvinLovegood/go-stock",

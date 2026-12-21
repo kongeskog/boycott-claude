@@ -69,21 +69,21 @@
     }
   ],
   "scores": {
-    "score": 13,
+    "score": 11,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 3,
       "direct_deps": 80,
-      "transitive_deps": 25,
+      "transitive_deps": 43,
       "references": 18,
       "intrinsic_total": 84,
-      "total": 87
+      "total": 89
     },
     "reasons": [
       "67/8093 merged PRs (0.8%) cite Claude Code or claude[bot]",
       "Required runtime Anthropic SDK dependency: github.com/anthropics/anthropic-sdk-go",
-      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 1)",
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 1)",
       ".claude/ directory present (2 path(s))"
     ]
   },
@@ -3398,6 +3398,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 32.0
+        },
+        {
           "repo": "yetone/magpie",
           "ecosystem": "go",
           "package": "gopkg.in/yaml.v3",
@@ -3416,6 +3426,16 @@
           "upstream_score": 74,
           "upstream_intrinsic_penalty": 26,
           "penalty_added": 13.0
+        },
+        {
+          "repo": "buger/jsonparser",
+          "ecosystem": "go",
+          "package": "github.com/buger/jsonparser",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 50,
+          "upstream_intrinsic_penalty": 50,
+          "penalty_added": 12.5
         },
         {
           "repo": "wasm-bindgen/wasm-bindgen",

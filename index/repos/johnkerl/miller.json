@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 33,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 25,
+    "grade": "F",
+    "label": "Anthropic-Native",
     "penalties": {
       "attribution": 59,
       "direct_deps": 0,
-      "transitive_deps": 1,
+      "transitive_deps": 32,
       "references": 19,
       "intrinsic_total": 67,
-      "total": 67
+      "total": 75
     },
     "reasons": [
       "40/200 recent commits (20.0%) Claude-authored/co-authored",
       "85/1369 merged PRs (6.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo golang/oauth2 (score 98/100 via golang.org/x/oauth2, depth 2)",
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (CONTRIBUTING.md)"
     ]
@@ -281,6 +281,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 32.0
+        },
         {
           "repo": "golang/oauth2",
           "ecosystem": "go",

@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 58,
+    "score": 44,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 14,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 32,
       "references": 32,
       "intrinsic_total": 42,
-      "total": 42
+      "total": 56
     },
     "reasons": [
       "6/200 recent commits (3.0%) Claude-authored/co-authored",
       "6/1183 merged PRs (0.5%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo klauspost/compress (score 36/100 via github.com/klauspost/compress, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude.yml)"
     ]
@@ -105,7 +106,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "klauspost/compress",
+          "ecosystem": "go",
+          "package": "github.com/klauspost/compress",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 36,
+          "upstream_intrinsic_penalty": 64,
+          "penalty_added": 32.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
