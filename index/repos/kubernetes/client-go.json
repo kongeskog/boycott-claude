@@ -18,20 +18,20 @@
     }
   ],
   "scores": {
-    "score": 94,
+    "score": 92,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 5,
       "direct_deps": 0,
-      "transitive_deps": 1,
+      "transitive_deps": 4,
       "references": 0,
       "intrinsic_total": 5,
-      "total": 6
+      "total": 8
     },
     "reasons": [
       "2 historical commit(s) with Claude attribution",
-      "Depends on lower-scoring indexed repo golang/oauth2 (score 98/100 via golang.org/x/oauth2, depth 1)"
+      "Depends on lower-scoring indexed repo uber-go/goleak (score 93/100 via go.uber.org/goleak, depth 1)"
     ]
   },
   "evidence": {
@@ -302,6 +302,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "uber-go/goleak",
+          "ecosystem": "go",
+          "package": "go.uber.org/goleak",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        },
         {
           "repo": "golang/oauth2",
           "ecosystem": "go",

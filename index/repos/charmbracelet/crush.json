@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 51,
+    "score": 48,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 59,
+      "transitive_deps": 63,
       "references": 6,
       "intrinsic_total": 40,
-      "total": 49
+      "total": 52
     },
     "reasons": [
       "6/1780 merged PRs (0.3%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (github.com/anthropics/anthropic-sdk-go, depth 2, runtime): com.github.charmbracelet/crush -> charm.land/fantasy -> github.com/anthropics/anthropic-sdk-go",
-      "Depends on lower-scoring indexed repo yetone/magpie (score 66/100 via gopkg.in/yaml.v3, depth 1)",
+      "Depends on lower-scoring indexed repo modelcontextprotocol/go-sdk (score 58/100 via github.com/modelcontextprotocol/go-sdk, depth 1)",
       "Claude/Anthropic references in docs/README (AGENTS.md, README.md)"
     ]
   },
@@ -1118,6 +1118,16 @@
       ],
       "upstream_index_hits": [
         {
+          "repo": "modelcontextprotocol/go-sdk",
+          "ecosystem": "go",
+          "package": "github.com/modelcontextprotocol/go-sdk",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 21.0
+        },
+        {
           "repo": "yetone/magpie",
           "ecosystem": "go",
           "package": "gopkg.in/yaml.v3",
@@ -1161,6 +1171,16 @@
           "repo": "charmbracelet/bubbletea",
           "ecosystem": "go",
           "package": "charm.land/bubbletea/v2",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        },
+        {
+          "repo": "uber-go/goleak",
+          "ecosystem": "go",
+          "package": "go.uber.org/goleak",
           "depth": 1,
           "scope": "runtime",
           "upstream_score": 93,

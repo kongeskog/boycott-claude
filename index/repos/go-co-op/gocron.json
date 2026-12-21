@@ -22,19 +22,20 @@
     }
   ],
   "scores": {
-    "score": 97,
+    "score": 94,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 4,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 3
+      "total": 6
     },
     "reasons": [
-      "5/489 merged PRs (1.0%) cite Claude Code or claude[bot]"
+      "5/489 merged PRs (1.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo uber-go/goleak (score 93/100 via go.uber.org/goleak, depth 1)"
     ]
   },
   "evidence": {
@@ -130,7 +131,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "uber-go/goleak",
+          "ecosystem": "go",
+          "package": "go.uber.org/goleak",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
