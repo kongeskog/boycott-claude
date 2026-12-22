@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 35,
+    "score": 34,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 65,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 5,
       "references": 0,
       "intrinsic_total": 65,
-      "total": 65
+      "total": 66
     },
     "reasons": [
       "44/200 recent commits (22.0%) Claude-authored/co-authored",
-      "19/202 merged PRs (9.4%) cite Claude Code or claude[bot]"
+      "19/202 merged PRs (9.4%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo benoitc/gunicorn (score 63/100 via gunicorn, depth 1)"
     ]
   },
   "evidence": {
@@ -254,7 +255,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "benoitc/gunicorn",
+          "ecosystem": "pypi",
+          "package": "gunicorn",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 63,
+          "upstream_intrinsic_penalty": 37,
+          "penalty_added": 4.62
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
