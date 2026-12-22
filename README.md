@@ -147,6 +147,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/airbnb/lottie-web.json) |
 | **100/100** | `A` (Clean) | [ajv-validator/ajv](https://github.com/ajv-validator/ajv) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ajv-validator/ajv.json) |
 | **100/100** | `A` (Clean) | [akavel/up](https://github.com/akavel/up) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/akavel/up.json) |
+| **100/100** | `A` (Clean) | [AlessandroZ/LaZagne](https://github.com/AlessandroZ/LaZagne) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alessandroz/lazagne.json) |
 | **100/100** | `A` (Clean) | [alyssaxuu/flowy](https://github.com/alyssaxuu/flowy) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alyssaxuu/flowy.json) |
 | **100/100** | `A` (Clean) | [alyssaxuu/omni](https://github.com/alyssaxuu/omni) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/alyssaxuu/omni.json) |
 | **100/100** | `A` (Clean) | [amfe/lib-flexible](https://github.com/amfe/lib-flexible) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/amfe/lib-flexible.json) |
@@ -154,9 +155,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [andlabs/ui](https://github.com/andlabs/ui) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andlabs/ui.json) |
 | **100/100** | `A` (Clean) | [anordal/shellharden](https://github.com/anordal/shellharden) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/anordal/shellharden.json) |
 | **100/100** | `A` (Clean) | [answershuto/learnVue](https://github.com/answershuto/learnVue) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/answershuto/learnvue.json) |
-| **100/100** | `A` (Clean) | [apprenticeharper/DeDRM_tools](https://github.com/apprenticeharper/DeDRM_tools) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/apprenticeharper/dedrm_tools.json) |
 
-See all **4338** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **4363** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
