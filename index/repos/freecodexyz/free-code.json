@@ -1,0 +1,772 @@
+{
+  "repo": "freecodexyz/free-code",
+  "url": "https://github.com/freecodexyz/free-code",
+  "scored_at": "2026-12-23T23:03:44Z",
+  "description": "The free build of Claude Code. All telemetry removed, security-prompt guardrails stripped, all experimental features enabled.",
+  "primary_language": "TypeScript",
+  "stars": 8861,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "npm"
+  ],
+  "categories": [],
+  "published_packages": [],
+  "scores": {
+    "score": 0,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 90,
+      "direct_deps": 90,
+      "transitive_deps": 62,
+      "references": 19,
+      "intrinsic_total": 99,
+      "total": 100
+    },
+    "reasons": [
+      "21/53 recent commits (39.6%) Claude-authored/co-authored",
+      "2/5 merged PRs (40.0%) cite Claude Code or claude[bot]",
+      "Required runtime Anthropic SDK dependency: @anthropic-ai/bedrock-sdk, @anthropic-ai/claude-agent-sdk, @anthropic-ai/foundry-sdk, @anthropic-ai/mcpb",
+      "Depends on lower-scoring indexed repo anthropics/anthropic-sdk-typescript (score 0/100 via @anthropic-ai/sdk, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "freecodexyz",
+      "recent_commits_sampled": 53,
+      "recent_claude_commits": 21,
+      "recent_claude_commit_ratio": 0.3962,
+      "recent_claude_commit_shas": [
+        "b489664af2eb",
+        "637d7a9cd83c",
+        "7631c6288e2a",
+        "ce8298b6dbc8",
+        "f97ed1c0ec6d",
+        "99e2e93f05d0",
+        "8b96ee50ea4a",
+        "728692fe09aa",
+        "973aa9944d34",
+        "457de17f9c36"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 53,
+      "all_time_claude_commits": 21,
+      "total_merged_prs": 5,
+      "merged_claude_prs": 2,
+      "merged_claude_pr_ratio": 0.4,
+      "top_contributors_total_commits": 52,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "package.json"
+      ],
+      "required_packages": [
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/bedrock-sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.26.4"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.2.87"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/foundry-sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.2.3"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/mcpb",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^2.1.2"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sandbox-runtime",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.0.44"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.80.0"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/vertex-sdk",
+          "tier": "core_sdk",
+          "scope": "required",
+          "manifest_path": "package.json",
+          "version": "^0.14.4"
+        }
+      ],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "none",
+      "total_dependencies_seen": 96,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@alcalzone/ansi-tokenize",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/bedrock-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/claude-agent-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/foundry-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/mcpb",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sandbox-runtime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@anthropic-ai/vertex-sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@aws-sdk/client-bedrock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@aws-sdk/client-bedrock-runtime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@aws-sdk/client-sts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@aws-sdk/credential-provider-node",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@aws-sdk/credential-providers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@azure/identity",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@commander-js/extra-typings",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@growthbook/growthbook",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@modelcontextprotocol/sdk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/api-logs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-logs-otlp-grpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-logs-otlp-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-logs-otlp-proto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-metrics-otlp-grpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-metrics-otlp-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-metrics-otlp-proto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-prometheus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-trace-otlp-grpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-trace-otlp-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/exporter-trace-otlp-proto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/resources",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-logs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-metrics",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/sdk-trace-base",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@opentelemetry/semantic-conventions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@smithy/core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@smithy/node-http-handler",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@types/bun",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ajv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "asciichart",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "auto-bind",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "axios",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "bidi-js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cacache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chalk",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "chokidar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cli-boxes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "cli-highlight",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "code-excerpt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "diff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "emoji-regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "env-paths",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "execa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fflate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "figures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "fuse.js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "get-east-asian-width",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "google-auth-library",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "highlight.js",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "https-proxy-agent",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ignore",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "indent-string",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ink",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "jsonc-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lodash-es",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "lru-cache",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "marked",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "p-map",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "picomatch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "plist",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "proper-lockfile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "qrcode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "react-reconciler",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "semver",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "sharp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "shell-quote",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "signal-exit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "stack-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "strip-ansi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "supports-hyperlinks",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tree-kill",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "turndown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "type-fest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "typescript",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "undici",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "usehooks-ts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vscode-jsonrpc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vscode-languageserver-protocol",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "vscode-languageserver-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "wrap-ansi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "ws",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "xss",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "xxhash-wasm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zod",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "ecosystem": "npm",
+          "package": "@anthropic-ai/sdk",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 0,
+          "upstream_intrinsic_penalty": 100,
+          "penalty_added": 50.0
+        },
+        {
+          "repo": "colinhacks/zod",
+          "ecosystem": "npm",
+          "package": "zod",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 46,
+          "upstream_intrinsic_penalty": 54,
+          "penalty_added": 27.0
+        },
+        {
+          "repo": "markedjs/marked",
+          "ecosystem": "npm",
+          "package": "marked",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 10.5
+        },
+        {
+          "repo": "nodejs/undici",
+          "ecosystem": "npm",
+          "package": "undici",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 80,
+          "upstream_intrinsic_penalty": 20,
+          "penalty_added": 10.0
+        },
+        {
+          "repo": "axios/axios",
+          "ecosystem": "npm",
+          "package": "axios",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
+          "repo": "highlightjs/highlight.js",
+          "ecosystem": "npm",
+          "package": "highlight.js",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
+          "repo": "krisk/Fuse",
+          "ecosystem": "npm",
+          "package": "fuse.js",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "vadimdemedes/ink",
+          "ecosystem": "npm",
+          "package": "ink",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "mixmark-io/turndown",
+          "ecosystem": "npm",
+          "package": "turndown",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
+        },
+        {
+          "repo": "websockets/ws",
+          "ecosystem": "npm",
+          "package": "ws",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "kpdecker/jsdiff",
+          "ecosystem": "npm",
+          "package": "diff",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 2.0
+        },
+        {
+          "repo": "sindresorhus/type-fest",
+          "ecosystem": "npm",
+          "package": "type-fest",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "ANTHROPIC_API_KEY",
+            "Anthropic",
+            "Claude Code",
+            "anthropic",
+            "anthropic.com",
+            "claude-code",
+            "claude-haiku",
+            "claude-opus",
+            "claude-sonnet"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
