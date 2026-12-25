@@ -42,21 +42,21 @@
     }
   ],
   "scores": {
-    "score": 53,
-    "grade": "D",
-    "label": "Heavy",
+    "score": 70,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 9,
       "direct_deps": 0,
-      "transitive_deps": 42,
+      "transitive_deps": 13,
       "references": 15,
       "intrinsic_total": 23,
-      "total": 47
+      "total": 30
     },
     "reasons": [
       "3/200 recent commits (1.5%) Claude-authored/co-authored",
       "3/379 merged PRs (0.8%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo kvcache-ai/AgentENV (score 23/100 via shell-util, depth 1)",
+      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 2)",
       "CLAUDE.md instruction file present (CLAUDE.md)"
     ]
   },
@@ -1665,16 +1665,6 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
-          "repo": "kvcache-ai/AgentENV",
-          "ecosystem": "cargo",
-          "package": "shell-util",
-          "depth": 1,
-          "scope": "runtime",
-          "upstream_score": 23,
-          "upstream_intrinsic_penalty": 77,
-          "penalty_added": 38.5
-        },
-        {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
           "package": "js-sys",
@@ -1683,6 +1673,16 @@
           "upstream_score": 58,
           "upstream_intrinsic_penalty": 42,
           "penalty_added": 10.5
+        },
+        {
+          "repo": "glzr-io/zebar",
+          "ecosystem": "cargo",
+          "package": "shell-util",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
         },
         {
           "repo": "serde-rs/json",
