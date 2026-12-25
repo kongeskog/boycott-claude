@@ -28,21 +28,21 @@
     }
   ],
   "scores": {
-    "score": 7,
+    "score": 5,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 82,
       "direct_deps": 0,
-      "transitive_deps": 39,
+      "transitive_deps": 60,
       "references": 45,
       "intrinsic_total": 90,
-      "total": 93
+      "total": 95
     },
     "reasons": [
       "120/200 recent commits (60.0%) Claude-authored/co-authored",
       "1048/26408 merged PRs (4.0%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo apache/arrow-rs (score 45/100 via arrow, depth 1)",
+      "Depends on lower-scoring indexed repo TimelyDataflow/differential-dataflow (score 9/100 via differential-dataflow, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, console/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude.yml)",
@@ -3373,6 +3373,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "TimelyDataflow/differential-dataflow",
+          "ecosystem": "cargo",
+          "package": "differential-dataflow",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 9,
+          "upstream_intrinsic_penalty": 91,
+          "penalty_added": 45.5
+        },
+        {
           "repo": "apache/arrow-rs",
           "ecosystem": "cargo",
           "package": "arrow",
@@ -3391,16 +3401,6 @@
           "upstream_score": 62,
           "upstream_intrinsic_penalty": 38,
           "penalty_added": 19.0
-        },
-        {
-          "repo": "pathwaycom/pathway",
-          "ecosystem": "cargo",
-          "package": "differential-dataflow",
-          "depth": 1,
-          "scope": "runtime",
-          "upstream_score": 65,
-          "upstream_intrinsic_penalty": 35,
-          "penalty_added": 17.5
         },
         {
           "repo": "foundry-rs/foundry",
