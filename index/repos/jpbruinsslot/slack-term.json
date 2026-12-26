@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 99,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 78,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 1,
+      "transitive_deps": 30,
       "references": 0,
       "intrinsic_total": 0,
-      "total": 1
+      "total": 22
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo gorilla/websocket (score 98/100 via github.com/gorilla/websocket, depth 2)"
+      "Depends on lower-scoring indexed repo slack-go/slack (score 40/100 via github.com/slack-go/slack, depth 1)"
     ]
   },
   "evidence": {
@@ -156,6 +156,16 @@
       ],
       "sdk_hits": [],
       "upstream_index_hits": [
+        {
+          "repo": "slack-go/slack",
+          "ecosystem": "go",
+          "package": "github.com/slack-go/slack",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 40,
+          "upstream_intrinsic_penalty": 60,
+          "penalty_added": 30.0
+        },
         {
           "repo": "gorilla/websocket",
           "ecosystem": "go",
