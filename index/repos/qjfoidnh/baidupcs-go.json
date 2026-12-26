@@ -18,20 +18,21 @@
     }
   ],
   "scores": {
-    "score": 87,
-    "grade": "B",
-    "label": "Minimal",
+    "score": 84,
+    "grade": "C",
+    "label": "Moderate",
     "penalties": {
       "attribution": 13,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 4,
       "references": 0,
       "intrinsic_total": 13,
-      "total": 13
+      "total": 16
     },
     "reasons": [
       "1/198 recent commits (0.5%) Claude-authored/co-authored",
-      "1/31 merged PRs (3.2%) cite Claude Code or claude[bot]"
+      "1/31 merged PRs (3.2%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo olekukonko/tablewriter (score 92/100 via github.com/olekukonko/tablewriter, depth 1)"
     ]
   },
   "evidence": {
@@ -243,7 +244,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "olekukonko/tablewriter",
+          "ecosystem": "go",
+          "package": "github.com/olekukonko/tablewriter",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 92,
+          "upstream_intrinsic_penalty": 8,
+          "penalty_added": 4.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
