@@ -82,21 +82,21 @@
     }
   ],
   "scores": {
-    "score": 69,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 59,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 36,
+      "transitive_deps": 50,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 31
+      "total": 41
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
       "1/1022 merged PRs (0.1%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo gyscos/cursive (score 48/100 via cursive, depth 1)"
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)"
     ]
   },
   "evidence": {
@@ -2397,6 +2397,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "gyscos/cursive",
           "ecosystem": "cargo",
           "package": "cursive",
@@ -2560,6 +2570,16 @@
           "repo": "pest-parser/pest",
           "ecosystem": "cargo",
           "package": "pest",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

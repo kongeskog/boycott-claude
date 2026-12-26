@@ -27,20 +27,20 @@
     }
   ],
   "scores": {
-    "score": 40,
+    "score": 31,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 15,
       "direct_deps": 0,
-      "transitive_deps": 20,
+      "transitive_deps": 45,
       "references": 45,
       "intrinsic_total": 53,
-      "total": 60
+      "total": 69
     },
     "reasons": [
       "65 historical commit(s) with Claude attribution",
-      "Depends on lower-scoring indexed repo webpack/webpack (score 43/100 via webpack, depth 2)",
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)",
       ".claude/ directory present (25 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, benchmarks/octane/richards-typed/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/claude-issue-triage.yml)",
@@ -2093,6 +2093,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "webpack/webpack",
           "ecosystem": "npm",
           "package": "webpack",
@@ -2211,6 +2221,16 @@
           "upstream_score": 94,
           "upstream_intrinsic_penalty": 6,
           "penalty_added": 1.5
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
         }
       ]
     },

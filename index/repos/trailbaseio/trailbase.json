@@ -107,20 +107,20 @@
     }
   ],
   "scores": {
-    "score": 75,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 54,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 8,
       "direct_deps": 0,
-      "transitive_deps": 25,
+      "transitive_deps": 55,
       "references": 0,
       "intrinsic_total": 8,
-      "total": 25
+      "total": 46
     },
     "reasons": [
       "1/36 merged PRs (2.8%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo GreptimeTeam/greptimedb (score 64/100 via object-store, depth 1)"
+      "Depends on lower-scoring indexed repo cargo-bins/cargo-binstall (score 10/100 via normalize-path, depth 1)"
     ]
   },
   "evidence": {
@@ -3021,6 +3021,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "cargo-bins/cargo-binstall",
+          "ecosystem": "cargo",
+          "package": "normalize-path",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 45.0
+        },
+        {
           "repo": "GreptimeTeam/greptimedb",
           "ecosystem": "cargo",
           "package": "object-store",
@@ -3199,6 +3209,16 @@
           "upstream_score": 98,
           "upstream_intrinsic_penalty": 2,
           "penalty_added": 1.0
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
         },
         {
           "repo": "tokio-rs/mio",

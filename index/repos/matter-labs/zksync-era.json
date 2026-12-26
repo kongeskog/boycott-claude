@@ -27,21 +27,21 @@
     }
   ],
   "scores": {
-    "score": 28,
+    "score": 21,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 58,
       "direct_deps": 0,
-      "transitive_deps": 16,
+      "transitive_deps": 43,
       "references": 25,
       "intrinsic_total": 68,
-      "total": 72
+      "total": 79
     },
     "reasons": [
       "50/200 recent commits (25.0%) Claude-authored/co-authored",
       "38/3533 merged PRs (1.1%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)",
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/ai-security-review.yaml)"
     ]
@@ -3354,6 +3354,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "foundry-rs/foundry",
           "ecosystem": "cargo",
           "package": "cast",
@@ -3502,6 +3512,16 @@
           "upstream_score": 98,
           "upstream_intrinsic_penalty": 2,
           "penalty_added": 1.0
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
         }
       ]
     },

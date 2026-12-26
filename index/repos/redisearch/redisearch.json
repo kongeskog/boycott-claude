@@ -23,21 +23,21 @@
     }
   ],
   "scores": {
-    "score": 13,
+    "score": 11,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 69,
       "direct_deps": 0,
-      "transitive_deps": 34,
+      "transitive_deps": 50,
       "references": 45,
       "intrinsic_total": 83,
-      "total": 87
+      "total": 89
     },
     "reasons": [
       "59/200 recent commits (29.5%) Claude-authored/co-authored",
       "615/9256 merged PRs (6.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo redis/redis-py (score 55/100 via redis, depth 1)",
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)",
       ".claude/ directory present (6 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "CI workflow uses Claude action/CLI (.github/workflows/event-review-tier.yml, .github/workflows/event-thermos-review.yml)",
@@ -2394,6 +2394,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "redis/redis-py",
           "ecosystem": "pypi",
           "package": "redis",
@@ -2507,6 +2517,16 @@
           "repo": "networkx/networkx",
           "ecosystem": "pypi",
           "package": "networkx",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 1,
           "scope": "runtime",
           "upstream_score": 97,

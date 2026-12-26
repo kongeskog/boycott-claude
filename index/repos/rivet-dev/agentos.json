@@ -91,22 +91,22 @@
     }
   ],
   "scores": {
-    "score": 16,
+    "score": 15,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 56,
       "direct_deps": 0,
-      "transitive_deps": 61,
+      "transitive_deps": 66,
       "references": 34,
       "intrinsic_total": 82,
-      "total": 84
+      "total": 85
     },
     "reasons": [
       "39/200 recent commits (19.5%) Claude-authored/co-authored",
       "41/911 merged PRs (4.5%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@ai-sdk/anthropic, depth 3, runtime): com.github.rivet-dev/agentos -> @browserbasehq/browse-cli -> @browserbasehq/stagehand -> @ai-sdk/anthropic",
-      "Depends on lower-scoring indexed repo denoland/rusty_v8 (score 72/100 via v8, depth 1)",
+      "Depends on lower-scoring indexed repo cargo-bins/cargo-binstall (score 10/100 via normalize-path, depth 2)",
       ".claude/ directory present (12 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, archive/browser/crates/native-sidecar-browser/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
@@ -2769,6 +2769,16 @@
       ],
       "upstream_index_hits": [
         {
+          "repo": "cargo-bins/cargo-binstall",
+          "ecosystem": "cargo",
+          "package": "normalize-path",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 22.5
+        },
+        {
           "repo": "denoland/rusty_v8",
           "ecosystem": "cargo",
           "package": "v8",
@@ -2962,6 +2972,16 @@
           "repo": "hyperium/hyper",
           "ecosystem": "cargo",
           "package": "hyper",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

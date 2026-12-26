@@ -108,20 +108,20 @@
     }
   ],
   "scores": {
-    "score": 56,
+    "score": 43,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 17,
+      "transitive_deps": 44,
       "references": 34,
       "intrinsic_total": 36,
-      "total": 44
+      "total": 57
     },
     "reasons": [
       "5/1337 merged PRs (0.4%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)",
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md)",
       "Claude/Anthropic references in docs/README (AGENTS.md)"
@@ -2650,6 +2650,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "foundry-rs/foundry",
           "ecosystem": "cargo",
           "package": "cast",
@@ -2763,6 +2773,16 @@
           "repo": "anomalyco/hex",
           "ecosystem": "cargo",
           "package": "hex",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

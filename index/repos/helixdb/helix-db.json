@@ -85,20 +85,20 @@
     }
   ],
   "scores": {
-    "score": 60,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 49,
+    "grade": "D",
+    "label": "Heavy",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 32,
+      "transitive_deps": 50,
       "references": 19,
       "intrinsic_total": 21,
-      "total": 40
+      "total": 51
     },
     "reasons": [
       "2/780 merged PRs (0.3%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo apache/datafusion-sqlparser-rs (score 60/100 via sqlparser, depth 1)",
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)",
       "CLAUDE.md instruction file present (CLAUDE.md, crates/cli/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
@@ -2742,6 +2742,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "apache/datafusion-sqlparser-rs",
           "ecosystem": "cargo",
           "package": "sqlparser",
@@ -2965,6 +2975,16 @@
           "repo": "pest-parser/pest",
           "ecosystem": "cargo",
           "package": "pest",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

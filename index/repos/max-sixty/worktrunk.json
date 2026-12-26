@@ -18,21 +18,21 @@
     }
   ],
   "scores": {
-    "score": 17,
+    "score": 12,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 64,
       "direct_deps": 0,
-      "transitive_deps": 19,
+      "transitive_deps": 53,
       "references": 45,
       "intrinsic_total": 80,
-      "total": 83
+      "total": 88
     },
     "reasons": [
       "14/200 recent commits (7.0%) Claude-authored/co-authored",
       "1049/3906 merged PRs (26.9%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)",
+      "Depends on lower-scoring indexed repo cargo-bins/cargo-binstall (score 10/100 via normalize-path, depth 1)",
       ".claude/ directory present (17 path(s))",
       "CI workflow uses Claude action/CLI (max-sixty/tend/claude)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/tend-mention.yaml, .github/workflows/tend-nightly.yaml)",
@@ -2512,6 +2512,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "cargo-bins/cargo-binstall",
+          "ecosystem": "cargo",
+          "package": "normalize-path",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 10,
+          "upstream_intrinsic_penalty": 90,
+          "penalty_added": 45.0
+        },
+        {
           "repo": "foundry-rs/foundry",
           "ecosystem": "cargo",
           "package": "cast",
@@ -2655,6 +2665,16 @@
           "repo": "pest-parser/pest",
           "ecosystem": "cargo",
           "package": "pest",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

@@ -31,21 +31,21 @@
     }
   ],
   "scores": {
-    "score": 35,
+    "score": 30,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 14,
       "direct_deps": 0,
-      "transitive_deps": 40,
+      "transitive_deps": 53,
       "references": 42,
       "intrinsic_total": 50,
-      "total": 65
+      "total": 70
     },
     "reasons": [
       "4/200 recent commits (2.0%) Claude-authored/co-authored",
       "132/4903 merged PRs (2.7%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo apache/arrow-rs (score 45/100 via arrow, depth 1)",
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)",
       ".claude/ directory present (4 path(s))",
       "CI workflow uses Claude action/CLI (max-sixty/tend/claude)",
       "CI workflow references Anthropic/Claude secret (.github/workflows/tend-mention.yaml, .github/workflows/tend-nightly.yaml)"
@@ -2486,6 +2486,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "apache/arrow-rs",
           "ecosystem": "cargo",
           "package": "arrow",
@@ -2609,6 +2619,16 @@
           "repo": "anomalyco/hex",
           "ecosystem": "cargo",
           "package": "hex",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

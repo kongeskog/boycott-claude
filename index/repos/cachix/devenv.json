@@ -90,21 +90,21 @@
     }
   ],
   "scores": {
-    "score": 53,
+    "score": 44,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 31,
       "direct_deps": 0,
-      "transitive_deps": 31,
+      "transitive_deps": 48,
       "references": 0,
       "intrinsic_total": 31,
-      "total": 47
+      "total": 56
     },
     "reasons": [
       "9/200 recent commits (4.5%) Claude-authored/co-authored",
       "89/1430 merged PRs (6.2%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo vercel/turborepo (score 55/100 via libghostty-vt-sys, depth 1)"
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)"
     ]
   },
   "evidence": {
@@ -2871,6 +2871,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "vercel/turborepo",
           "ecosystem": "cargo",
           "package": "libghostty-vt-sys",
@@ -3074,6 +3084,16 @@
           "repo": "kube-rs/kube",
           "ecosystem": "cargo",
           "package": "kube",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,

@@ -13,20 +13,20 @@
   "categories": [],
   "published_packages": [],
   "scores": {
-    "score": 10,
+    "score": 8,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 84,
       "direct_deps": 0,
-      "transitive_deps": 4,
+      "transitive_deps": 38,
       "references": 34,
       "intrinsic_total": 89,
-      "total": 90
+      "total": 92
     },
     "reasons": [
       "198/200 recent commits (99.0%) Claude-authored/co-authored",
-      "Depends on lower-scoring indexed repo serde-rs/json (score 94/100 via serde-json, depth 1)",
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)",
       ".claude/ directory present (9 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, build-support/compilers-codegen/CLAUDE.md)",
       "Claude/Anthropic references in docs/README (CONTRIBUTING.md, README.md)"
@@ -742,6 +742,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "serde-rs/json",
           "ecosystem": "cargo",
           "package": "serde-json",
@@ -770,6 +780,16 @@
           "upstream_score": 94,
           "upstream_intrinsic_penalty": 6,
           "penalty_added": 1.5
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
         },
         {
           "repo": "rust-lang/miri",

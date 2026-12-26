@@ -110,20 +110,20 @@
     }
   ],
   "scores": {
-    "score": 77,
+    "score": 64,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 27,
+      "transitive_deps": 46,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 23
+      "total": 36
     },
     "reasons": [
       "1 historical commit(s) with Claude attribution",
-      "Depends on lower-scoring indexed repo wasm-bindgen/wasm-bindgen (score 58/100 via js-sys, depth 1)"
+      "Depends on lower-scoring indexed repo mitsuhiko/insta (score 27/100 via insta, depth 1)"
     ]
   },
   "evidence": {
@@ -2804,6 +2804,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "mitsuhiko/insta",
+          "ecosystem": "cargo",
+          "package": "insta",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 27,
+          "upstream_intrinsic_penalty": 73,
+          "penalty_added": 36.5
+        },
+        {
           "repo": "wasm-bindgen/wasm-bindgen",
           "ecosystem": "cargo",
           "package": "js-sys",
@@ -2997,6 +3007,16 @@
           "repo": "pest-parser/pest",
           "ecosystem": "cargo",
           "package": "pest",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
           "depth": 2,
           "scope": "runtime",
           "upstream_score": 97,
