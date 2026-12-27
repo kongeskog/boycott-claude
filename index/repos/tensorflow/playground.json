@@ -13,19 +13,20 @@
   "categories": [],
   "published_packages": [],
   "scores": {
-    "score": 43,
+    "score": 38,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 57,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 14,
       "references": 0,
       "intrinsic_total": 57,
-      "total": 57
+      "total": 62
     },
     "reasons": [
-      "Anthropic staff contributor(s) (dsmilkov; 30.7% commit share)"
+      "Anthropic staff contributor(s) (dsmilkov; 30.7% commit share)",
+      "Depends on lower-scoring indexed repo isaacs/node-glob (score 45/100 via glob, depth 2)"
     ]
   },
   "evidence": {
@@ -318,7 +319,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "isaacs/node-glob",
+          "ecosystem": "npm",
+          "package": "glob",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 45,
+          "upstream_intrinsic_penalty": 55,
+          "penalty_added": 13.75
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],

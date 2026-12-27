@@ -13,22 +13,22 @@
   "categories": [],
   "published_packages": [],
   "scores": {
-    "score": 39,
+    "score": 36,
     "grade": "D",
     "label": "Heavy",
     "penalties": {
       "attribution": 3,
       "direct_deps": 10,
-      "transitive_deps": 70,
+      "transitive_deps": 75,
       "references": 5,
       "intrinsic_total": 54,
-      "total": 61
+      "total": 64
     },
     "reasons": [
       "2/1447 merged PRs (0.1%) cite Claude Code or claude[bot]",
       "Dev/test Anthropic dependency: @anthropic-ai/claude-code",
       "Transitive Anthropic SDK (@anthropic-ai/claude-code-linux-x64-musl, depth 2, runtime): com.github.GoogleChrome/modern-web-guidance-src -> @anthropic-ai/claude-code -> @anthropic-ai/claude-code-linux-x64-musl",
-      "Depends on lower-scoring indexed repo react/react (score 34/100 via react-dom, depth 2)",
+      "Depends on lower-scoring indexed repo isaacs/node-glob (score 45/100 via glob, depth 1)",
       "Claude/Anthropic references in docs/README (README.md)"
     ]
   },
@@ -1341,6 +1341,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "isaacs/node-glob",
+          "ecosystem": "npm",
+          "package": "glob",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 45,
+          "upstream_intrinsic_penalty": 55,
+          "penalty_added": 27.5
+        },
         {
           "repo": "react/react",
           "ecosystem": "npm",

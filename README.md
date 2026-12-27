@@ -135,7 +135,6 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/521xueweihan/github520.json) |
 | **100/100** | `A` (Clean) | [99designs/aws-vault](https://github.com/99designs/aws-vault) | go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/99designs/aws-vault.json) |
 | **100/100** | `A` (Clean) | [adam-golab/react-developer-roadmap](https://github.com/adam-golab/react-developer-roadmap) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-golab/react-developer-roadmap.json) |
-| **100/100** | `A` (Clean) | [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adam-p/markdown-here.json) |
 | **100/100** | `A` (Clean) | [adamwdraper/Numeral-js](https://github.com/adamwdraper/Numeral-js) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adamwdraper/numeral-js.json) |
 | **100/100** | `A` (Clean) | [adobe-fonts/source-han-sans](https://github.com/adobe-fonts/source-han-sans) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adobe-fonts/source-han-sans.json) |
 | **100/100** | `A` (Clean) | [adobe-webplatform/Snap.svg](https://github.com/adobe-webplatform/Snap.svg) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adobe-webplatform/snap.svg.json) |
@@ -155,8 +154,9 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [andkret/Cookbook](https://github.com/andkret/Cookbook) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andkret/cookbook.json) |
 | **100/100** | `A` (Clean) | [andlabs/ui](https://github.com/andlabs/ui) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andlabs/ui.json) |
 | **100/100** | `A` (Clean) | [anordal/shellharden](https://github.com/anordal/shellharden) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/anordal/shellharden.json) |
+| **100/100** | `A` (Clean) | [answershuto/learnVue](https://github.com/answershuto/learnVue) | JavaScript | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/answershuto/learnvue.json) |
 
-See all **4888** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **4913** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
