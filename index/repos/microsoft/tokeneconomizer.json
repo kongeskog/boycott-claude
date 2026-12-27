@@ -1,0 +1,213 @@
+{
+  "repo": "microsoft/TokenEconomizer",
+  "url": "https://github.com/microsoft/TokenEconomizer",
+  "scored_at": "2026-12-27T16:19:06Z",
+  "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+  "primary_language": "Python",
+  "stars": 9731,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "npm",
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "pypi",
+      "name": "tokeneconomizer"
+    }
+  ],
+  "scores": {
+    "score": 10,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 77,
+      "direct_deps": 0,
+      "transitive_deps": 36,
+      "references": 43,
+      "intrinsic_total": 87,
+      "total": 90
+    },
+    "reasons": [
+      "51/200 recent commits (25.5%) Claude-authored/co-authored",
+      "41/195 merged PRs (21.0%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo pytest-dev/pytest (score 33/100 via pytest, depth 1)",
+      "CLAUDE.md instruction file present (CLAUDE.md)",
+      "CI workflow uses Claude action/CLI (.github/workflows/scout-implement.lock.yml, .github/workflows/scout-replan.lock.yml)",
+      "CI workflow references Anthropic/Claude secret (.github/workflows/scout-implement.lock.yml, .github/workflows/scout-replan.lock.yml)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "microsoft",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 51,
+      "recent_claude_commit_ratio": 0.255,
+      "recent_claude_commit_shas": [
+        "d1181de600b5",
+        "393e784bf456",
+        "febb8545b001",
+        "f5d32edb82a4",
+        "29eb4525dbce",
+        "160009d65761",
+        "7d72da5fe306",
+        "3f87b99525b3",
+        "d53e9ad76503",
+        "14eeb5fcd3be"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 609,
+      "all_time_claude_commits": 136,
+      "total_merged_prs": 195,
+      "merged_claude_prs": 41,
+      "merged_claude_pr_ratio": 0.2103,
+      "top_contributors_total_commits": 534,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "package.json",
+        "pyproject.toml",
+        "experiments/requirements.txt",
+        "plugin/package.json",
+        "plugin/dsh/package.json"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 4,
+      "direct_dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@earendil-works/pi-coding-agent",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "aider-chat",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "pytest",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "setuptools",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "pytest-dev/pytest",
+          "ecosystem": "pypi",
+          "package": "pytest",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 33,
+          "upstream_intrinsic_penalty": 67,
+          "penalty_added": 33.5
+        },
+        {
+          "repo": "earendil-works/pi",
+          "ecosystem": "npm",
+          "package": "@earendil-works/pi-coding-agent",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 18,
+          "upstream_intrinsic_penalty": 82,
+          "penalty_added": 10.25
+        },
+        {
+          "repo": "Aider-AI/aider",
+          "ecosystem": "pypi",
+          "package": "aider-chat",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 92,
+          "upstream_intrinsic_penalty": 8,
+          "penalty_added": 1.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [
+        "CLAUDE.md"
+      ],
+      "mcp_config_hits": [],
+      "workflow_hits": [
+        {
+          "path": ".github/workflows/scout-implement.lock.yml",
+          "matches": [
+            "Claude Code",
+            "@anthropic-ai/claude-code",
+            "claude --print",
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/scout-replan.lock.yml",
+          "matches": [
+            "Claude Code",
+            "@anthropic-ai/claude-code",
+            "claude --print",
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/scout.lock.yml",
+          "matches": [
+            "Claude Code",
+            "@anthropic-ai/claude-code",
+            "claude --print",
+            "ANTHROPIC_API_KEY"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": true
+        },
+        {
+          "path": ".github/workflows/tests.yml",
+          "matches": [
+            "Claude Code"
+          ],
+          "uses_claude_action": true,
+          "uses_anthropic_secret": false
+        }
+      ],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            ".claude/",
+            "Claude\nCode",
+            "Claude Code"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
