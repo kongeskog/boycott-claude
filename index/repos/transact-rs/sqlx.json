@@ -46,20 +46,20 @@
     }
   ],
   "scores": {
-    "score": 81,
-    "grade": "C",
-    "label": "Moderate",
+    "score": 92,
+    "grade": "B",
+    "label": "Minimal",
     "penalties": {
       "attribution": 3,
       "direct_deps": 0,
-      "transitive_deps": 22,
+      "transitive_deps": 7,
       "references": 0,
       "intrinsic_total": 3,
-      "total": 19
+      "total": 8
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
-      "Depends on lower-scoring indexed repo spiceai/spiceai (score 62/100 via backoff, depth 1)"
+      "Depends on lower-scoring indexed repo crossbeam-rs/crossbeam (score 91/100 via crossbeam-queue, depth 1)"
     ]
   },
   "evidence": {
@@ -1186,16 +1186,6 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
-          "repo": "spiceai/spiceai",
-          "ecosystem": "cargo",
-          "package": "backoff",
-          "depth": 1,
-          "scope": "runtime",
-          "upstream_score": 62,
-          "upstream_intrinsic_penalty": 38,
-          "penalty_added": 19.0
-        },
-        {
           "repo": "crossbeam-rs/crossbeam",
           "ecosystem": "cargo",
           "package": "crossbeam-queue",
@@ -1204,6 +1194,16 @@
           "upstream_score": 91,
           "upstream_intrinsic_penalty": 9,
           "penalty_added": 4.5
+        },
+        {
+          "repo": "numaproj/numaflow",
+          "ecosystem": "cargo",
+          "package": "backoff",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 3.5
         },
         {
           "repo": "serde-rs/json",

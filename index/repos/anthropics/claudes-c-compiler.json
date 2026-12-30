@@ -1,0 +1,158 @@
+{
+  "repo": "anthropics/claudes-c-compiler",
+  "url": "https://github.com/anthropics/claudes-c-compiler",
+  "scored_at": "2026-12-30T16:10:10Z",
+  "description": "Claude Opus 4.6 wrote a dependency-free C compiler in Rust, with backends targeting x86 (64- and 32-bit), ARM, and RISC-V, capable of compiling a booting Linux kernel.",
+  "primary_language": "Rust",
+  "stars": 2870,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "cargo",
+      "name": "ccc"
+    }
+  ],
+  "scores": {
+    "score": 0,
+    "grade": "F",
+    "label": "Anthropic-Native",
+    "penalties": {
+      "attribution": 100,
+      "direct_deps": 0,
+      "transitive_deps": 3,
+      "references": 5,
+      "intrinsic_total": 100,
+      "total": 100
+    },
+    "reasons": [
+      "Owned by Anthropic GitHub org (anthropics)",
+      "Depends on lower-scoring indexed repo serde-rs/json (score 94/100 via serde-json, depth 1)",
+      "Claude/Anthropic references in docs/README (README.md)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": true,
+      "owner_login": "anthropics",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 198,
+      "recent_claude_commit_ratio": 0.99,
+      "recent_claude_commit_shas": [
+        "d3730ef04a5a",
+        "592265b4b50a",
+        "876de6b2e1db",
+        "ebe30889b47f",
+        "fbb367a6df10",
+        "99bbe22ec36c",
+        "f3d17c865385",
+        "ff1e789ac9b5",
+        "ce62de8a7818",
+        "575e4f6d0c46"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 3982,
+      "all_time_claude_commits": 198,
+      "total_merged_prs": 0,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 0,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "Cargo.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "registry",
+      "total_dependencies_seen": 12,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "foldhash",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "indexmap",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "itoa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "memchr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "zmij",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "serde-rs/json",
+          "ecosystem": "cargo",
+          "package": "serde-json",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": [
+        {
+          "path": "README.md",
+          "category": "docs",
+          "matches": [
+            "anthropic.com"
+          ]
+        }
+      ]
+    }
+  },
+  "schema_version": 1
+}
