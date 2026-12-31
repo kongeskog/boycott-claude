@@ -43,21 +43,21 @@
     }
   ],
   "scores": {
-    "score": 26,
+    "score": 23,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 63,
       "direct_deps": 0,
-      "transitive_deps": 39,
+      "transitive_deps": 50,
       "references": 0,
       "intrinsic_total": 63,
-      "total": 74
+      "total": 77
     },
     "reasons": [
       "58/200 recent commits (29.0%) Claude-authored/co-authored",
       "98/16990 merged PRs (0.6%) cite Claude Code or claude[bot]",
-      "Depends on lower-scoring indexed repo buger/jsonparser (score 50/100 via github.com/buger/jsonparser, depth 1)"
+      "Depends on lower-scoring indexed repo uber-go/ratelimit (score 32/100 via go.uber.org/ratelimit, depth 1)"
     ]
   },
   "evidence": {
@@ -3167,6 +3167,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "uber-go/ratelimit",
+          "ecosystem": "go",
+          "package": "go.uber.org/ratelimit",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 32,
+          "upstream_intrinsic_penalty": 68,
+          "penalty_added": 34.0
+        },
+        {
           "repo": "buger/jsonparser",
           "ecosystem": "go",
           "package": "github.com/buger/jsonparser",
@@ -3345,6 +3355,16 @@
           "upstream_score": 88,
           "upstream_intrinsic_penalty": 12,
           "penalty_added": 6.0
+        },
+        {
+          "repo": "graph-gophers/graphql-go",
+          "ecosystem": "go",
+          "package": "github.com/graph-gophers/graphql-go",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 90,
+          "upstream_intrinsic_penalty": 10,
+          "penalty_added": 5.0
         },
         {
           "repo": "uber-go/zap",
