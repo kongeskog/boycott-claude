@@ -1,0 +1,3293 @@
+{
+  "repo": "AFLplusplus/LibAFL",
+  "url": "https://github.com/AFLplusplus/LibAFL",
+  "scored_at": "2026-12-31T02:46:58Z",
+  "description": "Advanced Fuzzing Library - Slot your Fuzzer together in Rust! Scales across cores and machines. For Windows, Android, MacOS, Linux, no_std, ...",
+  "primary_language": "Rust",
+  "stars": 2716,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "cargo",
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "cargo",
+      "name": "pylibafl"
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "pylibafl"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "build-id2"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "core-affinity2"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "exceptional"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "fast-rands"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-asan"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-bolts"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-build"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-cc"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-core"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-derive"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-frida"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-intelpt"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-libfuzzer"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-nyx"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-qemu"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-sugar"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-targets"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-tinyinst"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "libafl-unicorn"
+    },
+    {
+      "ecosystem": "cargo",
+      "name": "ll-mp"
+    }
+  ],
+  "scores": {
+    "score": 85,
+    "grade": "B",
+    "label": "Minimal",
+    "penalties": {
+      "attribution": 3,
+      "direct_deps": 0,
+      "transitive_deps": 17,
+      "references": 0,
+      "intrinsic_total": 3,
+      "total": 15
+    },
+    "reasons": [
+      "1/200 recent commits (0.5%) Claude-authored/co-authored",
+      "Depends on lower-scoring indexed repo foundry-rs/foundry (score 55/100 via cast, depth 2)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "AFLplusplus",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 1,
+      "recent_claude_commit_ratio": 0.005,
+      "recent_claude_commit_shas": [
+        "1bf2ce24c0c5"
+      ],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 3795,
+      "all_time_claude_commits": 1,
+      "total_merged_prs": 2873,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 3340,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "Cargo.toml",
+        "bindings/pylibafl/Cargo.toml",
+        "bindings/pylibafl/pyproject.toml",
+        "crates/build_id2/Cargo.toml",
+        "crates/core_affinity2/Cargo.toml",
+        "crates/exceptional/Cargo.toml",
+        "crates/fast_rands/Cargo.toml",
+        "crates/libafl/Cargo.toml",
+        "crates/libafl_asan/Cargo.toml",
+        "crates/libafl_bolts/Cargo.toml",
+        "crates/libafl_build/Cargo.toml",
+        "crates/libafl_cc/Cargo.toml",
+        "crates/libafl_core/Cargo.toml",
+        "crates/libafl_derive/Cargo.toml",
+        "crates/libafl_frida/Cargo.toml",
+        "crates/libafl_intelpt/Cargo.toml",
+        "crates/libafl_libfuzzer/Cargo.toml",
+        "crates/libafl_libfuzzer_runtime/Cargo.toml",
+        "crates/libafl_nyx/Cargo.toml",
+        "crates/libafl_qemu/Cargo.toml",
+        "crates/libafl_sugar/Cargo.toml",
+        "crates/libafl_targets/Cargo.toml",
+        "crates/libafl_tinyinst/Cargo.toml",
+        "crates/libafl_unicorn/Cargo.toml",
+        "crates/ll_mp/Cargo.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom",
+      "total_dependencies_seen": 601,
+      "direct_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "addr2line",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ahash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "arbitrary-int",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "arrayvec",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "axum",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "baby-mimalloc",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "backtrace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bindgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bitbybit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bitflags",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bitvec",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "build-and-test-fuzzers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "build-id2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bytecount",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cadence",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "caps",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "capstone",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "chrono",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cmake",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "color-backtrace",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "const-format",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "const-panic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "construct-automata",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "core-affinity2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossbeam-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossterm",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ctor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "deexit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dlmalloc",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "document-features",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "drcov-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dynasmrt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "enum-map",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "enumflags2",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "env-logger",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "erased-serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "errno",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "exceptional",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fast-rands",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fastbloom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "find-llvm-config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fishhook",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "frida-gum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "frida-gum-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fs2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "getset",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "glob",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "goblin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hashbrown",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hostname",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "iced-x86",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ipt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "itertools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "just",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-asan",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-asan-layout",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-asan-libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-benches",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-bolts",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-build",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-cc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-frida",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-intelpt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-jumper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-libfuzzer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-nyx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-qemu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-qemu-build",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-qemu-runner",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-qemu-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-sugar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-targets",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-tinyinst",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libafl-unicorn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libcasr",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libfuzzer-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libipt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libloading",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libnyx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libvharness-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "linux-raw-sys",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ll-mp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mach-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "meminterval",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mimalloc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "minibsod",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "miniz-oxide",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mlua",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mmap-rs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mockall",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nix",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "no-std-time",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nonzero-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nostd-musl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nostd-printf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-enum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-traits",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "object",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ownedref",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "paste",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "perf-event-open-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "postcard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-maps",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prometheus-client",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ptcov",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3-build-config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3-log",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quote",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand-core",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rangemap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ratatui",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "raw-cpuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex-syntax",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustix",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustversion",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-anymap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-yaml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serial-test",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "shmem-providers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "spin",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "static-assertions",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "stdint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "strum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "strum-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "syn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "syscall-numbers",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "syscalls",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "termcolor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thread-local",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tinyinst",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tuple-list",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tuple-list-ex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typed-builder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typeid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "unicorn-engine",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "utf8-chars",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "uuid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wait-timeout",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "which",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "wide",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "widestring",
+          "scope": "dev"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "windows-result",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "winsafe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "xxhash-rust",
+          "scope": "optional"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "yaxpeax-arch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "yaxpeax-arm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "yaxpeax-x86",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "z3",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "cargo",
+          "name": "adler2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "aho-corasick",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "alloc-traits",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "alloca",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "allocator-api2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "android-system-properties",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstream",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle-parse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle-query",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anstyle-wincon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "anyhow",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "approx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "arbitrary",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "arc-swap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "atomic-waker",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "autocfg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "axum-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "base-x",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "base64",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bincode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bincode-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "blake3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "block-buffer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "block2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bon-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bstr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "build-target",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bumpalo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "by-address",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bytemuck",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "byteorder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "bytes",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "camino",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "capstone-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cargo-toml",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cast",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "castaway",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cbindgen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cexpr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cfg-aliases",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cfg-if",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "chacha20",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ciborium",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ciborium-io",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ciborium-ll",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clang-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-builder",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-complete",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-lex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "clap-mangen",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cobs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "codespan-reporting",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "colorchoice",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "colored",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "combine",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "compact-str",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "console-error-panic-hook",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "const-fn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "const-format-proc-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "const-oid",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "constant-time-eq",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "content-inspector",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "convert-case",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "core-foundation-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cpp-demangle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cpufeatures",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crc32fast",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "criterion",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "criterion-plot",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossbeam-channel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossbeam-deque",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossbeam-epoch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crossterm-winapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crunchy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "crypto-common",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cstr-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ctor-proc-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ctrlc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cxx",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cxx-build",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cxxbridge-cmd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cxxbridge-flags",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "cxxbridge-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "darling",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "darling-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "darling-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "defmt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "defmt-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "defmt-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "deranged",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derivative",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derive-arbitrary",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derive-more",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "derive-more-impl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "digest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "digest-io",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dirs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dirs-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "discard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dispatch2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "displaydoc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "doc-comment",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dotenvy",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "downcast",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dtoa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dtor",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dtor-proc-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "dynasm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "either",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "elf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "embedded-io",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "enum-as-inner",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "enum-map-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "enumflags2-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "env-filter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "env-home",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "equivalent",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "exitcode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fallible-iterator",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fastrand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "field-offset",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "filetime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "find-msvc-tools",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fixedbitset",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "flate2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fnv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "foldhash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "form-urlencoded",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fragile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "frida-build",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "fs4",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "funty",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-channel",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-io",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-sink",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-task",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "futures-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gdb-command",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "getrandom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "gimli",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "git2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "half",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "heck",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hermit-abi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http-body",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "http-body-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "httparse",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "httpdate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hybrid-array",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper-rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "hyper-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "iana-time-zone",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "iana-time-zone-haiku",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-collections",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-locale-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-normalizer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-normalizer-data",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-properties",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-properties-data",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "icu-provider",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ident-case",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "idna",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "idna-adapter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "indexmap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "indoc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "instability",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "inventory",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ipnet",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "is-executable",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "is-terminal-polyfill",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "itoa",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jiff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jiff-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jiff-static",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "jobserver",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "js-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "json",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "kasuari",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "klo-routines",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "kodama",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "konst",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "konst-macro-rules",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lain",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lain-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lazy-static",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libgit2-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libmimalloc-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libnyx-config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libnyx-fuzz-runner",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libproc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libredox",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libssh2-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "libz-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "line-clipping",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "link-cplusplus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "link-section",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "linktime-proc-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "litemap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "litrs",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lock-api",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lru",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lru-slab",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lua-src",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "luajit-src",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "lzma-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mach2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "matchit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "maybe-dangling",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "memchr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "memmap2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "memoffset",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "minimal-lexical",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mlua-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mlua-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "mockall-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ntapi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "nu-ansi-term",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-bigint",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-complex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-conv",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-cpus",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-enum-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-integer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-iter",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-rational",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "num-threads",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-core-foundation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-encode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-foundation",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-io-kit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "objc2-open-directory",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "once-cell",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "once-cell-polyfill",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "oorandom",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "openssl-probe",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "openssl-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "option-ext",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "page-size",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "palette",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "palette-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "palette-math",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "parking-lot",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "parking-lot-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "percent-encoding",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "petgraph",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pin-project-lite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pin-utils",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pkg-config",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "plain",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "plotters",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "plotters-backend",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "plotters-svg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "portable-atomic",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "portable-atomic-util",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "potential-utf",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "powerfmt",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ppv-lite86",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "predicates",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "predicates-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "predicates-tree",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prettyplease",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro-crate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro-error-attr3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro-error3",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "proc-macro-hack",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "project-root",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "prometheus-client-derive-encode",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pulldown-cmark",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3-ffi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "pyo3-macros-backend",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quick-error",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quinn",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quinn-proto",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "quinn-udp",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "r-efi",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "radium",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand-chacha",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand-hc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rand-pcg",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ratatui-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ratatui-crossterm",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ratatui-widgets",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rayon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rayon-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "readonly",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "redox-syscall",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "redox-users",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "regex-automata",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "reqwest",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ring",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "roff",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ron",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustc-demangle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustc-hash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustc-version",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls-pki-types",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "rustls-webpki",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ruzstd",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "ryu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "safe-arch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "same-file",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scopeguard",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scratch",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scroll",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scroll-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scudo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scudo-proc-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "scudo-sys",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "semver",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "semver-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-path-to-error",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-spanned",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serde-urlencoded",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "serial-test-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha1",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha1-smol",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sha2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "shell-words",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "shellexpand",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "shlex",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "signal-hook",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "signal-hook-mio",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "signal-hook-registry",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "simd-adler32",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "similar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "simplelog",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "siphasher",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "slab",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "smallvec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "snafu",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "snafu-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "socket2",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "stable-deref-trait",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "standback",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "static-alloc",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "stdweb",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "stdweb-derive",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "stdweb-internal-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "stdweb-internal-runtime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "strsim",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "subprocess",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "subtle",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sync-wrapper",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "synstructure",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sysctl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "sysinfo",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tap",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tar",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "target-lexicon",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tempfile",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "terminal-size",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "termtree",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "thiserror-impl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "time",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "time-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "time-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "time-macros-impl",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "timeout-readwrite",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tinystr",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tinytemplate",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tinyvec",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-macros",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tokio-rustls",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-datetime",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-edit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-parser",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-write",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "toml-writer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower-http",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower-layer",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tower-service",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "tracing-core",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "try-lock",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "twox-hash",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typed-arena",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typed-builder-macro",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typenum",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "typewit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "cargo",
+          "name": "uds",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "foundry-rs/foundry",
+          "ecosystem": "cargo",
+          "package": "cast",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 55,
+          "upstream_intrinsic_penalty": 45,
+          "penalty_added": 11.25
+        },
+        {
+          "repo": "wasm-bindgen/wasm-bindgen",
+          "ecosystem": "cargo",
+          "package": "js-sys",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 58,
+          "upstream_intrinsic_penalty": 42,
+          "penalty_added": 10.5
+        },
+        {
+          "repo": "PyO3/pyo3",
+          "ecosystem": "cargo",
+          "package": "pyo3",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 83,
+          "upstream_intrinsic_penalty": 17,
+          "penalty_added": 8.5
+        },
+        {
+          "repo": "quinn-rs/quinn",
+          "ecosystem": "cargo",
+          "package": "quinn",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 79,
+          "upstream_intrinsic_penalty": 21,
+          "penalty_added": 5.25
+        },
+        {
+          "repo": "crossbeam-rs/crossbeam",
+          "ecosystem": "cargo",
+          "package": "crossbeam-utils",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 4.5
+        },
+        {
+          "repo": "rust-lang/libc",
+          "ecosystem": "cargo",
+          "package": "libc",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "serde-rs/json",
+          "ecosystem": "cargo",
+          "package": "serde-json",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "tokio-rs/axum",
+          "ecosystem": "cargo",
+          "package": "axum-core",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 88,
+          "upstream_intrinsic_penalty": 12,
+          "penalty_added": 3.0
+        },
+        {
+          "repo": "Amanieu/parking_lot",
+          "ecosystem": "cargo",
+          "package": "lock-api",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 91,
+          "upstream_intrinsic_penalty": 9,
+          "penalty_added": 2.25
+        },
+        {
+          "repo": "pulldown-cmark/pulldown-cmark",
+          "ecosystem": "cargo",
+          "package": "pulldown-cmark",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 1.75
+        },
+        {
+          "repo": "ratatui/ratatui",
+          "ecosystem": "cargo",
+          "package": "ratatui-core",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "rust-lang/hashbrown",
+          "ecosystem": "cargo",
+          "package": "hashbrown",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "typedb/typedb",
+          "ecosystem": "cargo",
+          "package": "bytes",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 1.5
+        },
+        {
+          "repo": "stalwartlabs/stalwart",
+          "ecosystem": "cargo",
+          "package": "http",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 95,
+          "upstream_intrinsic_penalty": 5,
+          "penalty_added": 1.25
+        },
+        {
+          "repo": "ron-rs/ron",
+          "ecosystem": "cargo",
+          "package": "ron",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 96,
+          "upstream_intrinsic_penalty": 4,
+          "penalty_added": 1.0
+        },
+        {
+          "repo": "crossterm-rs/crossterm",
+          "ecosystem": "cargo",
+          "package": "crossterm",
+          "depth": 1,
+          "scope": "optional",
+          "upstream_score": 93,
+          "upstream_intrinsic_penalty": 7,
+          "penalty_added": 0.88
+        },
+        {
+          "repo": "anomalyco/hex",
+          "ecosystem": "cargo",
+          "package": "hex",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "GuillaumeGomez/sysinfo",
+          "ecosystem": "cargo",
+          "package": "sysinfo",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "hyperium/hyper",
+          "ecosystem": "cargo",
+          "package": "hyper",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rust-lang/miri",
+          "ecosystem": "cargo",
+          "package": "proc-macro-crate",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "rustls/rustls",
+          "ecosystem": "cargo",
+          "package": "rustls",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "tokio-rs/mio",
+          "ecosystem": "cargo",
+          "package": "mio",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "tokio-rs/tokio",
+          "ecosystem": "cargo",
+          "package": "tokio-macros",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 97,
+          "upstream_intrinsic_penalty": 3,
+          "penalty_added": 0.75
+        },
+        {
+          "repo": "BurntSushi/jiff",
+          "ecosystem": "cargo",
+          "package": "jiff",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 0.5
+        },
+        {
+          "repo": "seanmonstar/reqwest",
+          "ecosystem": "cargo",
+          "package": "reqwest",
+          "depth": 2,
+          "scope": "runtime",
+          "upstream_score": 98,
+          "upstream_intrinsic_penalty": 2,
+          "penalty_added": 0.5
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": []
+    }
+  },
+  "schema_version": 1
+}

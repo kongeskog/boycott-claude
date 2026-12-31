@@ -22,20 +22,21 @@
     }
   ],
   "scores": {
-    "score": 94,
+    "score": 92,
     "grade": "B",
     "label": "Minimal",
     "penalties": {
       "attribution": 6,
       "direct_deps": 0,
-      "transitive_deps": 0,
+      "transitive_deps": 3,
       "references": 0,
       "intrinsic_total": 6,
-      "total": 6
+      "total": 8
     },
     "reasons": [
       "1/200 recent commits (0.5%) Claude-authored/co-authored",
-      "1/278 merged PRs (0.4%) cite Claude Code or claude[bot]"
+      "1/278 merged PRs (0.4%) cite Claude Code or claude[bot]",
+      "Depends on lower-scoring indexed repo rust-lang/libc (score 94/100 via libc, depth 1)"
     ]
   },
   "evidence": {
@@ -188,7 +189,18 @@
         }
       ],
       "sdk_hits": [],
-      "upstream_index_hits": []
+      "upstream_index_hits": [
+        {
+          "repo": "rust-lang/libc",
+          "ecosystem": "cargo",
+          "package": "libc",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 94,
+          "upstream_intrinsic_penalty": 6,
+          "penalty_added": 3.0
+        }
+      ]
     },
     "references": {
       "dot_claude_paths": [],
