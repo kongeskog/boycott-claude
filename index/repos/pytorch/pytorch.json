@@ -18,22 +18,22 @@
     }
   ],
   "scores": {
-    "score": 15,
+    "score": 14,
     "grade": "F",
     "label": "Anthropic-Native",
     "penalties": {
       "attribution": 43,
       "direct_deps": 0,
-      "transitive_deps": 68,
+      "transitive_deps": 75,
       "references": 45,
       "intrinsic_total": 71,
-      "total": 85
+      "total": 86
     },
     "reasons": [
       "29/200 recent commits (14.5%) Claude-authored/co-authored",
       "10/6709 merged PRs (0.1%) cite Claude Code or claude[bot]",
       "Transitive Anthropic SDK (@anthropic-ai/sdk, depth 3, dev): com.github.pytorch/pytorch -> @earendil-works/pi-coding-agent -> @earendil-works/pi-ai -> @anthropic-ai/sdk",
-      "Depends on lower-scoring indexed repo pandas-dev/pandas (score 18/100 via pandas, depth 1)",
+      "Depends on lower-scoring indexed repo HypothesisWorks/hypothesis (score 6/100 via hypothesis, depth 1)",
       ".claude/ directory present (5 path(s))",
       "CLAUDE.md instruction file present (CLAUDE.md, torch/_dynamo/CLAUDE.md)",
       "CI workflow uses Claude action/CLI (anthropics/claude-code-action, anthropics/claude-code-action/base-action)",
@@ -799,6 +799,16 @@
         }
       ],
       "upstream_index_hits": [
+        {
+          "repo": "HypothesisWorks/hypothesis",
+          "ecosystem": "pypi",
+          "package": "hypothesis",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 6,
+          "upstream_intrinsic_penalty": 94,
+          "penalty_added": 47.0
+        },
         {
           "repo": "pandas-dev/pandas",
           "ecosystem": "pypi",

@@ -1,0 +1,113 @@
+{
+  "repo": "BlinkDL/ChatRWKV",
+  "url": "https://github.com/BlinkDL/ChatRWKV",
+  "scored_at": "2027-01-01T17:30:45Z",
+  "description": "ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source.",
+  "primary_language": "Python",
+  "stars": 9471,
+  "archived": false,
+  "default_branch": "main",
+  "ecosystems": [
+    "pypi"
+  ],
+  "categories": [],
+  "published_packages": [
+    {
+      "ecosystem": "pypi",
+      "name": "rwkv"
+    }
+  ],
+  "scores": {
+    "score": 92,
+    "grade": "B",
+    "label": "Minimal",
+    "penalties": {
+      "attribution": 0,
+      "direct_deps": 0,
+      "transitive_deps": 11,
+      "references": 0,
+      "intrinsic_total": 0,
+      "total": 8
+    },
+    "reasons": [
+      "Depends on lower-scoring indexed repo huggingface/tokenizers (score 78/100 via tokenizers, depth 1)"
+    ]
+  },
+  "evidence": {
+    "attribution": {
+      "is_anthropic_org": false,
+      "owner_login": "BlinkDL",
+      "recent_commits_sampled": 200,
+      "recent_claude_commits": 0,
+      "recent_claude_commit_ratio": 0.0,
+      "recent_claude_commit_shas": [],
+      "recent_staff_commits": 0,
+      "recent_staff_commit_ratio": 0.0,
+      "total_commits_default_branch": 457,
+      "all_time_claude_commits": 0,
+      "total_merged_prs": 48,
+      "merged_claude_prs": 0,
+      "merged_claude_pr_ratio": 0.0,
+      "top_contributors_total_commits": 457,
+      "matched_staff_contributors": [],
+      "staff_contributor_share": 0.0
+    },
+    "direct_deps": {
+      "manifests_scanned": [
+        "requirements.txt",
+        "rwkv_pip_package/pyproject.toml"
+      ],
+      "required_packages": [],
+      "optional_packages": [],
+      "dev_packages": [],
+      "api_reference_hits": [],
+      "has_other_llm_providers": false
+    },
+    "transitive_deps": {
+      "source": "sbom+registry",
+      "total_dependencies_seen": 44,
+      "direct_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "prompt-toolkit",
+          "scope": "runtime"
+        },
+        {
+          "ecosystem": "pypi",
+          "name": "tokenizers",
+          "scope": "runtime"
+        }
+      ],
+      "depth2_dependencies": [
+        {
+          "ecosystem": "pypi",
+          "name": "huggingface-hub",
+          "scope": "runtime"
+        }
+      ],
+      "sdk_hits": [],
+      "upstream_index_hits": [
+        {
+          "repo": "huggingface/tokenizers",
+          "ecosystem": "pypi",
+          "package": "tokenizers",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 78,
+          "upstream_intrinsic_penalty": 22,
+          "penalty_added": 11.0
+        }
+      ]
+    },
+    "references": {
+      "dot_claude_paths": [],
+      "claude_md_paths": [],
+      "mcp_config_hits": [],
+      "workflow_hits": [],
+      "sbom_claude_actions": [],
+      "source_ref_hits": [],
+      "doc_ref_hits": []
+    }
+  },
+  "schema_version": 1
+}
