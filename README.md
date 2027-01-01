@@ -142,6 +142,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [adrai/flowchart.js](https://github.com/adrai/flowchart.js) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/adrai/flowchart.js.json) |
 | **100/100** | `A` (Clean) | [aemkei/jsfuck](https://github.com/aemkei/jsfuck) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aemkei/jsfuck.json) |
 | **100/100** | `A` (Clean) | [aFarkas/html5shiv](https://github.com/aFarkas/html5shiv) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/afarkas/html5shiv.json) |
+| **100/100** | `A` (Clean) | [afex/hystrix-go](https://github.com/afex/hystrix-go) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/afex/hystrix-go.json) |
 | **100/100** | `A` (Clean) | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | pypi | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/ageitgey/face_recognition.json) |
 | **100/100** | `A` (Clean) | [aheckmann/gm](https://github.com/aheckmann/gm) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/aheckmann/gm.json) |
 | **100/100** | `A` (Clean) | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/airbnb/lottie-web.json) |
@@ -154,9 +155,8 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [amfe/lib-flexible](https://github.com/amfe/lib-flexible) | npm | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/amfe/lib-flexible.json) |
 | **100/100** | `A` (Clean) | [andkret/Cookbook](https://github.com/andkret/Cookbook) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andkret/cookbook.json) |
 | **100/100** | `A` (Clean) | [andlabs/ui](https://github.com/andlabs/ui) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andlabs/ui.json) |
-| **100/100** | `A` (Clean) | [anordal/shellharden](https://github.com/anordal/shellharden) | cargo | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/anordal/shellharden.json) |
 
-See all **5263** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **5288** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).

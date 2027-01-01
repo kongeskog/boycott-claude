@@ -18,19 +18,19 @@
     }
   ],
   "scores": {
-    "score": 67,
+    "score": 66,
     "grade": "C",
     "label": "Moderate",
     "penalties": {
       "attribution": 0,
       "direct_deps": 0,
-      "transitive_deps": 6,
+      "transitive_deps": 7,
       "references": 30,
       "intrinsic_total": 30,
-      "total": 33
+      "total": 34
     },
     "reasons": [
-      "Depends on lower-scoring indexed repo uber-go/zap (score 90/100 via go.uber.org/zap, depth 1)",
+      "Depends on lower-scoring indexed repo DingTalk-Real-AI/dingtalk-workspace-cli (score 89/100 via github.com/spf13/cobra, depth 1)",
       ".claude/ directory present (2 path(s))",
       "CLAUDE.md instruction file present (.claude/CLAUDE.md)"
     ]
@@ -189,6 +189,16 @@
       "sdk_hits": [],
       "upstream_index_hits": [
         {
+          "repo": "DingTalk-Real-AI/dingtalk-workspace-cli",
+          "ecosystem": "go",
+          "package": "github.com/spf13/cobra",
+          "depth": 1,
+          "scope": "runtime",
+          "upstream_score": 89,
+          "upstream_intrinsic_penalty": 11,
+          "penalty_added": 5.5
+        },
+        {
           "repo": "uber-go/zap",
           "ecosystem": "go",
           "package": "go.uber.org/zap",
@@ -197,16 +207,6 @@
           "upstream_score": 90,
           "upstream_intrinsic_penalty": 10,
           "penalty_added": 5.0
-        },
-        {
-          "repo": "spf13/cobra",
-          "ecosystem": "go",
-          "package": "github.com/spf13/cobra",
-          "depth": 1,
-          "scope": "runtime",
-          "upstream_score": 96,
-          "upstream_intrinsic_penalty": 4,
-          "penalty_added": 2.0
         },
         {
           "repo": "spf13/afero",
