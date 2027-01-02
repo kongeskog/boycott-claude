@@ -156,7 +156,7 @@ Higher is cleaner. **Every detected Claude or Anthropic reference lowers a repos
 | **100/100** | `A` (Clean) | [andkret/Cookbook](https://github.com/andkret/Cookbook) | Python | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andkret/cookbook.json) |
 | **100/100** | `A` (Clean) | [andlabs/ui](https://github.com/andlabs/ui) | Go | `-0` / `-0` / `-0` / `-0` | No Claude or Anthropic authorship, dependencies, tooling, or references detected | [JSON](index/repos/andlabs/ui.json) |
 
-See all **5338** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
+See all **5363** indexed libraries in [LEADERBOARD.md](LEADERBOARD.md).
 <!-- LEADERBOARD:END -->
 
 Browse and filter every indexed repository on the **[searchable web explorer](https://kongeskog.github.io/boycott-claude/explorer/)** or in [LEADERBOARD.md](LEADERBOARD.md).
